@@ -1,5 +1,18 @@
 # Seven Assistant · Centro de ayuda (es / pt-BR)
 
+## Centros de ayuda en este repositorio
+
+Cada centro de ayuda tiene su propia carpeta en la raíz. El `index.html` de la raíz es el selector de productos y enlaza a todos.
+
+| Carpeta | Centro | URL de publicación (GitHub Pages) |
+|---|---|---|
+| `seven-assistant/` (y `pt-br/`) | Seven Assistant (es / pt-BR) | `https://7education-docs.github.io/seven-help-center/` |
+| `educamos-br/` | Educamos Brasil (pt-BR) | `https://7education-docs.github.io/seven-help-center/educamos-br/` |
+
+Al añadir un centro nuevo: crea su carpeta, su `README.md` y enlaza su tarjeta desde el `index.html` de la raíz.
+
+Lo que sigue describe el centro de Seven Assistant.
+
 Centro de ayuda público y bilingüe para docentes, coordinaciones académicas, jefaturas de estudio, tutorías y responsables de sistemas IT de colegios de México, Chile y Brasil.
 
 - **Español (Latinoamérica):** `https://sevenai.es/ayuda/es/`
