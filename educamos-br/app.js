@@ -151,6 +151,7 @@
 
   function rota() {
     const h = location.hash.slice(1) || 'inicio', i = h.indexOf('-'), a = i < 0 ? h : h.slice(0, i), b = i < 0 ? '' : h.slice(i + 1);
+    document.documentElement.classList.toggle('home', a === 'inicio'); // la búsqueda de cabecera solo se muestra dentro de las páginas
     ({ inicio: home, trilhas, trilha: () => trilha(b), blocos, bloco: () => bloco(b), licao: () => licao(b), busca: () => busca(b.replace(/-/g, ' ')), faq: () => faq(b || null), glossario }[a] || home)();
     main.focus({ preventScroll: true });
   }
