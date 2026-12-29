@@ -2271,7 +2271,7 @@ window.DATA = {
     "secretaria",
     "direccion"
    ],
-   "objetivo": "Revisar los datos de la biblioteca y entender la diferencia entre título y ejemplar antes de cargar el catálogo.",
+   "objetivo": "Conocer los datos básicos de la biblioteca y dónde se cargan los títulos y ejemplares que luego se prestan.",
    "tags": [
     "catálogo",
     "ejemplares",
@@ -2283,52 +2283,50 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Biblioteca › Catálogo",
-     "img": "b2-catalogo",
+     "t": "La pantalla se titula **Catálogo** y tiene tres pestañas: **Datos básicos**, **Catálogo** y **Ejemplares**. Las pestañas tardan unos segundos en cargar en la demo; espere antes de actuar."
+    },
+    {
+     "h": "Revise los datos básicos",
+     "img": "b2a",
      "m": [
       "Nombre de la biblioteca",
-      "Localización",
-      "Pestaña Datos básicos",
-      "Pestaña Catálogo",
-      "Pestaña Ejemplares"
+      "Abreviado, código corto",
+      "Localización: el lugar físico"
      ],
-     "t": "En **Biblioteca › Catálogo** la pestaña **Datos básicos** guarda el **nombre**, la **abreviatura**, la **localización**, el teléfono, el correo electrónico, la dirección y una imagen de la biblioteca."
+     "t": "En **Datos básicos** están el **Nombre** y el **Abreviado** de la biblioteca, la **Localización** y, si hace falta, el **Teléfono** y el **Correo electrónico**. También puede cargar la **imagen** de la biblioteca con **Seleccionar**, o quitarla con el botón de papelera. En la demo, la biblioteca se llama **Biblioteca SM** y su abreviado es **BIBLIO**."
     },
     {
-     "h": "Título y ejemplar",
-     "t": "El **Catálogo** es la lista de títulos y **Ejemplares** son las copias físicas. Un préstamo siempre se hace sobre un ejemplar, por eso conviene cargar cada copia por separado."
-    },
-    {
-     "h": "Escriba una localización clara",
-     "t": "En **Localización** escribí un lugar que cualquier persona nueva entienda. Es el dato que orienta a quien busca un libro."
+     "h": "Cargue los títulos y ejemplares",
+     "t": "En **Catálogo** se cargan los títulos, con su código y clasificación. En **Ejemplares** se registra cada copia física, con su **número de control**, código, volumen, tomo y localización. Solo los ejemplares cargados aparecen después en Préstamos. En la demo, el título **PRUEBA** (código 12) tiene dos ejemplares."
     }
    ],
-   "atencao": "Antes de cargar el catálogo completo, probá con tres títulos y un préstamo: así confirmás que el flujo funciona.",
-   "dica": "Si cambia la sala de la biblioteca, actualizá la localización el mismo día para que no se busque en el lugar anterior.",
+   "atencao": "Antes de cargar títulos, revise que los datos básicos de la biblioteca estén completos y correctos.",
+   "dica": "Si un ejemplar no aparece al prestar, revise en Ejemplares que esté cargado. En Préstamos, solo los ejemplares en verde (Disponible) se pueden elegir.",
    "quiz": [
     {
-     "q": "¿Qué pestaña guarda el nombre y la localización?",
+     "q": "¿Qué pestañas tiene la pantalla Catálogo?",
      "o": [
-      "Datos básicos",
-      "Ejemplares",
-      "Catálogo"
+      "Datos básicos, Catálogo y Ejemplares",
+      "Préstamos y Devoluciones",
+      "Alumnos y Familias"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué es un ejemplar?",
+     "q": "¿Qué es el campo Abreviado?",
      "o": [
-      "Una copia física del título",
-      "Un alumno",
-      "Una circular"
+      "Un nombre corto de la biblioteca, como BIBLIO",
+      "La fecha de devolución",
+      "El número de socio"
      ],
      "c": 0
     },
     {
-     "q": "¿Sobre qué se hace un préstamo?",
+     "q": "¿Dónde se registra cada copia física de un libro?",
      "o": [
-      "Sobre un ejemplar",
-      "Sobre una noticia",
-      "Sobre una encuesta"
+      "En Ejemplares",
+      "En Datos básicos",
+      "En Consulta de préstamos"
      ],
      "c": 0
     }
@@ -2469,7 +2467,7 @@ window.DATA = {
       "Fecha préstamo desde",
       "Buscar"
      ],
-     "t": "La pantalla se titula **Consulta de préstamos** y tiene la pestaña **Consulta por usuario**. Elija el **tipo de usuario**. Por defecto, la fecha de préstamo va desde 14 días atrás hasta hoy."
+     "t": "La pantalla se titula **Consulta de préstamos** y tiene la pestaña **Consulta por usuario**. Elija el **tipo de usuario**. Por defecto, la fecha de préstamo va desde el 14/12/2026 hasta hoy (29/12/2026), en la demo."
     },
     {
      "h": "Defina el período",
@@ -3001,33 +2999,6 @@ window.DATA = {
     [
      76.2,
      74.8
-    ]
-   ]
-  },
-  "b2-catalogo": {
-   "w": 1536,
-   "h": 695,
-   "f": "i12",
-   "pts": [
-    [
-     24.1,
-     58.7
-    ],
-    [
-     37.8,
-     71.1
-    ],
-    [
-     11.9,
-     36.5
-    ],
-    [
-     18.8,
-     36.5
-    ],
-    [
-     25.7,
-     36.5
     ]
    ]
   },
@@ -4109,6 +4080,25 @@ window.DATA = {
     [
      75.4,
      79.3
+    ]
+   ]
+  },
+  "b2a": {
+   "w": 1536,
+   "h": 639,
+   "f": "i72",
+   "pts": [
+    [
+     24.1,
+     63.8
+    ],
+    [
+     53.3,
+     63.8
+    ],
+    [
+     37.8,
+     77.3
     ]
    ]
   }
