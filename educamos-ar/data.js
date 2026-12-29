@@ -1738,26 +1738,40 @@ window.DATA = {
    "passos": [
     {
      "h": "Elija el público",
-     "img": "x2-publico",
+     "img": "x2a",
      "m": [
-      "Público: Alumno, por nivel y año",
-      "Descripción",
-      "Lugar",
-      "Horario"
+      "Nivel de Alumno (aquí, Secundaria)",
+      "Empleado y Padre o Tutor son otros públicos",
+      "Descripción"
      ],
-     "t": "En la pestaña **Inscripción online** marcá a quién se ofrece la actividad: el árbol de **Alumno** (por nivel y año), **Empleado** o **Padre o Tutor**. Podés elegir un nivel completo o solo algunos cursos."
+     "t": "En la pestaña **Inscripción online** aparece el árbol de público: **Alumno**, con sus niveles (en la demo, Secundaria BA y Secundaria), **Empleado** y **Padre o Tutor**. Puede marcar un nivel completo o solo algunos cursos. En la prueba marcamos **Secundaria**, y la actividad se ofrece a los alumnos de ese nivel."
     },
     {
      "h": "Descripción, lugar y horario",
-     "t": "La **Descripción** es lo que lee la familia. El **Lugar** y el **Horario** se escriben en texto libre, por ejemplo «Lunes y jueves: 14:00 a 15:00». Sé concreto: es la información que más se consulta."
+     "img": "x2b",
+     "m": [
+      "Lugar: texto libre",
+      "Horario: aparece en gris",
+      "Tipo de pago"
+     ],
+     "t": "La **Descripción** es lo que lee la familia: escriba algo concreto sobre qué se hace y para quién. El **Lugar** es texto libre; en la prueba escribimos «Salón de actos». El **Horario** aparece en gris porque se toma de **Datos generales** (en la prueba, «Lunes: 14:00 a 15:00»), así que si cambia el horario, cámbielo allí. En **Tipo de pago** cargamos «Cuota mensual»; el botón de su derecha no abrió opciones en la demo."
     },
     {
-     "h": "Periodo, pago y cupo",
-     "t": "Definí el **Periodo de inscripción** (inicio y fin), el **Tipo de pago**, el **Nº máximo de registrados** y el estado **Registro activo**. Si alguien debe recibir un aviso de cada inscripción, cargalo en **Notificar registros a**."
+     "h": "Periodo, cupo y estado",
+     "img": "x2c",
+     "m": [
+      "Inicio del periodo de inscripción",
+      "Fin del periodo de inscripción",
+      "Permite selección de días",
+      "Registro activo",
+      "Nº máximo de registrados",
+      "Notificar registros a"
+     ],
+     "t": "Defina el **Periodo de inscripción** (**Inicio** y **Fin**) y el **Nº máximo de registrados**: en la prueba, 20 lugares entre el 29/12/2026 y el 29/01/2027. Marque **Registro activo** para abrir la inscripción. Si alguien debe recibir un aviso de cada anotado, elíjalo en **Notificar registros a**. Guarde con **Guardar**: el sistema confirma con «Registro guardado correctamente»."
     }
    ],
-   "atencao": "Si el cupo está completo o el registro no está activo, la familia no puede anotarse, aunque la actividad figure en la lista.",
-   "dica": "Marcá «Permite selección de días» solo si las familias pueden elegir días sueltos. Si la actividad es semanal y fija, dejalo sin marcar.",
+   "atencao": "Si el registro no está activo, la actividad no recibe inscripciones online, aunque figure en el listado. Revise también el cupo antes de dar el enlace a las familias.",
+   "dica": "Marque «Permite selección de días» solo si las familias pueden elegir días sueltos. Si la actividad es semanal y fija, déjelo sin marcar.",
    "quiz": [
     {
      "q": "¿Qué campo limita cuántos pueden anotarse?",
@@ -1778,11 +1792,11 @@ window.DATA = {
      "c": 0
     },
     {
-     "q": "¿Qué pasa si el registro no está activo?",
+     "q": "¿Dónde se edita el horario que aparece en gris en Inscripción online?",
      "o": [
-      "La familia no puede anotarse",
-      "Se borra la actividad",
-      "Se factura igual"
+      "En Datos generales",
+      "En Usuarios inscritos",
+      "En Biblioteca"
      ],
      "c": 0
     }
@@ -1812,51 +1826,63 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Extracurriculares › Inscripciones",
-     "img": "inscripciones",
+     "img": "x3a",
      "m": [
-      "Agrupación: el primer criterio",
-      "Actividad: donde se inscribe al alumno",
-      "Tipo de usuario: alumno, empleado, externo o padre o tutor",
-      "Usuarios disponibles: quienes cumplen el criterio"
+      "Agrupación",
+      "Actividad",
+      "Tipo de usuario"
      ],
-     "t": "La pantalla se titula «Inscripciones» (gestión de las inscripciones a actividades extracurriculares). Los primeros criterios son **Agrupación**, **Actividad** y **Tipo de usuario**. Después aparecen **Nivel educativo**, **Seleccione filtro**, **Seleccione macro** y el campo **Usuario**."
+     "t": "En el menú **Extracurriculares**, abra **Inscripciones**. La pantalla empieza con el **Criterio de búsqueda**: elija primero la **Agrupación** y la **Actividad**, y después el **Tipo de usuario** (Alumno, Empleado, Externo o Padre o Tutor)."
     },
     {
-     "h": "Elija agrupación y actividad",
-     "t": "Elegí primero la **agrupación** y la **actividad**. Después el **tipo de usuario**, el **nivel educativo** y, si hace falta, el filtro o la macro. Con el campo **Usuario** podés buscar a una persona concreta. Si la lista queda vacía, revisá primero la agrupación y la actividad."
+     "h": "Filtre a los alumnos y busque",
+     "img": "x3b",
+     "m": [
+      "Agrupación: TORNEOS",
+      "Actividad: Taller de Teatro PRUEBA",
+      "Nivel educativo: Secundaria",
+      "Buscar"
+     ],
+     "t": "Con **Nivel educativo** acota la búsqueda (en la prueba, Secundaria). Los desplegables **Seleccione filtro** y **Seleccione macro** también sirven para armar la lista, por ejemplo por alumnos nuevos. Toque **Buscar**: recién entonces aparecen los **Usuarios disponibles** y el panel de la **Actividad**."
     },
     {
-     "h": "Revise la lista y guarde",
-     "t": "En **Usuarios disponibles** aparecen quienes cumplen el criterio. A la derecha, **Actividad** muestra las columnas de días **L, M, X, J, V, S y D**: marcá los días si la actividad los permite. Revisá la lista dos veces y recién después usá **Guardar**: guardar inscribe a los usuarios seleccionados."
+     "h": "Pase los alumnos y guarde",
+     "img": "x3c",
+     "m": [
+      "Flecha: pasa los marcados",
+      "Alumno ya inscrito",
+      "Columna L: día asignado"
+     ],
+     "t": "Marque a los alumnos de la izquierda y toque la **flecha** para pasarlos a la actividad. En el panel de la derecha aparece el **Tipo usuario/Clase** y las columnas de los días (L, M, X, J, V, S, D). La columna **L** se marca sola porque la actividad se dicta los lunes. Cuando termine, toque **Guardar** al pie de la página: el sistema confirma con «Registro guardado correctamente»."
     }
    ],
-   "atencao": "Guardar inscribe a los usuarios seleccionados en la actividad. Revisá la lista dos veces antes de guardar.",
-   "dica": "Si la lista de disponibles aparece vacía, revisá primero la agrupación y la actividad: el criterio de búsqueda combina todos los campos.",
+   "atencao": "Sin **Buscar** no aparecen los usuarios disponibles. Y si olvida tocar **Guardar** al pie, la inscripción no queda grabada aunque la vea en pantalla.",
+   "dica": "Antes de pasar alumnos, mire el contador **Límite inscripciones**: indica el cupo de la actividad: en la prueba, 20 lugares.",
    "quiz": [
     {
-     "q": "¿Qué elegís primero en Inscripciones?",
+     "q": "¿Qué hace la flecha de la pantalla de inscripciones?",
      "o": [
-      "Agrupación y actividad",
-      "Una circular",
-      "El ciclo lectivo"
+      "Pasa a los alumnos marcados a la actividad",
+      "Guarda la página",
+      "Busca alumnos"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué botón confirma las inscripciones?",
+     "q": "¿Qué muestra el contador Límite inscripciones?",
      "o": [
-      "Guardar",
-      "Imprimir",
-      "Eliminar"
+      "El cupo de la actividad",
+      "Los monitores asignados",
+      "Las faltas del período"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué conviene revisar si la lista de disponibles está vacía?",
+     "q": "¿Qué hay que hacer para que la inscripción quede grabada?",
      "o": [
-      "La agrupación y la actividad",
-      "El logo",
-      "El idioma"
+      "Tocar Guardar al pie de la página",
+      "Cerrar la ventana",
+      "Imprimir el listado"
      ],
      "c": 0
     }
@@ -1888,59 +1914,65 @@ window.DATA = {
    "passos": [
     {
      "h": "Busque a los inscritos en Usuarios",
-     "img": "x4-buscar",
+     "img": "x4a",
      "m": [
-      "Tipo de búsqueda: Inscritos",
-      "Filtrar por agrupación",
-      "Filtrar por actividad",
+      "Inscritos (por defecto)",
+      "Agrupación: TORNEOS",
+      "Actividad: Taller de Teatro PRUEBA",
       "Buscar"
      ],
-     "t": "En **Extracurriculares › Usuarios** la búsqueda por defecto es **Inscritos**. Las otras opciones son **Empleados**, **Responsables**, **Coordinadores** y **Monitores**. Filtrá por **agrupación** y **actividad**, y tocá **Buscar**."
+     "t": "En **Extracurriculares › Usuarios** la búsqueda arranca en **Inscritos**. Las otras opciones son **Empleados**, **Responsables**, **Coordinadores** y **Monitores**. Elija la **Agrupación** y la **Actividad**, y toque **Buscar**. En la prueba aparecen Antelo, Felix y Cipado, Eman, los dos alumnos que pasamos a la actividad en la guía de inscripciones."
     },
     {
-     "h": "Lea la ficha de inscritos",
-     "img": "x4-inscritos",
+     "h": "Lea la lista de inscritos",
+     "img": "x4c",
      "m": [
-      "Alumno inscripto",
+      "Alumno inscrito",
       "Tipo de usuario y clase",
-      "Día lunes",
-      "Día jueves",
-      "Imprimir el listado"
+      "Teléfono y correo (vacíos en la demo)",
+      "Imprimir"
      ],
-     "t": "Al abrir la actividad, la pestaña **Usuarios inscritos** muestra cada alumno con su **tipo de usuario y clase**. Las columnas **L M X J V S D** marcan con un punto los días en que participa, así que sirve para armar la lista de cada día sin revisar cada inscripción."
+     "t": "La tabla muestra el **Usuario inscrito**, su **Tipo usuario/Clase** (por ejemplo, Alumno/S1A) y las columnas **Teléfono** y **Correo electrónico**. En la demo esas dos columnas están vacías porque los alumnos de prueba no tienen esos datos cargados. Los días de cada inscripción no aparecen aquí: se ven en **Extracurriculares › Inscripciones**, en las columnas L, M, X, J, V, S y D."
     },
     {
      "h": "Imprima el listado",
-     "t": "**Imprimir** genera el listado para llevar al lugar de la actividad."
+     "img": "x4b",
+     "m": [
+      "PDF (por defecto)",
+      "Excel",
+      "Aceptar genera el informe",
+      "Cancelar"
+     ],
+     "t": "Marque a los alumnos (o la casilla del encabezado para todos) y toque **Imprimir**. El botón está apagado hasta que marca al menos uno. Se abre la ventana **Informes**: elija **PDF** o **Excel** y toque **Aceptar**. En la demo abrimos la ventana y la cancelamos para no generar un informe de prueba."
     }
    ],
-   "atencao": "El listado muestra a los inscritos, no a quienes asistieron. Para la asistencia de una sesión, usá Control de la sesión.",
-   "dica": "Imprimí el listado antes de cada sesión para que el monitor tenga a mano a quiénes espera.",
+   "atencao": "El listado muestra a los inscritos, no a quienes asistieron. Para la asistencia de una sesión, use Control de la sesión.",
+   "dica": "Si necesita editar el listado (por ejemplo, para agregar una columna de notas), elija Excel en la ventana Informes. Para llevarlo al aula, PDF.",
    "quiz": [
     {
-     "q": "¿Qué indican los puntos de las columnas de días?",
-     "o": [
-      "Que el alumno participa ese día",
-      "Que pagó",
-      "Que faltó"
-     ],
-     "c": 0
-    },
-    {
-     "q": "¿Para qué se usa Control de la sesión?",
-     "o": [
-      "Registrar la asistencia de cada sesión",
-      "Crear actividades",
-      "Cargar notas"
-     ],
-     "c": 0
-    },
-    {
-     "q": "¿Qué botón genera el listado en papel?",
+     "q": "¿Qué botón abre la ventana Informes para imprimir el listado?",
      "o": [
       "Imprimir",
       "Cerrar",
       "Eliminar"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Dónde se ven los días de cada inscripción?",
+     "o": [
+      "En Extracurriculares › Inscripciones",
+      "En Biblioteca › Catálogo",
+      "En Datos › Usuarios"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué formatos ofrece la ventana Informes?",
+     "o": [
+      "PDF y Excel",
+      "Word y PDF",
+      "Solo PDF"
      ],
      "c": 0
     }
@@ -1950,7 +1982,7 @@ window.DATA = {
    "id": "x5",
    "bloco": "extracurriculares",
    "titulo": "Control de sesiones y evaluación periódica",
-   "min": 4,
+   "min": 3,
    "nivel": "Intermedio",
    "perfis": [
     "docentes",
@@ -1969,57 +2001,66 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Control de la sesión",
-     "img": "x5-sesion",
+     "h": "Registre la asistencia de la sesión",
+     "img": "x5a",
      "m": [
       "Fecha de la sesión",
-      "Actividad de la sesión"
+      "Actividad",
+      "Asistencia",
+      "Ausencia",
+      "Retraso"
      ],
-     "t": "En **Extracurriculares › Control de la sesión** elegí la **fecha** (por defecto, el día de hoy) y la **actividad**. Con esos dos datos la pantalla muestra la sesión para registrar la asistencia."
+     "t": "En **Extracurriculares › Control de la sesión**, elija la **Fecha** y la **Actividad**. Aparece la lista de **Usuarios inscritos**, con las columnas **Asistencia**, **Ausencia** y **Retraso** para cada uno. Elija una fecha en que la actividad se dicte: en la prueba, con el martes 29/12 no apareció nadie, y con el lunes 28/12 aparecieron Antelo, Felix y Cipado, Eman."
+    },
+    {
+     "h": "Marque y valore la sesión",
+     "img": "x5b",
+     "m": [
+      "Valoración de Antelo, Felix",
+      "Cipado, Eman: retraso marcado y nota"
+     ],
+     "t": "Marque cada alumno y escriba, si quiere, una **Valoración de la sesión**. En la prueba, Antelo quedó con Asistencia y Cipado con Retraso y una nota. Un aviso en rojo recuerda que los datos no quedan registrados hasta tocar **Guardar**; al hacerlo aparece «Registro guardado correctamente»."
     },
     {
      "h": "Evaluación periódica",
-     "img": "x5-periodica",
+     "img": "x5c",
      "m": [
-      "Elegí la actividad",
-      "Elegí el período",
+      "Actividad (solo evaluables)",
+      "Periodo: Periodo 1 a 6 o Evaluación final",
       "Valoración del monitor",
+      "Valoración del coordinador",
       "Guardar"
      ],
-     "t": "En **Extracurriculares › Evaluación periódica** elegí la **actividad** y el **período**. La tabla muestra a cada inscrito con dos valoraciones: la del **monitor** y la del **coordinador**."
-    },
-    {
-     "h": "Guarde las valoraciones",
-     "t": "Cuando termines de cargar, usá **Guardar**. El botón queda deshabilitado mientras no haya datos cargados en la tabla."
+     "t": "En **Extracurriculares › Evaluación periódica**, elija la **Actividad** y el **Periodo** (Periodo 1 a 6 o Evaluación final). Para cada inscrito hay una **Valoración del monitor** y una **Valoración del coordinador**; al terminar, toque **Guardar**. Solo aparecen las actividades evaluables: en la lista de la demo aparecen Ajedrez y Robótica, pero no el Taller de Teatro PRUEBA, que dejamos sin marcar **Evaluable**. En Ajedrez, con el Periodo 1, aparece González, Felipe."
     }
    ],
-   "atencao": "Las valoraciones quedan asociadas al período elegido. Revisá el período antes de cargar.",
-   "dica": "Pedile al monitor su valoración antes de que el coordinador cargue la suya: así las dos miradas quedan separadas en la tabla.",
+   "atencao": "Las valoraciones de la evaluación periódica se cargan por periodo: revise el periodo elegido antes de guardar.",
+   "dica": "Cargue la asistencia de cada sesión en Control de la sesión. Así la evaluación periódica se apoya en un registro de lo que pasó en cada encuentro.",
    "quiz": [
     {
-     "q": "¿Qué dos valoraciones aparecen en la tabla?",
+     "q": "¿Qué indica el aviso en rojo en Control de sesiones?",
      "o": [
-      "Monitor y coordinador",
-      "Alumno y familia",
-      "Director y secretario"
+      "Que hay que tocar Guardar para registrar la asistencia",
+      "Que el alumno debe pagar",
+      "Que la actividad fue eliminada"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué se elige primero en Evaluación periódica?",
+     "q": "¿Por qué el Taller de Teatro PRUEBA no aparece en Evaluación periódica?",
      "o": [
-      "La actividad y el período",
-      "El monto",
-      "El aula"
+      "Porque no está marcado como Evaluable",
+      "Porque no tiene alumnos inscritos",
+      "Porque la fecha es incorrecta"
      ],
      "c": 0
     },
     {
-     "q": "¿Por qué Guardar puede aparecer deshabilitado?",
+     "q": "¿Qué opciones ofrece el campo Periodo?",
      "o": [
-      "Porque no hay datos cargados",
-      "Porque terminó el ciclo",
-      "Porque la demo está apagada"
+      "Periodo 1 a 6 y Evaluación final",
+      "Solo primer y segundo trimestre",
+      "De lunes a viernes"
      ],
      "c": 0
     }
@@ -2823,117 +2864,6 @@ window.DATA = {
     ]
    ]
   },
-  "x2-publico": {
-   "w": 1536,
-   "h": 695,
-   "f": "i04",
-   "pts": [
-    [
-     11.2,
-     51.5
-    ],
-    [
-     53.8,
-     71.1
-    ],
-    [
-     53.8,
-     83.5
-    ],
-    [
-     53.8,
-     94.7
-    ]
-   ]
-  },
-  "x4-buscar": {
-   "w": 1536,
-   "h": 695,
-   "f": "i06",
-   "pts": [
-    [
-     11.4,
-     46.8
-    ],
-    [
-     17.2,
-     56
-    ],
-    [
-     34.5,
-     56
-    ],
-    [
-     74.5,
-     66
-    ]
-   ]
-  },
-  "x4-inscritos": {
-   "w": 1536,
-   "h": 695,
-   "f": "i05",
-   "pts": [
-    [
-     16.3,
-     55.5
-    ],
-    [
-     52.1,
-     55.5
-    ],
-    [
-     69.1,
-     55.5
-    ],
-    [
-     73.8,
-     55.5
-    ],
-    [
-     69.1,
-     65
-    ]
-   ]
-  },
-  "x5-sesion": {
-   "w": 1536,
-   "h": 695,
-   "f": "i07",
-   "pts": [
-    [
-     17.3,
-     50.9
-    ],
-    [
-     37.5,
-     50.9
-    ]
-   ]
-  },
-  "x5-periodica": {
-   "w": 1536,
-   "h": 695,
-   "f": "i08",
-   "pts": [
-    [
-     20.1,
-     48.6
-    ],
-    [
-     43.3,
-     48.6
-    ],
-    [
-     43.4,
-     67.1
-    ],
-    [
-     76.2,
-     84.9
-    ]
-   ]
-  },
   "me1-espacio": {
    "w": 1536,
    "h": 695,
@@ -3387,29 +3317,6 @@ window.DATA = {
     ]
    ],
    "f": "i40"
-  },
-  "inscripciones": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     20.1,
-     48.8
-    ],
-    [
-     43.3,
-     48.8
-    ],
-    [
-     66.4,
-     48.8
-    ],
-    [
-     15,
-     87.3
-    ]
-   ],
-   "f": "i41"
   },
   "i44": {
    "w": 1536,
@@ -4179,6 +4086,274 @@ window.DATA = {
     [
      74.8,
      69.3
+    ]
+   ]
+  },
+  "x2a": {
+   "w": 1536,
+   "h": 639,
+   "f": "x2a",
+   "pts": [
+    [
+     9.8,
+     63.6
+    ],
+    [
+     8.8,
+     70.7
+    ],
+    [
+     53.8,
+     77.3
+    ]
+   ]
+  },
+  "x2b": {
+   "w": 1536,
+   "h": 639,
+   "f": "x2b",
+   "pts": [
+    [
+     53.8,
+     27.9
+    ],
+    [
+     53.8,
+     42
+    ],
+    [
+     53.8,
+     56.2
+    ]
+   ]
+  },
+  "x2c": {
+   "w": 1536,
+   "h": 639,
+   "f": "x2c",
+   "pts": [
+    [
+     38.9,
+     30.1
+    ],
+    [
+     48.8,
+     30.1
+    ],
+    [
+     67.7,
+     23.9
+    ],
+    [
+     67.7,
+     32.4
+    ],
+    [
+     38.1,
+     49.9
+    ],
+    [
+     59.4,
+     49.9
+    ]
+   ]
+  },
+  "x3a": {
+   "w": 1536,
+   "h": 639,
+   "f": "x3a",
+   "pts": [
+    [
+     20.1,
+     53.1
+    ],
+    [
+     43.3,
+     53.1
+    ],
+    [
+     66.5,
+     53.1
+    ]
+   ]
+  },
+  "x3b": {
+   "w": 1536,
+   "h": 639,
+   "f": "x3b",
+   "pts": [
+    [
+     20.1,
+     53.1
+    ],
+    [
+     43.3,
+     53.1
+    ],
+    [
+     20.1,
+     63.8
+    ],
+    [
+     74.5,
+     82.8
+    ]
+   ]
+  },
+  "x3c": {
+   "w": 1536,
+   "h": 639,
+   "f": "x3c",
+   "pts": [
+    [
+     40.2,
+     50.8
+    ],
+    [
+     47.1,
+     54.3
+    ],
+    [
+     65.8,
+     54.3
+    ]
+   ]
+  },
+  "x4a": {
+   "w": 1536,
+   "h": 639,
+   "f": "x4a",
+   "pts": [
+    [
+     9.5,
+     50.9
+    ],
+    [
+     17.1,
+     60.9
+    ],
+    [
+     34.5,
+     60.9
+    ],
+    [
+     74.5,
+     71.8
+    ]
+   ]
+  },
+  "x4b": {
+   "w": 1536,
+   "h": 639,
+   "f": "x4b",
+   "pts": [
+    [
+     46.6,
+     53.4
+    ],
+    [
+     50.1,
+     53.4
+    ],
+    [
+     53.9,
+     62.9
+    ],
+    [
+     61,
+     62.9
+    ]
+   ]
+  },
+  "x4c": {
+   "w": 1536,
+   "h": 639,
+   "f": "x4c",
+   "pts": [
+    [
+     11.7,
+     51.2
+    ],
+    [
+     27.6,
+     51.2
+    ],
+    [
+     45.6,
+     51.2
+    ],
+    [
+     76.1,
+     44.4
+    ]
+   ]
+  },
+  "x5a": {
+   "w": 1536,
+   "h": 639,
+   "f": "x5a",
+   "pts": [
+    [
+     16.9,
+     55.4
+    ],
+    [
+     37.5,
+     55.4
+    ],
+    [
+     34,
+     83.4
+    ],
+    [
+     38.7,
+     83.4
+    ],
+    [
+     43.4,
+     83.4
+    ]
+   ]
+  },
+  "x5b": {
+   "w": 1536,
+   "h": 639,
+   "f": "x5b",
+   "pts": [
+    [
+     62.6,
+     83.4
+    ],
+    [
+     62.6,
+     91.4
+    ]
+   ]
+  },
+  "x5c": {
+   "w": 1536,
+   "h": 639,
+   "f": "x5c",
+   "pts": [
+    [
+     20.1,
+     53.1
+    ],
+    [
+     43.2,
+     53.1
+    ],
+    [
+     43.3,
+     80.9
+    ],
+    [
+     67.3,
+     80.9
+    ],
+    [
+     76.1,
+     95.6
     ]
    ]
   }
