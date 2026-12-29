@@ -850,81 +850,93 @@ window.DATA = {
   {
    "id": "g2",
    "bloco": "gestion",
-   "titulo": "Asignar y cargar conceptos: asignación e imputación",
+   "titulo": "Asignar conceptos a alumnos",
    "min": 4,
    "nivel": "Intermedio",
    "perfis": [
     "secretaria",
     "direccion"
    ],
-   "objetivo": "Entender la diferencia entre asignar un concepto, imputarlo a la cuenta y facturarlo, y saber cuándo usar cada pantalla.",
+   "objetivo": "Asignar un concepto de una agrupación a un grupo de alumnos, guardarlo y comprobarlo después en la pestaña Individual.",
    "tags": [
     "asignaciones",
-    "imputación",
-    "imputar",
     "conceptos",
-    "cuotas",
-    "comedor",
-    "seguro",
-    "uniforme",
-    "becas",
-    "individual",
-    "grupal",
-    "facturado",
-    "familiar imputado"
+    "agrupación",
+    "Aranceles",
+    "Cuota Secundaria",
+    "guardar",
+    "Individual"
    ],
    "passos": [
     {
-     "h": "Asignaciones: quién debe qué",
-     "img": "asignaciones",
+     "h": "Elija los criterios en General",
+     "img": "i45",
      "m": [
-      "Agrupación: Aranceles en este ejemplo",
+      "Agrupación: Aranceles",
       "Concepto: Cuota Secundaria",
       "Tipo de usuario: Alumno",
-      "Usuarios disponibles: todavía sin el concepto asignado"
+      "Año/grado: el grado a asignar",
+      "Buscar: lista los usuarios disponibles"
      ],
-     "t": "En **Gestión económica › Asignaciones** elegís la **agrupación** (en la demo, Aranceles, Comedor, EXTRAS, Salidas o Talleres, entre otras), el **concepto** (por ejemplo, Cuota Secundaria) y el **tipo de usuario**. Las pestañas **General**, **Individual**, **EXTRACURRICULARES** y **Becas** separan los casos."
+     "t": "Vaya a **Gestión económica › Asignaciones** y abra la pestaña **General**. Elija la **agrupación**, el **concepto**, el **tipo de usuario** y el **año/grado**, y pulse **Buscar**. En la demo, con Aranceles, Cuota Secundaria, Alumno y 1ero TURNO MAÑANA aparecen tres alumnos disponibles."
     },
     {
-     "h": "Asignar y quitar",
-     "t": "En la lista de la izquierda aparecen los **usuarios disponibles** y en la derecha los **asignados**. Las flechas pasan usuarios de un lado a otro, y los contadores muestran cuántos quedaron asignados. Asignar un concepto genera cargos: hacelo solo cuando estés seguro de la agrupación y el concepto."
+     "h": "Pase los alumnos a asignados",
+     "img": "i46",
+     "m": [
+      "Flecha →: pasa a los alumnos marcados a la lista de asignados",
+      "Alumno ya en asignados: Bonda, Camilo",
+      "Usuarios totales asignados: el contador se actualiza al mover"
+     ],
+     "t": "Marque uno o varios alumnos de la izquierda y pulse la **flecha** para pasarlos a la derecha. Los que están a la derecha son los **asignados**; el contador **Usuarios totales asignados** cambia al momento. Todavía no está guardado."
     },
     {
-     "h": "Imputación: cargar el cargo en la cuenta",
-     "t": "En **Gestión económica › Imputación** se carga el cargo en la cuenta de cada usuario. Las vistas son **Grupal**, **Consumos**, **Ver por concepto** y **Ver por período**; la pestaña **EXTRACURRICULARES** imputa las actividades. La pantalla distingue **Imputado**, **Facturado** y **Familiar imputado**: un cargo imputado todavía no está necesariamente facturado."
+     "h": "Guarde los cambios",
+     "img": "i47",
+     "m": [
+      "Guardar: registra la asignación",
+      "Aviso de confirmación: «Registros actualizados correctamente»"
+     ],
+     "t": "Pulse **Guardar**, abajo a la derecha. Aparece el aviso **Registros actualizados correctamente**. Si sale de la pantalla antes de guardar, el navegador pregunta si desea continuar porque hay cambios sin guardar."
     },
     {
-     "h": "Cuándo usar cada pantalla",
-     "t": "| Pantalla | Para qué sirve |\n|---|---|\n| **Asignaciones** | Definir quién debe pagar cada concepto |\n| **Imputación** | Cargar el cargo en la cuenta |\n| **Facturación** | Emitir el lote de comprobantes |"
+     "h": "Compruebe la asignación en Individual",
+     "img": "i48",
+     "m": [
+      "Agrupación: al elegir Aranceles se muestran sus conceptos",
+      "Conceptos asignados: 1 en el contador",
+      "Marca verde: Cuota Secundaria asignada a Bonda, Camilo"
+     ],
+     "t": "Para comprobar un alumno, abra la pestaña **Individual**, busque su nombre con **Tipo de usuario: Alumno** y elija la **agrupación**. En la columna **Asignado**, la marca verde indica que el concepto está asignado. En la demo, Bonda, Camilo (1TM) tiene Cuota Secundaria asignada y el contador marca **Conceptos asignados: 1**."
     }
    ],
-   "atencao": "Eliminar una imputación cambia la cuenta de la familia. Antes de borrar, revisá el estado de cuenta y pedí confirmación a la dirección.",
-   "dica": "Para cargar un concepto a muchos usuarios, usá la vista Grupal de Imputación y después revisá un caso individual en el estado de cuenta.",
+   "atencao": "Asignar un concepto genera cargos en la cuenta del alumno. Revise la agrupación, el concepto y el grado antes de guardar.",
+   "dica": "Guarde después de cada grupo de cambios. Comprobar la asignación en Individual le confirma que el concepto quedó en la cuenta del alumno.",
    "quiz": [
     {
-     "q": "¿Qué pantalla define quién debe pagar un concepto?",
+     "q": "¿Qué botón registra la asignación de los alumnos pasados a la derecha?",
      "o": [
-      "Asignaciones",
-      "Biblioteca",
-      "Circulares"
+      "Guardar",
+      "Buscar",
+      "Importar"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué significa Imputado en la leyenda?",
+     "q": "¿Qué aviso aparece tras guardar correctamente?",
      "o": [
-      "El cargo ya está cargado en la cuenta",
-      "La familia pagó",
-      "La factura fue impresa"
+      "Registros actualizados correctamente",
+      "No hay resultados para el listado",
+      "Atención: sin conceptos imputados"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué vista sirve para cargar un concepto a muchos usuarios a la vez?",
+     "q": "¿Dónde se comprueba la asignación de un alumno concreto?",
      "o": [
-      "Grupal",
-      "Ver por período",
-      "Listados"
+      "En la pestaña Individual, con la marca verde en Asignado",
+      "En Facturación, en el paso 1",
+      "En Consumos, con el día de la semana"
      ],
      "c": 0
     }
@@ -3567,6 +3579,86 @@ window.DATA = {
     [
      59.9,
      70.1
+    ]
+   ]
+  },
+  "i45": {
+   "w": 1536,
+   "h": 695,
+   "f": "i45",
+   "pts": [
+    [
+     17.1,
+     56.4
+    ],
+    [
+     34.5,
+     56.4
+    ],
+    [
+     17.1,
+     66.3
+    ],
+    [
+     34.5,
+     66.3
+    ],
+    [
+     74.5,
+     86.5
+    ]
+   ]
+  },
+  "i46": {
+   "w": 1536,
+   "h": 695,
+   "f": "i46",
+   "pts": [
+    [
+     43.2,
+     44.9
+    ],
+    [
+     55.3,
+     47.5
+    ],
+    [
+     60.9,
+     34.2
+    ]
+   ]
+  },
+  "i47": {
+   "w": 1536,
+   "h": 695,
+   "f": "i47",
+   "pts": [
+    [
+     75.8,
+     49.9
+    ],
+    [
+     84,
+     23
+    ]
+   ]
+  },
+  "i48": {
+   "w": 1536,
+   "h": 639,
+   "f": "i48",
+   "pts": [
+    [
+     70.6,
+     52.4
+    ],
+    [
+     47.3,
+     90.6
+    ],
+    [
+     60.5,
+     61.3
     ]
    ]
   }
