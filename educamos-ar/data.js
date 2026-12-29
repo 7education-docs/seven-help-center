@@ -2452,7 +2452,7 @@ window.DATA = {
     "direccion",
     "secretaria"
    ],
-   "objetivo": "Consultar los préstamos de un usuario por período, incluidos los retrasos y las bajas.",
+   "objetivo": "Consultar los préstamos de un período, filtrando por fechas y por usuario, y ver los retrasos.",
    "tags": [
     "consulta",
     "préstamos",
@@ -2462,30 +2462,40 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra Consulta de préstamos",
-     "t": "En **Biblioteca**, elegí **Consulta de préstamos**. La pantalla tiene la pestaña **Consulta por usuario** y el bloque **Criterios de búsqueda**.",
-     "img": "b4-consulta",
+     "h": "Abra Biblioteca › Consulta de préstamos",
+     "img": "b4a",
      "m": [
       "Tipo de usuario",
-      "Fecha de préstamo",
-      "Mostrar usuarios dados de baja",
+      "Fecha préstamo desde",
       "Buscar"
-     ]
+     ],
+     "t": "La pantalla se titula **Consulta de préstamos** y tiene la pestaña **Consulta por usuario**. Elija el **tipo de usuario**. Por defecto, la fecha de préstamo va desde 14 días atrás hasta hoy."
     },
     {
      "h": "Defina el período",
-     "t": "La **Fecha préstamo desde** y **hasta** vienen cargadas con un rango reciente. Cambialas si necesitás otro período. También podés filtrar por **Fecha devolución desde** y **hasta**."
+     "img": "b4b",
+     "m": [
+      "Fecha préstamo: desde y hasta",
+      "Fecha devolución desde",
+      "Buscar"
+     ],
+     "t": "Acote el período con **Fecha préstamo desde / hasta** y, si quiere ver lo devuelto, con **Fecha devolución desde / hasta**. Después pulse **Buscar**. Si deja **Nombre y apellido** vacío, la consulta trae a todos los usuarios del tipo elegido."
     },
     {
-     "h": "Busque y revise los retrasos",
-     "t": "Marcá **Mostrar solo los retrasos** si querés ver únicamente los préstamos vencidos y tocá **Buscar**. Para incluir usuarios que ya no están activos, marcá **Mostrar usuarios dados de baja**."
+     "h": "Lea el listado",
+     "img": "b4c",
+     "m": [
+      "Columna Usuario",
+      "Columna Días de retraso"
+     ],
+     "t": "El listado muestra usuario, división, código y título del catálogo, número de control y código del ejemplar, fechas de préstamo y devolución, y **Días de retraso**. Los retrasos se marcan en color rosado y **Mostrar solo los retrasos** filtra solo esos casos."
     }
    ],
-   "atencao": "Si no aparece un préstamo, revisá primero el rango de fechas de préstamo y devolución antes de suponer que no existe.",
-   "dica": "Para una lista de retrasos del mes, dejá el rango de préstamo amplio, marcá **Mostrar solo los retrasos** y revisá la fecha de devolución de cada uno.",
+   "atencao": "En la demo, la consulta del 29/12/2026 no mostró el préstamo que se hizo y devolvió ese mismo día, ni con el usuario ni sin nombre. Si un préstamo no aparece, revise el rango de fechas y el tipo de usuario, y consulte con el área de soporte antes de suponer que no existe.",
+   "dica": "Para una lista de retrasos, deje el rango de préstamo amplio, marque Mostrar solo los retrasos y revise la fecha de devolución de cada uno.",
    "quiz": [
     {
-     "q": "¿Qué casilla muestra solo los préstamos vencidos?",
+     "q": "¿Qué casilla muestra solo los préstamos con retraso?",
      "o": [
       "Mostrar solo los retrasos",
       "Mostrar usuarios dados de baja",
@@ -3135,29 +3145,6 @@ window.DATA = {
     ]
    ],
    "f": "i16"
-  },
-  "b4-consulta": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     20.1,
-     56.4
-    ],
-    [
-     17.2,
-     78.8
-    ],
-    [
-     55.9,
-     66.2
-    ],
-    [
-     74.2,
-     88.9
-    ]
-   ],
-   "f": "i19"
   },
   "ex2-comparar": {
    "w": 1536,
@@ -4069,6 +4056,59 @@ window.DATA = {
     [
      80,
      37.6
+    ]
+   ]
+  },
+  "b4a": {
+   "w": 1536,
+   "h": 639,
+   "f": "i70",
+   "pts": [
+    [
+     20.1,
+     61.4
+    ],
+    [
+     17.1,
+     85.8
+    ],
+    [
+     74.2,
+     96.6
+    ]
+   ]
+  },
+  "b4b": {
+   "w": 1536,
+   "h": 639,
+   "f": "i71",
+   "pts": [
+    [
+     17.1,
+     54.5
+    ],
+    [
+     51.9,
+     54.5
+    ],
+    [
+     74.2,
+     65.4
+    ]
+   ]
+  },
+  "b4c": {
+   "w": 1536,
+   "h": 639,
+   "f": "i71",
+   "pts": [
+    [
+     13,
+     79.3
+    ],
+    [
+     75.4,
+     79.3
     ]
    ]
   }
