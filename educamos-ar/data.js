@@ -324,7 +324,7 @@ window.DATA = {
      "t": "Las pestañas **Asignación**, **Vista por usuario**, **Control de presencia** y **Listados** no se abrieron en esta guía, para no modificar datos de la demo. Antes de cargar alumnos, revisá cada una con la administración del colegio."
     }
    ],
-   "atencion": "En la demo el módulo está activo y tiene un prestador cargado. Antes de usarlo en tu colegio, confirmá con la administración que el servicio esté habilitado.",
+   "atencao": "En la demo el módulo está activo y tiene un prestador cargado. Antes de usarlo en tu colegio, confirmá con la administración que el servicio esté habilitado.",
    "dica": "Cargá primero los prestadores y sus asientos, y recién después asigná alumnos. Así la pestaña Asignación tiene datos para trabajar.",
    "quiz": [
     {
@@ -1343,7 +1343,7 @@ window.DATA = {
      "t": "Las pantallas **Grupos de Teams y O365** y **Sitios de trabajo** funcionan igual. En **Grupos de Teams y O365** hay dos pestañas, **Teams por asignatura** y **Grupos O365**, y un contador de registros con paginación. En la demo hay 157 registros, entre materias como Filosofía o Historia y actividades como AJEDREZ. Las acciones son Crear, Sincronización, Usuarios, Eliminar, Vincular, Recuperar y Archivar/Desarchivar."
     }
    ],
-   "atencion": "La propia pantalla avisa que los cambios de configuración requieren sincronización entre Educamos y O365, que no son inmediatos y pueden demorarse unos minutos. Esperá antes de reclamar que no se ven los cambios.",
+   "atencao": "La propia pantalla avisa que los cambios de configuración requieren sincronización entre Educamos y O365, que no son inmediatos y pueden demorarse unos minutos. Esperá antes de reclamar que no se ven los cambios.",
    "dica": "El aviso \"Alguno de los usuarios no tiene su cuenta de Workspace vinculada\" indica que falta vincular la cuenta de una persona. Revisá su perfil antes de volver a sincronizar.",
    "quiz": [
     {
@@ -1413,7 +1413,7 @@ window.DATA = {
      "t": "Elegí **Diaria** o **Semanal** y, si corresponde, la **Hora de envío de notificaciones** (hh y mm). Estos valores definen cuándo salen los avisos, así que revisalos antes de habilitar el servicio."
     }
    ],
-   "atencion": "Activar el servicio de novedades y el botón Activar notificaciones envía correos a las familias. No los actives en pruebas ni sin validar la firma, los textos legales, la frecuencia y la hora.",
+   "atencao": "Activar el servicio de novedades y el botón Activar notificaciones envía correos a las familias. No los actives en pruebas ni sin validar la firma, los textos legales, la frecuencia y la hora.",
    "dica": "Antes de activar, completá la configuración de firma y textos legales y cargá una frecuencia y una hora de envío que el equipo haya acordado.",
    "quiz": [
     {
@@ -1485,7 +1485,7 @@ window.DATA = {
      "t": "En **Comunicaciones**, **Auditoría Publicaciones** abre **Auditoria**, con la pestaña **Boletines**. Tiene dos grupos de botones (SPR y SEC) y criterios de **Nivel Educativo** y **Evaluación**. La opción **Sólo alumnos sin boletín descargado** muestra a quienes todavía no bajaron su boletín. La tabla indica Alumno, Clase, Generado, Ver boletín, Descargado y Descargado por."
     }
    ],
-   "atencion": "La aceptación de políticas la hace cada alumno o familia desde su acceso. Desde esta pantalla solo se consulta; no se acepta nada por otra persona.",
+   "atencao": "La aceptación de políticas la hace cada alumno o familia desde su acceso. Desde esta pantalla solo se consulta; no se acepta nada por otra persona.",
    "dica": "Para una lista de pendientes para preceptoría, combiná el nivel educativo con **Mostrar alumnos sin aceptación**.",
    "quiz": [
     {
@@ -2040,7 +2040,7 @@ window.DATA = {
      ]
     }
    ],
-   "atencion": "Eliminar un conjunto de respuestas puede dejar sin respaldo las preguntas que lo usan. Copiarlo es más seguro cuando querés una variante.",
+   "atencao": "Eliminar un conjunto de respuestas puede dejar sin respaldo las preguntas que lo usan. Copiarlo es más seguro cuando querés una variante.",
    "dica": "Para comparar dos ciclos de la misma encuesta, cambiá el ciclo lectivo en cada pasada y conservá el nombre abreviado para reconocerlas.",
    "quiz": [
     {
@@ -2259,7 +2259,7 @@ window.DATA = {
      "t": "Cuando el préstamo está seleccionado, tocá **Siguiente** para pasar a **Finalización**, donde se completa la devolución."
     }
    ],
-   "atencion": "Validar un código o pasar a Finalización cambia el estado del préstamo. Confirmá con el ejemplar en la mano antes de finalizar.",
+   "atencao": "Validar un código o pasar a Finalización cambia el estado del préstamo. Confirmá con el ejemplar en la mano antes de finalizar.",
    "dica": "Buscar por código es más rápido cuando el alumno trae el ejemplar con la etiqueta. Por usuario sirve cuando no la tiene.",
    "quiz": [
     {
@@ -2330,7 +2330,7 @@ window.DATA = {
      "t": "Marcá **Mostrar solo los retrasos** si querés ver únicamente los préstamos vencidos y tocá **Buscar**. Para incluir usuarios que ya no están activos, marcá **Mostrar usuarios dados de baja**."
     }
    ],
-   "atencion": "Si no aparece un préstamo, revisá primero el rango de fechas de préstamo y devolución antes de suponer que no existe.",
+   "atencao": "Si no aparece un préstamo, revisá primero el rango de fechas de préstamo y devolución antes de suponer que no existe.",
    "dica": "Para una lista de retrasos del mes, dejá el rango de préstamo amplio, marcá **Mostrar solo los retrasos** y revisá la fecha de devolución de cada uno.",
    "quiz": [
     {
@@ -2408,7 +2408,7 @@ window.DATA = {
      "t": "En **Est. cuenta** se abre **Estado de cuenta**. Primero elegís el **Responsable económico** y, si hace falta, la **razón social** (por ejemplo, CUENTA PRINCIPAL), el rango de **fechas**, el **tipo de comprobante** (Factura, Nota de crédito, Nota de débito o Recibo) y el **estado** (Impago o Pago). El listado de **Comprobantes** y el **Saldo a la fecha** se actualizan con la búsqueda. Desde ahí también se puede **Imprimir**."
     }
    ],
-   "atencion": "El botón **Pagar en línea** de Estado de cuenta inicia un pago real. Usalo solo cuando la familia o el responsable lo pidan expresamente, y verificá el comprobante antes de confirmar.",
+   "atencao": "El botón **Pagar en línea** de Estado de cuenta inicia un pago real. Usalo solo cuando la familia o el responsable lo pidan expresamente, y verificá el comprobante antes de confirmar.",
    "dica": "Si una circular no aparece en la lista, probá ampliar el rango de fechas en los filtros antes de pensar que no fue publicada.",
    "quiz": [
     {
@@ -2480,7 +2480,7 @@ window.DATA = {
      "t": "En el margen derecho están **Crear**, **Configurar**, **Usuarios** y **Sincronizar usuarios**. Además, **Reintentar** vuelve a intentar un grupo que falló. Para entender qué hace cada una, mirá primero el estado del grupo en la tabla."
     }
    ],
-   "atencion": "Crear, sincronizar o reintentar un grupo genera cambios en el sistema y puede tardar. Antes de usar esas acciones, confirmá con el responsable de la asignatura qué grupo corresponde.",
+   "atencao": "Crear, sincronizar o reintentar un grupo genera cambios en el sistema y puede tardar. Antes de usar esas acciones, confirmá con el responsable de la asignatura qué grupo corresponde.",
    "dica": "Un grupo en estado Fallido suele necesitar **Reintentar** después de revisar a qué usuarios no se pudo vincular.",
    "quiz": [
     {
@@ -2552,7 +2552,7 @@ window.DATA = {
      "t": "La tabla muestra **Fecha**, **Estado**, **Categoría**, **Asunto**, **Destinatario**, **Solicitante**, **Fecha cierre** y **Vencimiento**. En la demo, con el filtro Pendiente, aparecen dos trámites informativos de un mismo alumno. Con **Crear** se inicia un trámite nuevo, **Eliminar** borra los seleccionados e **Imprimir** genera el listado."
     }
    ],
-   "atencion": "Crear o eliminar un trámite cambia los registros de la secretaría. Para practicar, usá la demo solo con el listado y no con botones de creación o eliminación.",
+   "atencao": "Crear o eliminar un trámite cambia los registros de la secretaría. Para practicar, usá la demo solo con el listado y no con botones de creación o eliminación.",
    "dica": "Para ver lo que espera respuesta, filtrá por **Estado: Pendiente** y revisá también los trámites con **Vencimiento** cercano.",
    "quiz": [
     {
