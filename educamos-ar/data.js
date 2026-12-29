@@ -770,13 +770,13 @@ window.DATA = {
    "id": "g1",
    "bloco": "gestion",
    "titulo": "Estado de cuenta de un responsable económico",
-   "min": 3,
+   "min": 4,
    "nivel": "Principiante",
    "perfis": [
     "secretaria",
     "direccion"
    ],
-   "objetivo": "Consultar la deuda y los pagos de un responsable económico antes de atender a una familia.",
+   "objetivo": "Consultar los comprobantes, la deuda y los pagos de un responsable económico antes de atender a una familia.",
    "tags": [
     "estado de cuenta",
     "recibos",
@@ -789,41 +789,72 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Gestión económica › Est. cuenta",
-     "t": "En **Gestión económica › Est. cuenta** la pantalla se titula «Estado de cuenta - Búsquedas** y tiene dos pestañas: **Responsable económico** y **Alumno**. En Responsable económico elegís el tipo: **Alumno**, **Empleado**, **Padre o Tutor**, **Externo** o **Prematriculados**. En la demo, buscar con el tipo Padre o Tutor no devolvió ningún responsable: si la familia no aparece, probá buscando por el alumno."
+     "img": "c1a",
+     "m": [
+      "Pestaña Responsable económico",
+      "Pestaña Alumno",
+      "Apellido y nombre del responsable"
+     ],
+     "t": "La pantalla se titula **Estado de cuenta - Búsquedas**. Tiene dos pestañas: **Responsable económico**, para buscar por la persona que paga, y **Alumno**, para buscar por el alumno."
+    },
+    {
+     "h": "Busque al responsable",
+     "img": "c1b",
+     "m": [
+      "Apellido y nombre: escriba el apellido",
+      "Buscar",
+      "Responsable en el listado"
+     ],
+     "t": "En **Apellido y nombre del responsable** escriba el apellido, por ejemplo **Bonda**, y pulse **Buscar**. El contador **Total de responsables económicos** indica cuántos coinciden. Pulse el nombre para abrir su estado de cuenta."
+    },
+    {
+     "h": "Ajuste el período y los filtros",
+     "img": "c1c",
+     "m": [
+      "Fecha desde y Fecha hasta: período consultado",
+      "Razón social y tipo de comprobante: filtros opcionales",
+      "Buscar"
+     ],
+     "t": "El estado de cuenta se abre con el período por defecto (en la demo, del **1/2/2026** al **31/1/2027**). Puede cambiar las fechas, filtrar por **razón social**, **tipo de comprobante** o **estado**, y después pulsar **Buscar**."
+    },
+    {
+     "h": "Lea la tabla de comprobantes",
+     "img": "c1d",
+     "m": [
+      "Columnas: emisión, tipo, número, período, vencimiento, débitos, créditos y saldo",
+      "Sin comprobantes: la tabla queda vacía"
+     ],
+     "t": "La tabla **Comprobantes** muestra cada factura o recibo con sus **débitos**, **créditos** y **saldo**. En la demo, Camilo Bonda no tiene todavía comprobantes en el período: la tabla dice **No hay resultados para el listado**. Esto ocurre porque aún no hay cargos imputados; con cargos, verá las filas."
     },
     {
      "h": "Busque por alumno",
      "img": "estado-cuenta-busqueda",
      "m": [
-      "Nombre y apellido: escribí el apellido o el nombre",
+      "Nombre y apellido: escriba el apellido o el nombre",
       "Buscar: consulta el estado de cuenta",
       "Icono de dependientes: abre la lista de alumnos a cargo"
      ],
-     "t": "En la pestaña **Alumno** escribí el apellido o el nombre (por ejemplo «Bonda**) y pulsá **Buscar**. Aparece el alumno con un ícono que abre sus dependientes económicos."
+     "t": "En la pestaña **Alumno** escriba el apellido o el nombre del alumno y pulse **Buscar**. Aparece el alumno con un ícono que abre sus dependientes económicos."
     },
     {
-     "h": "Dependientes económicos",
+     "h": "Revise los dependientes económicos",
      "img": "estado-cuenta-dependientes",
      "m": [
       "Dependientes económicos: alumnos que dependen de este responsable",
       "Cerrar: cierra la ventana sin cambios"
      ],
-     "t": "El diálogo **Dependientes económicos** muestra los alumnos que dependen de ese responsable, con su división entre paréntesis (en la demo, «Bonda, Camilo (1TM)**). Cerralo con **Cerrar** cuando termines."
-    },
-    {
-     "h": "Lea el resultado",
-     "t": "Revisá el estado de cuenta para saber si la consulta es por un cargo imputado, por un pago pendiente o por un recibo ya cobrado."
+     "t": "El diálogo **Dependientes económicos** muestra los alumnos que dependen de ese responsable, con su división entre paréntesis. Cierre la ventana con **Cerrar** cuando termine."
     }
    ],
-   "atencao": "Antes de informar un monto, confirmá que el responsable es el correcto: un mismo alumno puede tener más de un responsable.",
-   "dica": "Si la familia no reconoce un cargo, mirá primero la asignación o la imputación (lección Asignar y cargar conceptos) y recién después el estado de cuenta.",
+   "atencao": "Antes de informar un monto, confirme que el responsable es el correcto: un mismo alumno puede tener más de un responsable económico.",
+   "dica": "Si la familia no reconoce un cargo, revise primero la asignación del concepto (lección Asignar conceptos a alumnos) o la imputación, y después el estado de cuenta.",
    "quiz": [
     {
-     "q": "¿Qué responsable elegir para una consulta de la familia?",
+     "q": "¿Dónde se busca un responsable económico para ver su cuenta?",
      "o": [
-      "Padre o Tutor",
-      "Externo",
-      "Empleado"
+      "En la pestaña Responsable económico, por apellido y nombre",
+      "En Biblioteca",
+      "En Mi agenda"
      ],
      "c": 0
     },
@@ -837,11 +868,11 @@ window.DATA = {
      "c": 0
     },
     {
-     "q": "¿Qué pantalla ayuda a explicar un cargo que la familia no reconoce?",
+     "q": "¿Qué significa que la tabla Comprobantes esté vacía en el período?",
      "o": [
-      "Asignaciones o Imputación",
-      "Biblioteca",
-      "Encuestas"
+      "Que todavía no hay comprobantes en ese período",
+      "Que el sistema está roto",
+      "Que el alumno está dado de baja"
      ],
      "c": 0
     }
@@ -3754,6 +3785,86 @@ window.DATA = {
     [
      84.6,
      25
+    ]
+   ]
+  },
+  "c1a": {
+   "w": 1536,
+   "h": 639,
+   "f": "i55",
+   "pts": [
+    [
+     12.8,
+     39.7
+    ],
+    [
+     21.1,
+     39.7
+    ],
+    [
+     17.1,
+     61.4
+    ]
+   ]
+  },
+  "c1b": {
+   "w": 1536,
+   "h": 639,
+   "f": "i56",
+   "pts": [
+    [
+     17.1,
+     61.4
+    ],
+    [
+     74.5,
+     61.4
+    ],
+    [
+     10.4,
+     89.7
+    ]
+   ]
+  },
+  "c1c": {
+   "w": 1536,
+   "h": 639,
+   "f": "i58",
+   "pts": [
+    [
+     14.3,
+     60.4
+    ],
+    [
+     25.9,
+     60.4
+    ],
+    [
+     40.4,
+     60.4
+    ],
+    [
+     74.5,
+     71.4
+    ]
+   ]
+  },
+  "c1d": {
+   "w": 1536,
+   "h": 639,
+   "f": "i57",
+   "pts": [
+    [
+     15,
+     48.9
+    ],
+    [
+     65.1,
+     48.9
+    ],
+    [
+     39.4,
+     55.1
     ]
    ]
   }
