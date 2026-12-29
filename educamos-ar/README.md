@@ -16,7 +16,7 @@ img/            Logo y capturas de pantalla de las lecciones (i01 … i13)
 
 ## Estado
 
-- 30 lecciones en 9 temas activos: Comience, Datos, Evaluación, Gestión económica, Comunicaciones, Extracurriculares, Excelencia, Biblioteca y Mi espacio y mensajería.
+- 32 lecciones en 9 temas activos: Comience, Datos, Evaluación, Gestión económica, Comunicaciones, Extracurriculares, Excelencia, Biblioteca y Mi espacio y mensajería (Transporte se documenta dentro de Datos).
 - Perfiles documentados: Directivos, Secretaría, Preceptores y Docentes.
 - Pendiente: los perfiles Estudiantes y Familias (aparecen como "Próximamente"). Su vista no se pudo observar con la cuenta de la demo, que es de personal.
 - Sin vídeos por ahora. Las lecciones se basan en la demo de Argentina y los manuales se usaron como referencia secundaria.

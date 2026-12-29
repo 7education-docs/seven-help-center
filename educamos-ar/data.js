@@ -269,6 +269,77 @@ window.DATA = {
    ]
   },
   {
+   "id": "tr1",
+   "bloco": "datos",
+   "titulo": "Transporte: rutas, asignación y control de presencia",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "secretaria"
+   ],
+   "objetivo": "Ubicar el módulo de Transporte, revisar los prestadores cargados y entender qué pestañas existen antes de asignar alumnos.",
+   "tags": [
+    "transporte",
+    "rutas",
+    "asignación",
+    "control de presencia",
+    "prestador"
+   ],
+   "passos": [
+    {
+     "h": "Abra Transporte",
+     "t": "En **Datos**, elegí **Transporte**. La pantalla es **Gestión de transporte** y tiene cinco pestañas: **Transporte**, **Asignación**, **Vista por usuario**, **Control de presencia** y **Listados**.",
+     "img": "tr1-transporte",
+     "m": [
+      "Pestaña Asignación",
+      "Vista por usuario",
+      "Control de presencia",
+      "Crear"
+     ]
+    },
+    {
+     "h": "Revise los prestadores cargados",
+     "t": "La pestaña **Transporte** lista los prestadores con **Nombre**, **Abreviado** y **Asientos**. Con **Crear** se agrega uno nuevo y con **Eliminar** se quitan los seleccionados. En la demo hay un solo prestador cargado, con 15 asientos."
+    },
+    {
+     "h": "Conozca las demás pestañas",
+     "t": "Las pestañas **Asignación**, **Vista por usuario**, **Control de presencia** y **Listados** no se abrieron en esta guía, para no modificar datos de la demo. Antes de cargar alumnos, revisá cada una con la administración del colegio."
+    }
+   ],
+   "atencion": "En la demo el módulo está activo y tiene un prestador cargado. Antes de usarlo en tu colegio, confirmá con la administración que el servicio esté habilitado.",
+   "dica": "Cargá primero los prestadores y sus asientos, y recién después asigná alumnos. Así la pestaña Asignación tiene datos para trabajar.",
+   "quiz": [
+    {
+     "q": "¿En qué menú está Transporte?",
+     "o": [
+      "En Datos",
+      "En Biblioteca",
+      "En Excelencia"
+     ],
+     "c": 0
+    },
+    {
+     "q": "La tabla de prestadores de transporte muestra...",
+     "o": [
+      "Nombre, Abreviado y Asientos",
+      "Materia, Profesor y División",
+      "Título, Autor y ISBN"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué pestaña se usa para vincular alumnos con un servicio?",
+     "o": [
+      "Asignación",
+      "Listados",
+      "Control de presencia"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
    "id": "e1",
    "bloco": "evaluacion",
    "titulo": "Cargar notas por división",
@@ -2200,7 +2271,7 @@ window.DATA = {
       "Reuniones",
       "Est. cuenta"
      ],
-     "t": "En la pantalla principal, debajo de las noticias, está el mosaico **Mi espacio**. Cada tarjeta lleva a una sección personal: **Circulares**, **Entrevistas**, **Reuniones** y **Est. cuenta**. También aparecen **Actividades y servicios**, **Encuestas** y **Secretaría virtual**. Sobre **Circulares** puede verse un contador naranja: indica cuántas circulares hay pendientes de revisar."
+     "t": "En la pantalla principal, debajo de las noticias, está el mosaico **Mi espacio**. Cada tarjeta lleva a una sección personal: **Circulares**, **Entrevistas**, **Reuniones** y **Est. cuenta**. También aparecen **Actividades y servicios**, **Encuestas** y **Secretaría virtual**. **Encuestas** abre **Mis encuestas activas**, con Nombre, Abreviado y Fin validez. Sobre **Circulares** puede verse un contador naranja: indica cuántas circulares hay pendientes de revisar."
     },
     {
      "h": "Revise sus circulares",
@@ -2314,6 +2385,78 @@ window.DATA = {
       "Grupos por asignatura",
       "Grupos personalizados",
       "Promoción de grupos"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "sv1",
+   "bloco": "mi-espacio",
+   "titulo": "Secretaría virtual: documentos y trámites",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "secretaria",
+    "preceptores"
+   ],
+   "objetivo": "Filtrar los trámites de la secretaría virtual por estado, categoría y fechas para encontrar lo que sigue pendiente.",
+   "tags": [
+    "secretaría virtual",
+    "trámites",
+    "documentos",
+    "pendiente",
+    "solicitud"
+   ],
+   "passos": [
+    {
+     "h": "Abra Secretaría virtual",
+     "t": "Desde el mosaico **Mi espacio** tocá **Secretaría virtual**, o bien ingresá por **Datos › Secretaría virtual**. Se abre **Documentos y trámites**, con el bloque **Filtrar trámites** arriba y la lista de trámites debajo."
+    },
+    {
+     "h": "Filtre los trámites",
+     "t": "Los filtros son **Curso** (por ciclo lectivo, de 2027 a 2016), **Estado**, **Categoría**, **Destinatario**, **Solicitante**, **Asunto**, **Envío** (desde y hasta) y **Vencimiento** (desde y hasta). Los estados posibles son Pendiente, En validación, Cerrado, Vencido, Fallido y Borrador. Las categorías son Informativo y Solicitud de documentación. Después tocá **Buscar**.",
+     "img": "sv1-filtros",
+     "m": [
+      "Curso",
+      "Estado",
+      "Buscar",
+      "Crear"
+     ]
+    },
+    {
+     "h": "Revise la lista",
+     "t": "La tabla muestra **Fecha**, **Estado**, **Categoría**, **Asunto**, **Destinatario**, **Solicitante**, **Fecha cierre** y **Vencimiento**. En la demo, con el filtro Pendiente, aparecen dos trámites informativos de un mismo alumno. Con **Crear** se inicia un trámite nuevo, **Eliminar** borra los seleccionados e **Imprimir** genera el listado."
+    }
+   ],
+   "atencion": "Crear o eliminar un trámite cambia los registros de la secretaría. Para practicar, usá la demo solo con el listado y no con botones de creación o eliminación.",
+   "dica": "Para ver lo que espera respuesta, filtrá por **Estado: Pendiente** y revisá también los trámites con **Vencimiento** cercano.",
+   "quiz": [
+    {
+     "q": "¿Qué estados puede tener un trámite en Secretaría virtual?",
+     "o": [
+      "Pendiente, En validación, Cerrado, Vencido, Fallido y Borrador",
+      "Activo y Eliminado",
+      "Aprobado y Rechazado"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Para ver solo los trámites que siguen esperando respuesta, ¿qué filtro conviene usar?",
+     "o": [
+      "Estado: Pendiente",
+      "Categoría: Informativo",
+      "Curso: 2016"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué botón imprime el listado de trámites?",
+     "o": [
+      "Imprimir",
+      "Validar",
+      "Sincronizar"
      ],
      "c": 0
     }
@@ -2838,6 +2981,52 @@ window.DATA = {
     ]
    ],
    "f": "i20"
+  },
+  "sv1-filtros": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     14.3,
+     51.1
+    ],
+    [
+     25.9,
+     51.1
+    ],
+    [
+     74.9,
+     63.5
+    ],
+    [
+     76.2,
+     81.3
+    ]
+   ],
+   "f": "i23"
+  },
+  "tr1-transporte": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     16,
+     36.5
+    ],
+    [
+     23.2,
+     36.5
+    ],
+    [
+     32.7,
+     36.5
+    ],
+    [
+     76.2,
+     50.1
+    ]
+   ],
+   "f": "i24"
   }
  },
  "faq": [
@@ -2971,6 +3160,10 @@ window.DATA = {
   [
    "Auditoría de boletines",
    "Control de qué boletines fueron generados y descargados por cada alumno, y quién los descargó."
+  ],
+  [
+   "Trámite",
+   "Solicitud o aviso que se gestiona en la Secretaría virtual. Tiene estado (Pendiente, En validación, Cerrado, Vencido, Fallido o Borrador) y vencimiento."
   ]
  ],
  "novidades": [
