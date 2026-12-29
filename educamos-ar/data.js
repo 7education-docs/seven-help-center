@@ -1030,72 +1030,99 @@ window.DATA = {
   {
    "id": "g4",
    "bloco": "gestion",
-   "titulo": "Consumos: comedor, talleres e ingreso y salida",
-   "min": 3,
+   "titulo": "Consumos: asignar el comedor por día de la semana",
+   "min": 4,
    "nivel": "Principiante",
    "perfis": [
     "secretaria",
     "preceptores",
     "direccion"
    ],
-   "objetivo": "Consultar los consumos por concepto y por día de la semana, y entender qué revisar cuando un concepto no aparece.",
+   "objetivo": "Asignar un consumo (por ejemplo, el comedor) a los alumnos de un año o grado para un día de la semana, y guardar la asignación.",
    "tags": [
     "consumos",
     "comedor",
     "taller",
-    "ingreso al colegio",
-    "salida del colegio",
     "grilla semanal",
-    "asignación"
+    "asignación",
+    "guardar"
    ],
    "passos": [
     {
      "h": "Abra Gestión económica › Consumos",
-     "img": "consumos",
+     "img": "c4a",
      "m": [
-      "Lunes (y el resto de los días): una pestaña por día",
-      "Lectura: otra pestaña de consumos",
-      "Concepto de consumo",
-      "Tipo de usuario"
+      "Pestaña del día de la semana (acá, Martes)",
+      "Pestaña Lectura"
      ],
-     "t": "La pantalla se titula «Gestión de consumos». Tiene una pestaña por día de la semana (**Lunes** a **Domingo**) y una pestaña **Lectura**. Dentro de cada pestaña aparecen los criterios de búsqueda."
+     "t": "La pantalla se titula **Gestión de consumos**. Hay una pestaña por día de la semana, de **Lunes** a **Domingo**, y una pestaña **Lectura**. Cada día tiene sus propios criterios de búsqueda y su propia asignación."
     },
     {
-     "h": "Filtre por concepto y usuario",
-     "t": "Elegí el **concepto de consumo**, el **tipo de usuario** y el **año o grado**. Después aparecen los filtros **Seleccione filtro** y **Seleccione macro**, el **tipo de solicitud**, el **estado**, la **situación final** y el campo **Nombre y apellido**."
+     "h": "Elija el concepto, el tipo de usuario y el año o grado",
+     "img": "c4b",
+     "m": [
+      "Concepto de consumo (acá, Comedor)",
+      "Tipo de usuario (acá, Alumno)",
+      "Año o grado (acá, 1ero TURNO MAÑANA)",
+      "Buscar"
+     ],
+     "t": "En **Concepto de consumo** elija **Comedor**. En **Tipo de usuario** elija **Alumno** y en **Seleccione año/grado** el curso. Después pulse **Buscar**. Si cambia el tipo de usuario, el año o grado se borra y tiene que volver a elegirlo."
     },
     {
-     "h": "Mostrar usuarios dados de baja",
-     "t": "Como en otras pantallas, marcá **Mostrar usuarios dados de baja** solo para consultas históricas."
+     "h": "Marque los alumnos",
+     "img": "c4c",
+     "m": [
+      "Casilla del alumno (acá, Bonda, Camilo)"
+     ],
+     "t": "La lista de la izquierda muestra los alumnos del curso que todavía **no** tienen el consumo ese día. Marque la casilla de cada alumno que deba tenerlo. Los nombres muestran su división, por ejemplo **1TM**."
+    },
+    {
+     "h": "Páselos a la derecha",
+     "img": "c4d",
+     "m": [
+      "Flecha para pasar a asignados",
+      "Alumno ya asignado",
+      "Contador de usuarios totales asignados"
+     ],
+     "t": "Con la flecha de la derecha, el alumno pasa a la lista de la derecha. El contador **Usuarios totales asignados** se actualiza: en este ejemplo, **1**. Con la flecha de la izquierda, se quita un alumno de la asignación."
+    },
+    {
+     "h": "Guarde la asignación",
+     "img": "c4e",
+     "m": [
+      "Botón Guardar",
+      "Aviso de confirmación"
+     ],
+     "t": "Pulse **Guardar**, al pie de la pantalla. Aparece el aviso **Registros actualizados correctamente**. Recién entonces la asignación queda registrada para ese día; si sale de la pantalla sin guardar, el sistema le pide confirmación."
     }
    ],
-   "atencao": "Los consumos de comedor o talleres se cobran desde Gestión económica. Para la asistencia de una clase, usá Evaluación › Pasar lista.",
-   "dica": "Si un concepto no aparece en la lista, revisá primero que esté asignado al usuario en Asignaciones.",
+   "atencao": "Guardar registra la asignación del consumo para ese día de la semana. Revise antes de pulsar Guardar que están solo los alumnos correctos en la lista de la derecha.",
+   "dica": "Si un alumno no aparece en la lista, revise el tipo de usuario, el año o grado y si el alumno está dado de baja (casilla Mostrar usuarios dados de baja).",
    "quiz": [
     {
-     "q": "¿Dónde se elige el concepto de consumo?",
+     "q": "¿Cómo se elige el día en el que se asigna el consumo?",
      "o": [
-      "En los criterios de búsqueda",
-      "En Biblioteca",
-      "En Mi agenda"
+      "Con la pestaña del día de la semana",
+      "Con la pestaña Lectura",
+      "El sistema lo elige solo"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué conviene revisar si un concepto no aparece?",
+     "q": "¿Qué pasa con el año o grado si se cambia el tipo de usuario?",
      "o": [
-      "La asignación del usuario",
-      "El color de la grilla",
-      "La pantalla completa"
+      "Se borra y hay que volver a elegirlo",
+      "Se mantiene igual",
+      "Se guarda automáticamente"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué muestra cada pestaña de día?",
+     "q": "¿Qué confirma que la asignación quedó guardada?",
      "o": [
-      "Los consumos de ese día",
-      "Las notas",
-      "Los avisos"
+      "El aviso Registros actualizados correctamente",
+      "Un correo a las familias",
+      "Una factura generada"
      ],
      "c": 0
     }
@@ -1104,73 +1131,77 @@ window.DATA = {
   {
    "id": "g5",
    "bloco": "gestion",
-   "titulo": "Cobranza, exportaciones e informes de deuda",
+   "titulo": "Informe de deudores por responsable económico",
    "min": 4,
    "nivel": "Intermedio",
    "perfis": [
     "direccion",
     "secretaria"
    ],
-   "objetivo": "Ubicar las herramientas de cobranza y elegir el informe de deuda adecuado para cada tarea.",
+   "objetivo": "Generar el informe de deudores de una razón social a una fecha y localizar el archivo en el buzón de informes.",
    "tags": [
-    "cobranza",
-    "importar cobranza",
-    "exportación AFIP",
-    "medios de pago",
-    "Rapipago",
-    "Pagomiscuentas",
     "informes",
-    "aviso de deuda",
     "deudores",
-    "pagos en línea"
+    "saldo deudor",
+    "buzón",
+    "xlsx",
+    "razón social"
    ],
    "passos": [
     {
-     "h": "Procesos de cobranza",
-     "t": "En **Gestión económica › Procesos** están **Exportar cobranza**, **Importar cobranza**, la **Exportación AFIP** y el **Informe de importación**. La lista de **medios adheridos** muestra por dónde puede pagar una familia."
+     "h": "Elija el tipo de informe",
+     "t": "Vaya a **Gestión económica › Informes**, pestaña **General**. En **Tipo** elija **Deudores** y en **Informe**, **Deudores por responsable económico**. La **Descripción** indica que el listado muestra deudores con saldo y datos de contacto."
     },
     {
-     "h": "Informes de gestión económica",
-     "img": "informes-deudores",
+     "h": "Ajuste los criterios",
+     "img": "i49",
      "m": [
-      "Tipo: Deudores",
-      "Informe: Deudores por responsable económico",
-      "Descripción: qué contiene el informe"
+      "Ciclo lectivo: el año escolar del informe",
+      "Razón social: la entidad que se informa",
+      "Tipo de usuario: Alumno, u otro según corresponda",
+      "Año/grado: opcional, para filtrar un curso",
+      "Saldo deudor al: la fecha de corte del saldo",
+      "Imprimir: pide el informe"
      ],
-     "t": "En **Gestión económica › Informes** hay tres pestañas: **General**, **Aviso de Deuda** y **Pagos en línea**. En General elegís el **tipo** (Facturación, Deudores o Cobranza) y el **informe**. Por ejemplo, con Deudores, el informe **Deudores por responsable económico** es un listado de deudores con saldo y datos de contacto."
+     "t": "Complete los criterios y pulse **Imprimir**. La fecha **Saldo deudor al** define hasta cuándo se calcula la deuda; en la demo aparece la fecha de hoy por defecto."
     },
     {
-     "h": "Qué informe usar en cada caso",
-     "t": "| Necesito… | Usá |\n|---|---|\n| Avisar la deuda a una familia | Aviso de Deuda |\n| Ver quiénes deben | Deudores |\n| Conciliar lo cobrado en el período | Cobranza |\n\nRevisá el período de cada informe antes de descargarlo."
+     "h": "Localice el informe en el buzón",
+     "img": "i50",
+     "m": [
+      "Aviso: «Petición de informe enviada correctamente»",
+      "Archivo Excel en el buzón"
+     ],
+     "t": "Al pulsar **Imprimir**, el sistema confirma que la petición está enviada. El informe no se descarga en la misma pantalla: aparece en su **buzón** como archivo Excel, con el nombre del informe y la fecha y hora de la petición. Descárguelo desde el aviso o desde el buzón."
     }
    ],
-   "atencao": "Importar una cobranza modifica las cuentas. Revisá el archivo y el informe de importación antes de confirmar.",
-   "dica": "Los medios adheridos determinan por dónde puede pagar una familia. Si falta un medio, coordiná con la administración del colegio.",
+   "atencao": "El informe refleja el saldo a la fecha indicada. Si cambia la fecha o la razón social, pida un informe nuevo: no reutilice archivos de otro corte.",
+   "dica": "Pida el informe con la fecha de corte del día en que se va a usar, para que los datos de contacto y saldos estén al día.",
    "quiz": [
     {
-     "q": "¿Qué informe usar para avisar la deuda a una familia?",
+     "q": "¿Qué tipo y qué informe se eligen para listar deudores por responsable económico?",
      "o": [
-      "Aviso de Deuda",
-      "Facturación",
-      "Cobranza"
+      "Tipo Deudores e informe Deudores por responsable económico",
+      "Tipo Facturación e informe Facturas impagas",
+      "Tipo Cobranza e informe Pagos en línea"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué conviene revisar antes de confirmar una importación de cobranza?",
+     "q": "¿Qué define el campo Saldo deudor al?",
      "o": [
-      "El informe de importación",
-      "El logo del colegio",
-      "La biblioteca"
+      "La fecha de corte del saldo",
+      "El año escolar",
+      "La razón social"
      ],
      "c": 0
     },
     {
-     "q": "¿Dónde se ven los medios de pago adheridos?",
+     "q": "¿Dónde aparece el informe tras pulsar Imprimir?",
      "o": [
-      "En Procesos",
-      "En Encuestas",
-      "En Préstamos"
+      "En el buzón, como archivo Excel",
+      "Se imprime directamente en la impresora",
+      "En la agenda del colegio"
      ],
      "c": 0
     }
@@ -3421,29 +3452,6 @@ window.DATA = {
    ],
    "f": "i35"
   },
-  "asignaciones": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     17.1,
-     24.6
-    ],
-    [
-     34.3,
-     24.6
-    ],
-    [
-     17.1,
-     34.5
-    ],
-    [
-     13.8,
-     73.8
-    ]
-   ],
-   "f": "i36"
-  },
   "facturacion": {
    "w": 1536,
    "h": 695,
@@ -3466,48 +3474,6 @@ window.DATA = {
     ]
    ],
    "f": "i37"
-  },
-  "consumos": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     8.9,
-     36.7
-    ],
-    [
-     42.1,
-     36.7
-    ],
-    [
-     17.1,
-     56.4
-    ],
-    [
-     17.1,
-     66.5
-    ]
-   ],
-   "f": "i38"
-  },
-  "informes-deudores": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     25.8,
-     58.7
-    ],
-    [
-     25.8,
-     71.1
-    ],
-    [
-     60.7,
-     62.2
-    ]
-   ],
-   "f": "i39"
   },
   "autorizaciones": {
    "w": 1536,
@@ -3659,6 +3625,135 @@ window.DATA = {
     [
      60.5,
      61.3
+    ]
+   ]
+  },
+  "i49": {
+   "w": 1536,
+   "h": 639,
+   "f": "i49",
+   "pts": [
+    [
+     17.1,
+     41
+    ],
+    [
+     34.5,
+     41
+    ],
+    [
+     52,
+     41
+    ],
+    [
+     69.4,
+     41
+    ],
+    [
+     17.1,
+     54.5
+    ],
+    [
+     74.8,
+     54.5
+    ]
+   ]
+  },
+  "i50": {
+   "w": 1536,
+   "h": 639,
+   "f": "i50",
+   "pts": [
+    [
+     87.7,
+     28.2
+    ],
+    [
+     86.6,
+     40.4
+    ]
+   ]
+  },
+  "c4a": {
+   "w": 1536,
+   "h": 639,
+   "f": "i54",
+   "pts": [
+    [
+     13,
+     39.7
+    ],
+    [
+     42.1,
+     39.7
+    ]
+   ]
+  },
+  "c4b": {
+   "w": 1536,
+   "h": 639,
+   "f": "i54",
+   "pts": [
+    [
+     17.1,
+     61.4
+    ],
+    [
+     17.1,
+     72.3
+    ],
+    [
+     34.5,
+     72.3
+    ],
+    [
+     74.5,
+     94.1
+    ]
+   ]
+  },
+  "c4c": {
+   "w": 1536,
+   "h": 639,
+   "f": "i51",
+   "pts": [
+    [
+     8.4,
+     75.4
+    ]
+   ]
+  },
+  "c4d": {
+   "w": 1536,
+   "h": 639,
+   "f": "i52",
+   "pts": [
+    [
+     43.2,
+     72.6
+    ],
+    [
+     52.3,
+     75.6
+    ],
+    [
+     61.8,
+     60.6
+    ]
+   ]
+  },
+  "c4e": {
+   "w": 1536,
+   "h": 639,
+   "f": "i53",
+   "pts": [
+    [
+     76.2,
+     63.8
+    ],
+    [
+     84.6,
+     25
     ]
    ]
   }
