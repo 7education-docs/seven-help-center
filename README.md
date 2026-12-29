@@ -8,6 +8,7 @@ Cada centro de ayuda tiene su propia carpeta en la raíz. El `index.html` de la 
 |---|---|---|
 | `seven-assistant/` (y `pt-br/`) | Seven Assistant (es / pt-BR) | `https://7education-docs.github.io/seven-help-center/` |
 | `educamos-br/` | Educamos Brasil (pt-BR) | `https://7education-docs.github.io/seven-help-center/educamos-br/` |
+| `educamos-ar/` | Educamos Argentina (es-AR) | `https://7education-docs.github.io/seven-help-center/educamos-ar/` |
 
 Al añadir un centro nuevo: crea su carpeta, su `README.md` y enlaza su tarjeta desde el `index.html` de la raíz.
 

@@ -1,37 +1,33 @@
-<!doctype html>
-<html lang="es-AR" class="home" data-theme="light">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!doctype html><html lang="es-AR" class="home" data-theme="light"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Centro de ayuda Educamos Argentina</title>
-<meta name="description" content="Guías de Educamos Argentina para directivos, secretaría, preceptores, docentes, estudiantes y familias.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Aprenda a usar el Educamos en su colegio: pasos con capturas de la plataforma y respuestas rápidas para directivos, secretaría, preceptores y docentes.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=1"><style>/* Cabecera: en línea para no depender de la caché de app.css */.brand-logo{display:block;height:40px;width:auto;flex:none}.hsearch{min-width:0}html.home .hsearch{display:none}.docs-back{margin-right:14px;font-size:14px;font-weight:600;color:var(--tx2,#4b5a72);text-decoration:none;white-space:nowrap}.docs-back:hover{color:var(--azul,#1e6fd9);text-decoration:underline}@media (max-width:560px){.top-in{height:auto;flex-wrap:wrap;padding-block:10px}.hsearch{order:3;flex-basis:100%;max-width:none}}</style>
-</head>
-<body>
+<link rel="stylesheet" href="app.css?v=3"><style>/* Cabecera: va en línea para no depender de la caché de app.css */.brand-logo{display:block;height:40px;width:auto;flex:none}.hsearch{min-width:0}html.home .hsearch{display:none}.docs-back{margin-right:14px;font-size:14px;font-weight:600;color:var(--tx2,#4b5a72);text-decoration:none;white-space:nowrap}.docs-back:hover{color:var(--azul,#1e6fd9);text-decoration:underline}@media (max-width:560px){.top-in{height:auto;flex-wrap:wrap;padding-block:10px}.hsearch{order:3;flex-basis:100%;max-width:none}}</style>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="./" aria-label="Centro de ayuda Educamos Argentina – inicio">
       <img class="brand-logo" src="img/logo-educamos.png" alt="educamos by Seven Education">
     </a>
     <a class="docs-back" href="../">Todos los centros de ayuda</a>
-    <form class="hsearch" role="search">
-      <input name="q" id="hq" type="search" placeholder="Buscar: notas, asistencia, circulares…" aria-label="Buscar en el centro de ayuda" autocomplete="off">
+    <form class="hsearch" role="search" onsubmit="event.preventDefault(); go('#busqueda-' + slug(this.q.value))">
+      <input name="q" id="hq" type="search" placeholder="Buscar: pasar lista, notas, circular…" aria-label="Buscar en el centro de ayuda" autocomplete="off">
     </form>
     <nav class="mainnav" aria-label="Principal">
-      <a href="#modulos">Módulos</a><a href="#perfiles">Perfiles</a><a href="#recursos">Recursos</a>
+      <a href="#perfiles">Perfiles</a><a href="#temas">Temas</a><a href="#preguntas">Preguntas</a><a href="#glosario">Glosario</a>
     </nav>
   </div>
 </header>
 <main id="main" tabindex="-1"></main>
 <footer class="foot">
   <div class="wrap foot-in">
-    <div><b>Centro de ayuda Educamos Argentina</b><p>Educamos es la plataforma de gestión escolar con IA de Seven Education.</p></div>
-    <div><b>¿Necesitás más ayuda?</b><p>Consultá con la secretaría de tu colegio.</p></div>
+    <div><b>Centro de ayuda Educamos Argentina</b><p>Educamos es la plataforma de gestión escolar de Seven Education. Contenido abierto para toda la comunidad educativa.</p></div>
+    <div><b>¿Necesita más ayuda?</b><p>Consulte con la administración o la secretaría de su colegio.</p></div>
+    <div><b>Atajos</b><p><kbd>/</kbd> buscar · <kbd>Esc</kbd> cerrar captura</p></div>
   </div>
 </footer>
 <script src="data.js"></script>
 <script src="app.js?v=1"></script>
-</body>
-</html>
+
+</body></html>
