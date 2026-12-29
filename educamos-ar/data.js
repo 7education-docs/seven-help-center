@@ -2169,7 +2169,7 @@ window.DATA = {
     "docentes",
     "direccion"
    ],
-   "objetivo": "Prestar un libro en dos pasos: elegir el usuario y después los ejemplares.",
+   "objetivo": "Registrar el préstamo de un libro a un alumno o a otro usuario, revisando antes sus retrasos.",
    "tags": [
     "préstamos",
     "biblioteca",
@@ -2181,28 +2181,56 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Busque al usuario",
-     "img": "b1-prestamos",
+     "h": "Abra Biblioteca › Préstamos",
+     "img": "b1a",
      "m": [
-      "Tipo de usuario",
+      "Tipo de usuario: por ejemplo, Alumno",
       "Nombre y apellido",
-      "Mostrar usuarios dados de baja",
-      "Buscar",
-      "Siguiente"
+      "Buscar"
      ],
-     "t": "En **Biblioteca › Préstamos** elegí el **tipo de usuario** y, si hace falta, el nivel educativo, el filtro o la macro. Escribí el **nombre y apellido** y tocá **Buscar**."
+     "t": "La pantalla se titula **Préstamos**. Elija el **tipo de usuario**, escriba el **nombre y apellido** y pulse **Buscar**. En la demo, la búsqueda de Bonda devuelve a Camilo Bonda, de la división 1TM."
     },
     {
-     "h": "Pase a los ejemplares",
-     "t": "Con el usuario elegido, tocá **Siguiente** para ir a **Selección de ejemplares** y elegir el libro o los libros que se llevan."
+     "h": "Seleccione el usuario y revise sus préstamos",
+     "img": "b1b",
+     "m": [
+      "Círculo: marca al usuario elegido",
+      "Préstamos: libros que ya tiene",
+      "Retrasos: devoluciones vencidas"
+     ],
+     "t": "Marque el **círculo** de la fila del usuario. Antes de prestar, mire **Préstamos** y **Retrasos**: en la demo, Camilo Bonda figura con 0 préstamos y 0 retrasos. Si tiene retrasos, resuelva primero la devolución pendiente."
     },
     {
-     "h": "Revise préstamos y retrasos",
-     "t": "La lista muestra la **División**, la cantidad de **Préstamos** y los **Retrasos**. Antes de prestar otro libro, mirá si el usuario tiene retrasos pendientes."
+     "h": "Busque el ejemplar",
+     "img": "b1c",
+     "m": [
+      "Número de control",
+      "Título",
+      "Buscar"
+     ],
+     "t": "Pulse **Siguiente** para ir a **Selección de ejemplares**. Escriba el **número de control**, el **código** o el **título**, o pulse **Buscar** sin criterios para ver el catálogo. En la demo aparece el título **PRUEBA** (código 12) con dos ejemplares; el símbolo **+** de cada ejemplar lo agrega a la selección."
+    },
+    {
+     "h": "Confirme el préstamo",
+     "img": "b1d",
+     "m": [
+      "Ejemplar seleccionado",
+      "Fecha de devolución",
+      "Realizar préstamo"
+     ],
+     "t": "En **Ejemplares seleccionados** verifique el código y la **Fecha devolución**. El ejemplar debe estar en verde (**Disponible**). Después pulse **Realizar préstamo**."
+    },
+    {
+     "h": "Lea el aviso del informe",
+     "img": "b1e",
+     "m": [
+      "Aviso: el informe de préstamo está disponible en el buzón"
+     ],
+     "t": "El sistema muestra un aviso: el **Informe de préstamo** en PDF queda disponible en su **buzón**. Descárguelo desde ahí para entregarlo o archivarlo."
     }
    ],
-   "atencao": "Si el usuario tiene retrasos, resolvé primero la devolución pendiente. La regla concreta es del colegio: consultala con la dirección.",
-   "dica": "Para revisar préstamos ya hechos, usá Biblioteca › Consulta de préstamos en lugar de buscar dentro de los préstamos nuevos.",
+   "atencao": "Realizar préstamo registra el movimiento. Revise el usuario y el ejemplar antes de confirmar, porque después hay que devolverlo desde Devoluciones.",
+   "dica": "Para consultar préstamos ya realizados, use Biblioteca › Consulta de préstamos en lugar de buscar dentro de los préstamos nuevos.",
    "quiz": [
     {
      "q": "¿Qué columna muestra los retrasos del usuario?",
@@ -2214,7 +2242,7 @@ window.DATA = {
      "c": 0
     },
     {
-     "q": "¿Qué botón lleva al paso de ejemplares?",
+     "q": "¿Qué botón lleva al paso de selección de ejemplares?",
      "o": [
       "Siguiente",
       "Buscar",
@@ -2223,11 +2251,11 @@ window.DATA = {
      "c": 0
     },
     {
-     "q": "¿Dónde se consultan préstamos anteriores?",
+     "q": "¿Qué se genera al realizar un préstamo?",
      "o": [
-      "Consulta de préstamos",
-      "Catálogo",
-      "Encuestas"
+      "Un informe de préstamo en PDF disponible en el buzón",
+      "Una factura",
+      "Un correo a la familia"
      ],
      "c": 0
     }
@@ -2926,33 +2954,6 @@ window.DATA = {
     [
      76.2,
      74.8
-    ]
-   ]
-  },
-  "b1-prestamos": {
-   "w": 1536,
-   "h": 695,
-   "f": "i11",
-   "pts": [
-    [
-     20.1,
-     52.5
-    ],
-    [
-     54.8,
-     62.6
-    ],
-    [
-     9.5,
-     72.4
-    ],
-    [
-     74.1,
-     72.7
-    ],
-    [
-     76.2,
-     35.5
     ]
    ]
   },
@@ -3865,6 +3866,93 @@ window.DATA = {
     [
      39.4,
      55.1
+    ]
+   ]
+  },
+  "b1a": {
+   "w": 1536,
+   "h": 639,
+   "f": "i59",
+   "pts": [
+    [
+     20.1,
+     57.1
+    ],
+    [
+     54.8,
+     68.1
+    ],
+    [
+     74.2,
+     79
+    ]
+   ]
+  },
+  "b1b": {
+   "w": 1536,
+   "h": 639,
+   "f": "i60",
+   "pts": [
+    [
+     8.1,
+     53.7
+    ],
+    [
+     53,
+     53.7
+    ],
+    [
+     70.6,
+     53.7
+    ]
+   ]
+  },
+  "b1c": {
+   "w": 1536,
+   "h": 639,
+   "f": "i63",
+   "pts": [
+    [
+     19.5,
+     70
+    ],
+    [
+     55,
+     70
+    ],
+    [
+     75.3,
+     70
+    ]
+   ]
+  },
+  "b1d": {
+   "w": 1536,
+   "h": 639,
+   "f": "i61",
+   "pts": [
+    [
+     9.8,
+     47.7
+    ],
+    [
+     71.3,
+     47.7
+    ],
+    [
+     67.3,
+     86.1
+    ]
+   ]
+  },
+  "b1e": {
+   "w": 426,
+   "h": 150,
+   "f": "i62",
+   "pts": [
+    [
+     15,
+     23
     ]
    ]
   }
