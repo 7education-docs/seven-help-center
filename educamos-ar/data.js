@@ -1262,57 +1262,58 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra el menú Comunicaciones",
-     "img": "m1-menu",
+     "h": "Noticias: el aviso de la página principal",
+     "img": "m1a",
      "m": [
-      "Noticias: avisos de la página principal",
-      "Felicitaciones: reconocimientos",
-      "Circulares: comunicados con adjunto",
-      "Autorizaciones: permiso para actividades",
-      "Configuración › Permisos"
+      "Filtros de nivel y fechas",
+      "Noticia y destinatarios",
+      "Adjunto (clip)",
+      "Crear"
      ],
-     "t": "En **Comunicaciones** están **Noticias**, **Felicitaciones**, **Circulares**, **Autorizaciones**, **Auditoría Publicaciones**, **Correo externo**, **Sitios**, **Grupos de Teams y O365**, **Classroom**, **Políticas SMA** y **Grupos de Mensajería**. En **Configuración** está **Permisos**."
-    },
-    {
-     "h": "Noticias: visibles en la página principal",
-     "t": "Una **noticia** se muestra en la página principal. En el listado, las columnas **Activa**, **F. inicio** y **F. fin** controlan cuánto tiempo se ve. Filtrá por **nivel educativo** para no mostrar avisos de otros cursos. La opción **Solo empl.** limita la noticia al personal."
+     "t": "En **Comunicaciones › Noticias** se gestionan los avisos de la página principal. Filtre por **Nivel educativo** y por **Fecha de inicio** y **Fecha fin**. La columna **Activa** muestra cuáles están vigentes, y el clip indica si tienen **Adjunto**. En la demo, el rango del 28/12/2026 al 3/1/2027 trae 5 noticias, como «Acuerdo de Convivencia EMPAS», con destinatarios «Varios destinatarios». **Crear** redacta una nueva."
     },
     {
      "h": "Circulares: comunicados formales",
-     "t": "Una **circular** tiene **Asunto**, **Adjunto**, **Destinatarios**, **Activa** y **Fecha publicación**. Es el canal para comunicados oficiales con documento. En la demo no hay circulares cargadas."
+     "img": "m1b",
+     "m": [
+      "Nivel educativo",
+      "Asunto de la circular",
+      "Crear"
+     ],
+     "t": "Las **Circulares** son comunicados formales del colegio, con **Asunto**, **Destinatarios**, **Activa** y **Fecha publicación**. Se filtran igual que las noticias. En la demo, para el mismo rango no hay circulares publicadas, así que el listado aparece vacío."
     },
     {
-     "h": "Cuál usar en cada caso",
-     "t": "| Necesito… | Usá |\n|---|---|\n| Un aviso breve y visible en la página principal | Noticia |\n| Un comunicado formal con documento | Circular |\n| Pedir permiso para una salida | Autorización |\n| Reconocer a un alumno | Felicitación |"
+     "h": "Qué usar en cada caso",
+     "t": "Use **Noticias** para avisos breves y visibles en la página principal, como un recordatorio o una fecha. Use **Circulares** para lo formal que necesita constancia, como normas o convocatorias. Si no encuentra algo en el listado, amplíe el rango de fechas antes de dar por perdido el aviso."
     }
    ],
-   "atencao": "Revisá las fechas de inicio y fin antes de publicar, para que la noticia se muestre solo el tiempo previsto.",
-   "dica": "Si un aviso es solo para el personal, marcá «Solo empl.» en la noticia en lugar de publicarlo para todos.",
+   "atencao": "Revise la fecha de inicio y de fin antes de publicar: fuera de ese rango, el aviso no aparece en el listado filtrado.",
+   "dica": "Antes de publicar, filtre por nivel educativo para confirmar a qué familias llega el aviso.",
    "quiz": [
     {
-     "q": "¿Qué se publica en la página principal?",
+     "q": "¿Qué columna muestra si una noticia está activa?",
      "o": [
-      "Noticias",
-      "Autorizaciones",
-      "Felicitaciones"
-     ],
-     "c": 0
-    },
-    {
-     "q": "¿Cuál usar para un comunicado formal con documento adjunto?",
-     "o": [
-      "Circular",
-      "Noticia",
-      "Felicitación"
-     ],
-     "c": 0
-    },
-    {
-     "q": "¿Qué opción limita un aviso al personal?",
-     "o": [
-      "Solo empl.",
       "Activa",
-      "Todas"
+      "Adjunto",
+      "Asunto"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Para qué sirve el filtro de fechas en Noticias y Circulares?",
+     "o": [
+      "Acotar el listado a un período",
+      "Cambiar el color del aviso",
+      "Enviar un correo"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué conviene usar para un comunicado formal que necesita constancia?",
+     "o": [
+      "Circulares",
+      "Noticias",
+      "Felicitaciones"
      ],
      "c": 0
     }
@@ -1340,51 +1341,55 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra Comunicaciones › Autorizaciones",
-     "img": "autorizaciones",
+     "h": "Autorizaciones por actividad",
+     "img": "m2a",
      "m": [
-      "Nivel educativo: filtra las autorizaciones",
-      "Fecha inicio y Fecha fin: el período de búsqueda",
-      "Activas: Activas, Todas o No activas"
+      "Actividad (columna)",
+      "Activas",
+      "Informe agrupado por clase",
+      "Crear"
      ],
-     "t": "La pantalla se titula «Autorizaciones», para actividades escolares. Filtrá por **Nivel educativo**, **Fecha inicio** y **Fecha fin**, y elegí **Activas**, **Todas** o **No activas**. Las fechas vienen cargadas por defecto. En la demo no hay autorizaciones para ese período: la lista aparece vacía."
-    },
-    {
-     "h": "Lea las columnas y el informe",
-     "t": "Cada autorización tiene **Actividad**, **Adjunto**, **Destinatarios**, **Activa**, **F. inicio** y **F. fin**. Usá **Informes** y **Mostrar informe agrupado por clase** para revisar la autorización curso por curso."
+     "t": "En **Comunicaciones › Autorizaciones** se piden permisos para actividades escolares. Filtre por **Nivel educativo**, por **Fecha inicio** y **Fecha fin**, y por **Activas**. La tabla muestra la **Actividad**, el **Adjunto**, los **Destinatarios**, si está **Activa** y su vigencia. Con **Mostrar informe agrupado por clase** cambia el listado a un informe por curso. En el rango de la demo no hay autorizaciones cargadas."
     },
     {
      "h": "Felicitaciones",
-     "t": "En **Felicitaciones** se gestionan reconocimientos con **Tipo**, **Título**, **Destinatarios** e **inicio y fin de vigencia**. Sirven para destacar logros de alumnos o del personal durante un período determinado."
+     "img": "m2b",
+     "m": [
+      "Tipo",
+      "Título de la felicitación",
+      "Buscar",
+      "Crear"
+     ],
+     "t": "En **Comunicaciones › Felicitaciones** se cargan reconocimientos para alumnos. Elija el **Tipo**, el **Nivel educativo** o el **Activo**, o escriba parte del **Título de la felicitación**, y toque **Buscar**. Para una nueva, use **Crear**. En la demo, con los filtros por defecto, el listado aparece vacío."
     }
    ],
-   "atencao": "Revisá destinatarios y fechas antes de publicar una autorización.",
-   "dica": "Publicá la autorización con tiempo suficiente antes de la actividad, para que la familia tenga margen para responder.",
+   "atencao": "Revise las fechas de inicio y fin antes de enviar la autorización: el listado filtra por ese rango.",
+   "dica": "Defina la actividad y el nivel al crear la autorización: son los filtros que usará después para seguir las respuestas.",
    "quiz": [
     {
-     "q": "¿Qué filtro muestra solo las autorizaciones vigentes?",
-     "o": [
-      "Activas",
-      "Todas",
-      "Felicitaciones"
-     ],
-     "c": 0
-    },
-    {
-     "q": "¿Dónde se ve la autorización agrupada por clase?",
+     "q": "¿Qué casilla agrupa el informe de autorizaciones por clase?",
      "o": [
       "Mostrar informe agrupado por clase",
-      "Permisos",
-      "Catálogo"
+      "Solo empleados",
+      "Fecha de inicio"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué datos tiene una felicitación?",
+     "q": "¿Qué se elige primero en Felicitaciones?",
      "o": [
-      "Tipo, título y vigencia",
-      "Monto y cuotas",
-      "Stock de libros"
+      "El Tipo",
+      "El Adjunto",
+      "La Agrupación"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué filtros definen el listado de Autorizaciones?",
+     "o": [
+      "Nivel educativo, fechas y Activas",
+      "Solo el nombre del alumno",
+      "La clase y la materia"
      ],
      "c": 0
     }
@@ -1393,8 +1398,8 @@ window.DATA = {
   {
    "id": "cm1",
    "bloco": "comunicacion",
-   "titulo": "Classroom, Teams y O365: qué se sincroniza y cuánto tarda",
-   "min": 4,
+   "titulo": "Classroom, Teams y O365: qué se ve en cada espacio",
+   "min": 3,
    "nivel": "Intermedio",
    "perfis": [
     "direccion",
@@ -1410,52 +1415,53 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra Classroom",
-     "t": "En **Comunicaciones**, elegí **Classroom**. La pantalla se llama **Gestión de Classroom** y tiene la pestaña **Mis Classroom**. Antes de buscar, podés filtrar por **Seleccione estado** (Activo, En progreso, Fallido, Activo con errores, Eliminado, Archivado) y por **nivel educativo**.",
-     "img": "cm1-classroom",
+     "h": "Abra Mis Classroom",
+     "img": "cm1a",
      "m": [
+      "Pestaña Mis Classroom",
       "Filtro por estado",
-      "Filtro por nivel",
-      "Crear",
-      "Sincronización"
-     ]
+      "Materia y división",
+      "Sincronización de tareas",
+      "Usuarios"
+     ],
+     "t": "En **Comunicaciones › Classroom**, la pestaña **Mis Classroom** lista cada materia con su **Abreviado**, **Profesor**, **División** y **Estado**. Filtre por **Seleccione estado** o por **Seleccione nivel educativo** y toque **Buscar**. La columna **Sincronización Tareas** indica si las tareas de esa materia se envían a Classroom."
     },
     {
-     "h": "Revise el listado",
-     "t": "La tabla muestra **Materia**, **Abreviado**, **Profesor**, **División**, **Estado**, **Sincronización** y **Tareas**. Si no hay aulas que coincidan con el filtro, aparece el mensaje \"No hay resultados para el listado\"."
+     "h": "Crear y gestionar usuarios",
+     "t": "A la derecha del listado están **Crear**, para dar de alta un Classroom, y **Usuarios**, para gestionar quiénes participan. Debajo hay un botón de flechas circulares que sirve para actualizar la vista."
     },
     {
-     "h": "Teams y O365 y los sitios de trabajo",
-     "t": "Las pantallas **Grupos de Teams y O365** y **Sitios de trabajo** funcionan igual. En **Grupos de Teams y O365** hay dos pestañas, **Teams por asignatura** y **Grupos O365**, y un contador de registros con paginación. En la demo hay 157 registros, entre materias como Filosofía o Historia y actividades como AJEDREZ. Las acciones son Crear, Sincronización, Usuarios, Eliminar, Vincular, Recuperar y Archivar/Desarchivar."
+     "h": "Teams, O365 y sitios",
+     "t": "En el mismo menú **Comunicaciones** están **Sitios**, **Grupos de Teams y O365** y **Grupos de Mensajería**. Cada uno corresponde a un espacio de trabajo distinto: antes de crear uno, confirme con el administrador de la institución cuál necesita."
     }
    ],
-   "atencao": "La propia pantalla avisa que los cambios de configuración requieren sincronización entre Educamos y O365, que no son inmediatos y pueden demorarse unos minutos. Esperá antes de reclamar que no se ven los cambios.",
-   "dica": "El aviso \"Alguno de los usuarios no tiene su cuenta de Workspace vinculada\" indica que falta vincular la cuenta de una persona. Revisá su perfil antes de volver a sincronizar.",
+   "atencao": "En la demo no hay materias sincronizadas, por eso el listado aparece vacío. Verifique en su centro antes de crear nada.",
+   "dica": "Filtre por nivel educativo antes de buscar para no mezclar cursos distintos.",
    "quiz": [
     {
-     "q": "¿Por qué un cambio en Teams o Classroom puede tardar en verse?",
+     "q": "¿Qué muestra la pestaña Mis Classroom?",
      "o": [
-      "Porque requiere sincronización entre Educamos y los servicios de Google o Microsoft",
-      "Porque la demo está apagada",
-      "Porque el filtro está vacío"
+      "Las materias con su profesor y estado",
+      "Los pagos de las familias",
+      "Las faltas del día"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué significa el aviso de cuenta no vinculada?",
+     "q": "¿Qué columna indica si las tareas se sincronizan?",
      "o": [
-      "Que falta vincular la cuenta de un usuario",
-      "Que el aula fue eliminada",
-      "Que se cerró la sesión"
+      "Sincronización Tareas",
+      "Abreviado",
+      "División"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué pestañas tiene Grupos de Teams y O365?",
+     "q": "¿Con qué filtros se acota el listado de Classroom?",
      "o": [
-      "Teams por asignatura y Grupos O365",
-      "Noticias y Circulares",
-      "Préstamos y Catálogo"
+      "Estado y nivel educativo",
+      "Monto de la cuota",
+      "Fecha de nacimiento"
      ],
      "c": 0
     }
@@ -1465,7 +1471,7 @@ window.DATA = {
    "id": "cm2",
    "bloco": "comunicacion",
    "titulo": "Configuración de comunicaciones: avisos a familias",
-   "min": 4,
+   "min": 3,
    "nivel": "Avanzado",
    "perfis": [
     "direccion"
@@ -1480,52 +1486,52 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra la configuración",
-     "t": "En el menú **Comunicaciones**, en la columna **Configuración**, elegí **Permisos**. Se abre la pantalla **Configuración**, que tiene ocho pestañas: **Avisos a familias**, **Comunicaciones internas**, **Cambios de datos**, **Gestionar credenciales**, **Listas de distribución**, **Configuración Workspace**, **Mensajería** y **Ajustes Entrevistas**.",
-     "img": "cm2-configuracion",
+     "h": "Abra la configuración de comunicaciones",
+     "img": "cm2a",
      "m": [
-      "Pestaña Avisos a familias",
-      "Activar notificaciones",
-      "Frecuencia diaria",
-      "Hora de envío"
-     ]
+      "Avisos a familias",
+      "Comunicaciones internas",
+      "Novedades diarias por correo",
+      "Activar notificaciones (botón)"
+     ],
+     "t": "En **Comunicaciones › Configuración** aparecen varias pestañas: **Avisos a familias**, **Comunicaciones internas**, **Cambios de datos**, **Gestionar credenciales**, **Listas de distribución**, **Configuración Workspace**, **Mensajería** y **Ajustes Entrevistas**. Esta sección controla los avisos a familias, así que empiece por **Avisos a familias**."
     },
     {
-     "h": "Lea la sección de notificaciones",
-     "t": "En **Avisos a familias** aparece **Notificaciones por correo electrónico**. Tiene el enlace a la **Configuración de firma y textos legales**, una casilla para **activar el servicio de novedades diarias por correo electrónico** y el botón **Activar notificaciones**."
+     "h": "Novedades diarias por correo",
+     "t": "En **Notificaciones por correo electrónico** hay una casilla para activar el servicio de **novedades diarias**, con el botón **Activar notificaciones**. Activarlo envía correos a las familias, así que no lo cambie sin confirmarlo con dirección. En la demo solo mostramos la pantalla y no tocamos el botón."
     },
     {
-     "h": "Defina la frecuencia",
-     "t": "Elegí **Diaria** o **Semanal** y, si corresponde, la **Hora de envío de notificaciones** (hh y mm). Estos valores definen cuándo salen los avisos, así que revisalos antes de habilitar el servicio."
+     "h": "Frecuencia y hora de envío",
+     "t": "Debajo está la **Frecuencia**, con las opciones **Diaria** y **Semanal**, y la **Hora de envío de notificaciones** en horas y minutos. Esos campos aparecen en gris hasta que el servicio está activo."
     }
    ],
-   "atencao": "Activar el servicio de novedades y el botón Activar notificaciones envía correos a las familias. No los actives en pruebas ni sin validar la firma, los textos legales, la frecuencia y la hora.",
-   "dica": "Antes de activar, completá la configuración de firma y textos legales y cargá una frecuencia y una hora de envío que el equipo haya acordado.",
+   "atencao": "Activar las novedades envía correos reales a las familias. Coordine con dirección antes de cambiar esta configuración.",
+   "dica": "Revise la Frecuencia y la Hora de envío antes de activar, para que el primer correo salga en el horario acordado.",
    "quiz": [
     {
-     "q": "Antes de activar notificaciones, ¿qué conviene revisar?",
+     "q": "¿Qué pestaña controla los avisos a las familias?",
      "o": [
-      "Firma, textos legales, frecuencia y hora",
-      "El color de la pantalla",
-      "La lista de alumnos del aula"
+      "Avisos a familias",
+      "Mensajería",
+      "Ajustes Entrevistas"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué frecuencias de envío ofrece la configuración?",
+     "q": "¿Qué conviene hacer antes de activar las novedades diarias?",
      "o": [
-      "Diaria o Semanal",
-      "Cada hora o cada minuto",
-      "Solo mensual"
+      "Confirmarlo con dirección, porque envía correos a las familias",
+      "Cargar una felicitación",
+      "Crear una circular"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué hace la casilla de novedades diarias por correo?",
+     "q": "¿Qué opciones de frecuencia aparecen?",
      "o": [
-      "Activa el servicio de novedades por correo electrónico",
-      "Borra los correos anteriores",
-      "Cambia el idioma de la pantalla"
+      "Diaria y Semanal",
+      "Mensual y anual",
+      "Solo una vez"
      ],
      "c": 0
     }
@@ -1535,7 +1541,7 @@ window.DATA = {
    "id": "cm3",
    "bloco": "comunicacion",
    "titulo": "Aceptación de políticas SMA y auditoría de boletines",
-   "min": 4,
+   "min": 3,
    "nivel": "Intermedio",
    "perfis": [
     "direccion",
@@ -1553,51 +1559,58 @@ window.DATA = {
    "passos": [
     {
      "h": "Consulte la aceptación de políticas SMA",
-     "t": "En **Comunicaciones**, elegí **Políticas SMA**. La pantalla es **Aceptación de políticas SMA**. Elegí el **nivel educativo** (Secundaria BA o Secundaria, con sus cursos y turnos o divisiones) y, si hace falta, escribí el **nombre y apellido**. Después tocá **Buscar**.",
-     "img": "cm3-politicas",
+     "img": "cm3a",
      "m": [
-      "Nivel educativo",
+      "Nivel educativo: Secundaria",
       "Mostrar alumnos sin aceptación",
-      "Mostrar dados de baja",
-      "Buscar"
-     ]
+      "Aviso en rojo: sin correo de tutor",
+      "Condiciones aceptadas"
+     ],
+     "t": "En **Comunicaciones › Políticas SMA** elija el **Nivel educativo** y marque **Mostrar alumnos sin aceptación** para ver solo a quienes faltan. En la prueba, con Secundaria, aparece un aviso en rojo: «Ninguno de los tutores del alumno tiene registrado el correo electrónico». Conviene completarlo en la ficha del alumno antes de pedir la aceptación."
     },
     {
-     "h": "Revise a quién le falta aceptar",
-     "t": "Marcá **Mostrar alumnos sin aceptación** para ver solo a quienes todavía no aceptaron. Si necesitás incluir a quienes ya no están en el colegio, marcá **Mostrar usuarios dados de baja**."
+     "h": "Lea las columnas",
+     "t": "La tabla muestra **Apellido, Nombre**, **División**, **Condiciones aceptadas**, **Fotografía aceptada** y **Aceptadas Por**. El botón **Imprimir** se activa cuando marca alumnos, y sirve para llevar la lista a dirección."
     },
     {
-     "h": "Controle los boletines en Auditoría Publicaciones",
-     "t": "En **Comunicaciones**, **Auditoría Publicaciones** abre **Auditoria**, con la pestaña **Boletines**. Tiene dos grupos de botones (SPR y SEC) y criterios de **Nivel Educativo** y **Evaluación**. La opción **Sólo alumnos sin boletín descargado** muestra a quienes todavía no bajaron su boletín. La tabla indica Alumno, Clase, Generado, Ver boletín, Descargado y Descargado por."
+     "h": "Auditoría de boletines",
+     "img": "cm3b",
+     "m": [
+      "SPR y SEC: cambian de módulo",
+      "Nivel educativo",
+      "Evaluación",
+      "Descargado y Descargado por"
+     ],
+     "t": "En **Comunicaciones › Auditoría Publicaciones** se controla qué boletines se generaron, se vieron y se descargaron. Elija el **Nivel Educativo** y la **Evaluación**, y toque **Buscar**. Las columnas **Generado**, **Ver boletín**, **Descargado** y **Descargado por** muestran el seguimiento. La casilla **Solo alumnos sin boletín descargado** filtra a quienes faltan. En la demo todavía no hay boletines para filtrar."
     }
    ],
-   "atencao": "La aceptación de políticas la hace cada alumno o familia desde su acceso. Desde esta pantalla solo se consulta; no se acepta nada por otra persona.",
-   "dica": "Para una lista de pendientes para preceptoría, combiná el nivel educativo con **Mostrar alumnos sin aceptación**.",
+   "atencao": "Sin aceptación de las políticas no queda constancia de que la familia conoce las condiciones: revise la lista antes de cada actividad que las requiera.",
+   "dica": "Antes de cerrar una evaluación, use la casilla de boletines sin descargar para saber a qué familias hay que avisar.",
    "quiz": [
     {
-     "q": "¿Qué casilla muestra solo a los alumnos que todavía no aceptaron las políticas SMA?",
+     "q": "¿Qué casilla muestra solo a quienes no aceptaron las políticas?",
      "o": [
       "Mostrar alumnos sin aceptación",
       "Mostrar usuarios dados de baja",
-      "Sólo alumnos sin boletín descargado"
+      "Solo empleados"
      ],
      "c": 0
     },
     {
-     "q": "En Auditoría Publicaciones, ¿qué pestaña es la que se muestra por defecto?",
+     "q": "¿Qué casilla filtra a quienes no descargaron el boletín?",
      "o": [
-      "Boletines",
-      "Circulares",
-      "Permisos"
+      "Solo alumnos sin boletín descargado",
+      "Mostrar alumnos de baja",
+      "Mostrar informe agrupado"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué columna indica quién descargó el boletín?",
+     "q": "¿Dónde está la Auditoría de publicaciones?",
      "o": [
-      "Descargado por",
-      "Asunto",
-      "Fecha de inicio"
+      "En Comunicaciones",
+      "En Biblioteca",
+      "En Excelencia"
      ],
      "c": 0
     }
@@ -2837,33 +2850,6 @@ window.DATA = {
     ]
    ]
   },
-  "m1-menu": {
-   "w": 1536,
-   "h": 695,
-   "f": "i02",
-   "pts": [
-    [
-     42.6,
-     23.2
-    ],
-    [
-     54.5,
-     27.8
-    ],
-    [
-     42.6,
-     32.4
-    ],
-    [
-     54.5,
-     37
-    ],
-    [
-     63.2,
-     28.9
-    ]
-   ]
-  },
   "me1-espacio": {
    "w": 1536,
    "h": 695,
@@ -2909,75 +2895,6 @@ window.DATA = {
     ]
    ],
    "f": "i15"
-  },
-  "cm1-classroom": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     21.9,
-     46.2
-    ],
-    [
-     52.3,
-     46.2
-    ],
-    [
-     76.2,
-     61.4
-    ],
-    [
-     76.2,
-     90.6
-    ]
-   ],
-   "f": "i17"
-  },
-  "cm2-configuracion": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     11.1,
-     36.5
-    ],
-    [
-     40.7,
-     67.9
-    ],
-    [
-     9.8,
-     84.9
-    ],
-    [
-     34.5,
-     85.2
-    ]
-   ],
-   "f": "i22"
-  },
-  "cm3-politicas": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     25.8,
-     48.8
-    ],
-    [
-     44.3,
-     48.5
-    ],
-    [
-     44.3,
-     58.6
-    ],
-    [
-     74.5,
-     58.7
-    ]
-   ],
-   "f": "i16"
   },
   "sv1-filtros": {
    "w": 1536,
@@ -3294,29 +3211,6 @@ window.DATA = {
     ]
    ],
    "f": "i37"
-  },
-  "autorizaciones": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     20.1,
-     51.1
-    ],
-    [
-     36.5,
-     51.1
-    ],
-    [
-     48.2,
-     51.1
-    ],
-    [
-     60.7,
-     51.1
-    ]
-   ],
-   "f": "i40"
   },
   "i44": {
    "w": 1536,
@@ -4354,6 +4248,190 @@ window.DATA = {
     [
      76.1,
      95.6
+    ]
+   ]
+  },
+  "m1a": {
+   "w": 1536,
+   "h": 639,
+   "f": "m1a",
+   "pts": [
+    [
+     20.1,
+     55.4
+    ],
+    [
+     16.7,
+     82
+    ],
+    [
+     33.3,
+     82
+    ],
+    [
+     76.1,
+     75.7
+    ]
+   ]
+  },
+  "m1b": {
+   "w": 1536,
+   "h": 639,
+   "f": "m1b",
+   "pts": [
+    [
+     20.1,
+     55.4
+    ],
+    [
+     11.3,
+     77.6
+    ],
+    [
+     76.1,
+     75.7
+    ]
+   ]
+  },
+  "m2a": {
+   "w": 1536,
+   "h": 639,
+   "f": "m2a",
+   "pts": [
+    [
+     11.9,
+     85.6
+    ],
+    [
+     60.7,
+     55.4
+    ],
+    [
+     9.5,
+     66.1
+    ],
+    [
+     76.1,
+     83.7
+    ]
+   ]
+  },
+  "m2b": {
+   "w": 1536,
+   "h": 639,
+   "f": "m2b",
+   "pts": [
+    [
+     19.7,
+     55.6
+    ],
+    [
+     37.5,
+     68.8
+    ],
+    [
+     74.5,
+     68.8
+    ],
+    [
+     76.1,
+     89
+    ]
+   ]
+  },
+  "cm1a": {
+   "w": 1536,
+   "h": 639,
+   "f": "cm1a",
+   "pts": [
+    [
+     10.6,
+     39.9
+    ],
+    [
+     21.9,
+     50.2
+    ],
+    [
+     12.8,
+     68.9
+    ],
+    [
+     66.7,
+     68.9
+    ],
+    [
+     76.1,
+     82.5
+    ]
+   ]
+  },
+  "cm2a": {
+   "w": 1536,
+   "h": 639,
+   "f": "cm2a",
+   "pts": [
+    [
+     11.1,
+     39.9
+    ],
+    [
+     21.4,
+     39.9
+    ],
+    [
+     8.9,
+     73.7
+    ],
+    [
+     40.8,
+     73.9
+    ]
+   ]
+  },
+  "cm3a": {
+   "w": 1536,
+   "h": 639,
+   "f": "cm3a",
+   "pts": [
+    [
+     25.8,
+     53.1
+    ],
+    [
+     44.3,
+     52.6
+    ],
+    [
+     62.8,
+     77.8
+    ],
+    [
+     38.3,
+     93.7
+    ]
+   ]
+  },
+  "cm3b": {
+   "w": 1536,
+   "h": 639,
+   "f": "cm3b",
+   "pts": [
+    [
+     73.2,
+     27.2
+    ],
+    [
+     20.1,
+     63.8
+    ],
+    [
+     43.2,
+     63.8
+    ],
+    [
+     55.7,
+     87.2
     ]
    ]
   }
