@@ -2009,14 +2009,14 @@ window.DATA = {
   {
    "id": "ex1",
    "bloco": "excelencia",
-   "titulo": "Encuestas: buscar, comparar y leer respuestas",
+   "titulo": "Encuestas: buscar y revisar la definición",
    "min": 3,
    "nivel": "Principiante",
    "perfis": [
     "direccion",
     "secretaria"
    ],
-   "objetivo": "Encontrar una encuesta, leer sus respuestas y compararla con otra del mismo tema.",
+   "objetivo": "Encontrar una encuesta por ciclo lectivo o nombre, y revisar su definición sin modificarla.",
    "tags": [
     "encuestas",
     "excelencia",
@@ -2029,52 +2029,61 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Excelencia › Encuestas",
-     "img": "ex1-encuestas",
+     "img": "ex1a",
      "m": [
-      "Encuestas: lista y gestión",
-      "Comparar encuestas",
-      "Respuestas",
-      "Buscar",
-      "Crear una encuesta"
+      "Ciclo lectivo",
+      "Nombre de la encuesta",
+      "Buscar"
      ],
-     "t": "En **Excelencia › Encuestas** se gestionan las encuestas del centro. Las pestañas son **Encuestas**, **Comparar encuestas** y **Respuestas**."
+     "t": "La pantalla se titula **Encuestas** y tiene tres pestañas: **Encuestas**, **Comparar encuestas** y **Respuestas**. Elija el **ciclo lectivo** y, si lo sabe, escriba parte del **nombre de la encuesta**. Después pulse **Buscar**."
     },
     {
-     "h": "Busque por ciclo y nombre",
-     "t": "Elegí el **ciclo lectivo** (por defecto, 2026), escribí parte del nombre y tocá **Buscar**. La tabla muestra **Nombre**, **Abreviado**, **Fecha de inicio** y si la encuesta está **Activa**."
+     "h": "Encuentre la encuesta en el listado",
+     "img": "ex1b",
+     "m": [
+      "Nombre de la encuesta",
+      "Activa: la encuesta está habilitada"
+     ],
+     "t": "El listado muestra **Nombre**, **Abreviado**, **Fecha de inicio** y la columna **Activa**. En la demo, el ciclo 2026 tiene una encuesta: **Confirmación de salida**, abreviado **Salida**, con inicio el 22/6/2026 y activa."
     },
     {
-     "h": "Lea las respuestas y compare",
-     "t": "En **Respuestas** consultás lo que contestaron. Usá **Comparar encuestas** cuando quieras contrastar dos encuestas del mismo tema, por ejemplo la de dos años seguidos."
+     "h": "Revise la definición sin guardar",
+     "img": "ex1c",
+     "m": [
+      "Nombre y Abreviado",
+      "Casilla Activa",
+      "Encabezado: texto que se lee antes de las preguntas"
+     ],
+     "t": "Al abrir la encuesta se ven las pestañas **Definición**, **Destinatarios** y **Publicación**. En **Opciones** están, por ejemplo, **Descartar cero en promedios**, **Descartar NS/NC** y **Respuesta única por familia**. Si solo consulta, salga sin guardar."
     }
    ],
-   "atencao": "Revisá la fecha de inicio y el estado Activa antes de avisar a las familias sobre una encuesta.",
-   "dica": "Antes de eliminar una encuesta, revisá sus respuestas en la pestaña Respuestas, por si las necesitás más adelante.",
+   "atencao": "No guarde cambios en una encuesta activa sin revisar Destinatarios y Publicación.",
+   "dica": "Busque por ciclo lectivo para ver solo las encuestas del año. El nombre ayuda cuando hay muchas.",
    "quiz": [
     {
-     "q": "¿Qué pestaña sirve para ver lo que contestaron?",
+     "q": "¿Qué filtros permiten buscar una encuesta?",
      "o": [
-      "Respuestas",
-      "Encuestas",
-      "Comparar encuestas"
+      "Ciclo lectivo y nombre de la encuesta",
+      "Ciclo y color",
+      "Fecha de nacimiento"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué ciclo muestra la búsqueda por defecto?",
+     "q": "¿Qué pestañas tiene una encuesta al abrirla?",
      "o": [
-      "Ciclo lectivo 2026",
-      "2016",
-      "2027"
+      "Definición, Destinatarios y Publicación",
+      "Alumnos y Familias",
+      "Notas y Asistencia"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué conviene revisar antes de avisar a las familias?",
+     "q": "¿Qué indica la casilla Activa?",
      "o": [
-      "La fecha de inicio y si está Activa",
-      "El color de la tabla",
-      "La biblioteca"
+      "Que la encuesta está habilitada",
+      "Que la encuesta fue respondida",
+      "Que la encuesta fue eliminada"
      ],
      "c": 0
     }
@@ -2083,14 +2092,14 @@ window.DATA = {
   {
    "id": "ex2",
    "bloco": "excelencia",
-   "titulo": "Comparar encuestas y revisar respuestas",
+   "titulo": "Comparar encuestas y tipos de respuesta",
    "min": 4,
    "nivel": "Intermedio",
    "perfis": [
     "direccion",
     "secretaria"
    ],
-   "objetivo": "Comparar dos encuestas del mismo ciclo y administrar los conjuntos de respuestas.",
+   "objetivo": "Usar Comparar encuestas con dos encuestas y entender qué muestra la pestaña Respuestas.",
    "tags": [
     "encuestas",
     "comparar",
@@ -2101,58 +2110,50 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Comparar encuestas",
-     "t": "En **Excelencia › Encuestas**, elegí la pestaña **Comparar encuestas**. Primero elegí el **ciclo lectivo** y se listan las encuestas de ese ciclo en la columna izquierda.",
-     "img": "ex2-comparar",
+     "img": "ex2a",
      "m": [
-      "Ciclo lectivo",
-      "Encuesta en la lista",
-      "Pasar a comparar",
-      "Imprimir"
-     ]
+      "Lista de encuestas disponibles",
+      "Flecha: pasa la encuesta a la comparación"
+     ],
+     "t": "Elija el **ciclo lectivo** y pase las encuestas con la flecha, de la lista de la izquierda a la de la derecha. Para comparar, necesita **dos** encuestas: con una sola, la lista de la derecha queda vacía."
     },
     {
-     "h": "Pase las encuestas a la comparación",
-     "t": "Marcá la casilla de cada encuesta que quieras comparar y tocá la **flecha** para pasarla a la columna derecha. La flecha inversa la devuelve. Cuando ya estén las dos, tocá **Imprimir**."
-    },
-    {
-     "h": "Administre las respuestas",
-     "t": "En la pestaña **Respuestas** se listan los conjuntos de respuestas, con **Nombre** y **Abreviado** (en la demo, Booleano / Bool). Los botones son **Crear**, **Eliminar** y **Copiar**.",
-     "img": "ex2-respuestas",
+     "h": "Entienda la pestaña Respuestas",
+     "img": "ex2b",
      "m": [
-      "Conjunto de respuestas",
-      "Crear",
-      "Eliminar",
-      "Copiar"
-     ]
+      "Nombre del tipo de respuesta: Booleano",
+      "Abreviado: Bool"
+     ],
+     "t": "La pestaña **Respuestas** no muestra las respuestas de las familias: lista los **tipos de respuesta** que usan las preguntas. En la demo aparece **Booleano**, abreviado **Bool**. Con **Crear** agrega uno nuevo, con **Copiar** hace una variante y con **Eliminar** borra el seleccionado."
     }
    ],
-   "atencao": "Eliminar un conjunto de respuestas puede dejar sin respaldo las preguntas que lo usan. Copiarlo es más seguro cuando querés una variante.",
-   "dica": "Para comparar dos ciclos de la misma encuesta, cambiá el ciclo lectivo en cada pasada y conservá el nombre abreviado para reconocerlas.",
+   "atencao": "Eliminar un tipo de respuesta puede dejar sin respaldo las preguntas que lo usan. Copiarlo es más seguro cuando quiere una variante.",
+   "dica": "Para comparar dos ciclos de la misma encuesta, use nombres abreviados distintos y así las reconoce en la lista.",
    "quiz": [
     {
-     "q": "¿Qué hace la flecha de la pestaña Comparar encuestas?",
+     "q": "¿Cuántas encuestas hacen falta para comparar?",
      "o": [
-      "Pasa una encuesta a la columna de comparación",
-      "Elimina la encuesta",
-      "Cambia el ciclo lectivo"
+      "Dos",
+      "Una",
+      "Diez"
      ],
      "c": 0
     },
     {
-     "q": "En la pestaña Respuestas, ¿qué botón conviene usar para crear una variante sin tocar el original?",
+     "q": "¿Qué muestra la pestaña Respuestas?",
      "o": [
-      "Copiar",
-      "Eliminar",
-      "Imprimir"
+      "Los tipos de respuesta que usan las preguntas",
+      "Las respuestas de las familias",
+      "Los avisos del colegio"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué se elige primero en Comparar encuestas?",
+     "q": "¿Qué conviene hacer si quiere una variante de un tipo de respuesta?",
      "o": [
-      "El ciclo lectivo",
-      "El botón Imprimir",
-      "La casilla de respuestas"
+      "Copiarlo",
+      "Eliminarlo",
+      "Editarlo sin copiar"
      ],
      "c": 0
     }
@@ -2975,33 +2976,6 @@ window.DATA = {
     ]
    ]
   },
-  "ex1-encuestas": {
-   "w": 1536,
-   "h": 695,
-   "f": "i10",
-   "pts": [
-    [
-     9.8,
-     36.5
-    ],
-    [
-     17.9,
-     36.5
-    ],
-    [
-     26.3,
-     36.5
-    ],
-    [
-     74.5,
-     56.4
-    ],
-    [
-     76.2,
-     74.8
-    ]
-   ]
-  },
   "me1-espacio": {
    "w": 1536,
    "h": 695,
@@ -3116,52 +3090,6 @@ window.DATA = {
     ]
    ],
    "f": "i16"
-  },
-  "ex2-comparar": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     17.1,
-     56.4
-    ],
-    [
-     8.5,
-     75.8
-    ],
-    [
-     43.3,
-     74.4
-    ],
-    [
-     76.2,
-     97.8
-    ]
-   ],
-   "f": "i21"
-  },
-  "ex2-respuestas": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     12.4,
-     55.8
-    ],
-    [
-     76.2,
-     49.9
-    ],
-    [
-     76.2,
-     64.7
-    ],
-    [
-     76.2,
-     79.3
-    ]
-   ],
-   "f": "i20"
   },
   "sv1-filtros": {
    "w": 1536,
@@ -4099,6 +4027,89 @@ window.DATA = {
     [
      37.8,
      77.3
+    ]
+   ]
+  },
+  "ex1a": {
+   "w": 1536,
+   "h": 639,
+   "f": "i75",
+   "pts": [
+    [
+     17.1,
+     61.4
+    ],
+    [
+     43.3,
+     61.4
+    ],
+    [
+     74.5,
+     61.4
+    ]
+   ]
+  },
+  "ex1b": {
+   "w": 1536,
+   "h": 639,
+   "f": "i73",
+   "pts": [
+    [
+     14.7,
+     88
+    ],
+    [
+     69,
+     88
+    ]
+   ]
+  },
+  "ex1c": {
+   "w": 1536,
+   "h": 639,
+   "f": "i74",
+   "pts": [
+    [
+     22.5,
+     63.8
+    ],
+    [
+     10.3,
+     72.8
+    ],
+    [
+     26,
+     97.8
+    ]
+   ]
+  },
+  "ex2a": {
+   "w": 1536,
+   "h": 639,
+   "f": "i77",
+   "pts": [
+    [
+     15.2,
+     82.6
+    ],
+    [
+     43.2,
+     80.9
+    ]
+   ]
+  },
+  "ex2b": {
+   "w": 1536,
+   "h": 639,
+   "f": "i76",
+   "pts": [
+    [
+     9.8,
+     60.7
+    ],
+    [
+     59.2,
+     60.7
     ]
    ]
   }
