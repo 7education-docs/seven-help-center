@@ -1607,7 +1607,7 @@ window.DATA = {
    "id": "x1",
    "bloco": "extracurriculares",
    "titulo": "Crear una actividad extracurricular",
-   "min": 4,
+   "min": 5,
    "nivel": "Principiante",
    "perfis": [
     "direccion",
@@ -1628,68 +1628,87 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Vaya a Extracurriculares › Configuración",
-     "img": "x1-menu",
+     "h": "Abra Extracurriculares › Configuración › Actividades",
+     "img": "x1a",
      "m": [
-      "Menú Extracurriculares",
-      "Configuración"
+      "Crear",
+      "Reducido",
+      "Coordinador"
      ],
-     "t": "En el menú **Extracurriculares** están **Usuarios**, **Control de la sesión**, **Evaluación periódica**, **Comunicaciones** e **Informes**. En **Configuración** encontrás **Agrupaciones**, **Actividades** e **Inscripciones**. Empezá por **Agrupaciones** para ver cómo se organizan."
+     "t": "Desde el menú **Extracurriculares**, en la sección **Configuración**, entre en **Actividades**. El listado muestra el **Nombre**, el **Reducido** y el **Coordinador** de cada actividad. Para crear una nueva, toque **Crear**, el botón azul de la derecha. En la demo ya existen Ajedrez (AJE) y Robótica (ROB), y la actividad de prueba que cargamos para esta guía."
     },
     {
-     "h": "Revise las agrupaciones",
-     "img": "x1-agrupaciones",
+     "h": "Confirme la agrupación",
+     "img": "x1b",
      "m": [
-      "Crear agrupación",
-      "Nombre de la agrupación",
-      "Responsable"
+      "TORNEOS, nombre de la agrupación",
+      "VOL, sigla de la agrupación",
+      "Crear agrupación"
      ],
-     "t": "Una **agrupación** reúne actividades parecidas, como TORNEOS, que tiene la sigla VOL y una responsable. Antes de crear una actividad, verificá que exista la agrupación correcta: es el criterio que después usan las búsquedas y la asignación de conceptos."
+     "t": "Antes de crear la actividad, revise en **Configuración › Agrupaciones** que exista la agrupación correcta. Cada una tiene **Nombre**, **Reducido** y **Responsable**. En la demo hay una sola, **TORNEOS** (VOL), a cargo de Lucía Turco. Si la actividad no encaja en ninguna, cree la agrupación con **Crear** antes de seguir."
     },
     {
      "h": "Complete los datos generales",
-     "img": "x1-datos",
+     "img": "x1c",
      "m": [
-      "Nombre",
+      "Nombre de la actividad",
+      "Reducido (sigla de los listados)",
       "Agrupación",
       "Coordinador",
       "Admite inscripción online",
       "Evaluable"
      ],
-     "t": "En **Actividades** abrí la actividad o tocá **Crear**. En **Datos generales** completá el **Nombre** y el **Reducido** (la sigla que se ve en los listados). Elegí la **Agrupación** y el **Coordinador**. Marcá **Admite inscripción online** si las familias o los alumnos se anotan solos, y **Evaluable** si la actividad tiene evaluación periódica."
+     "t": "En **Detalle de la configuración**, escriba el **Nombre** y el **Reducido**, elija la **Agrupación** y el **Coordinador**. En la prueba usamos «Taller de Teatro PRUEBA», sigla «TEA», agrupación TORNEOS y coordinadora Turco, Lucía. Marque **Admite inscripción online** si las familias o los alumnos se anotan solos. Deje **Evaluable** sin marcar si la actividad no lleva evaluación periódica."
+    },
+    {
+     "h": "Indique los días y el horario",
+     "img": "x1d",
+     "m": [
+      "Marque al menos un día",
+      "Hora de inicio",
+      "Hora de fin",
+      "Guardar"
+     ],
+     "t": "En **Horario**, marque los días en que se dicta (Lunes a Domingo) y complete la **Hora de inicio** y la **Hora de fin** de cada uno. En la prueba marcamos Lunes de 14:00 a 15:00. Si no marca ningún día, el sistema no guarda y muestra el aviso «Debe seleccionar al menos un día de la semana». Luego toque **Guardar**."
     },
     {
      "h": "Facturación y monitores",
-     "t": "Si la actividad tiene costo, asigná la **agrupación económica** y el **concepto de matrícula** o de **facturación** para vincularla con Gestión económica. Después agregá los **Monitores** con su horario de inicio y fin."
+     "img": "x1e",
+     "m": [
+      "Agrupación económica",
+      "Concepto de matrícula o de facturación",
+      "Agregar monitor"
+     ],
+     "t": "En **Facturación** se vincula la actividad con **Gestión económica**: elija la **Agrupación económica** y el **Concepto de matrícula** o de **facturación**. En la demo estos desplegables aparecen vacíos porque el centro no tiene conceptos cargados, así que el vínculo se define cuando existan. En **Monitores**, **Agregar monitor** asigna a los docentes que dictan la actividad."
     }
    ],
-   "atencao": "Asigná los conceptos de facturación antes de abrir las inscripciones, para que la actividad quede vinculada desde el comienzo.",
-   "dica": "Los datos generales y la inscripción online se editan en pantallas separadas. Guardá cada una antes de cambiar.",
+   "atencao": "Guarde los datos generales antes de pasar a Inscripción online: son pantallas separadas. Si no marca ningún día en Horario, el guardado no se completa.",
+   "dica": "El Reducido es la sigla que ven los listados. Use una sigla corta y reconocible, como AJE o ROB.",
    "quiz": [
     {
-     "q": "¿Qué campo define la sigla que se ve en los listados?",
+     "q": "¿Qué debe marcar antes de guardar el horario?",
+     "o": [
+      "Al menos un día de la semana",
+      "Un monitor",
+      "Un concepto de facturación"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué campo es la sigla que se ve en los listados?",
      "o": [
       "Reducido",
       "Evaluable",
-      "Monitor"
+      "Coordinador"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué opción permite que se anoten solos?",
+     "q": "¿Dónde se revisa la agrupación antes de crear la actividad?",
      "o": [
-      "Admite inscripción online",
-      "Evaluable",
-      "Agrupación"
-     ],
-     "c": 0
-    },
-    {
-     "q": "¿Qué conviene asignar antes de abrir inscripciones si la actividad tiene costo?",
-     "o": [
-      "Los conceptos de facturación",
-      "El color de la actividad",
-      "Un monitor"
+      "En Configuración › Agrupaciones",
+      "En Biblioteca › Catálogo",
+      "En Gestión económica › Consumos"
      ],
      "c": 0
     }
@@ -2801,67 +2820,6 @@ window.DATA = {
     [
      63.2,
      28.9
-    ]
-   ]
-  },
-  "x1-menu": {
-   "w": 1536,
-   "h": 695,
-   "f": "i13",
-   "pts": [
-    [
-     59.4,
-     15.7
-    ],
-    [
-     77,
-     22.9
-    ]
-   ]
-  },
-  "x1-agrupaciones": {
-   "w": 1536,
-   "h": 695,
-   "f": "i09",
-   "pts": [
-    [
-     76.2,
-     38.6
-    ],
-    [
-     11.4,
-     45
-    ],
-    [
-     53.8,
-     45
-    ]
-   ]
-  },
-  "x1-datos": {
-   "w": 1536,
-   "h": 695,
-   "f": "i03",
-   "pts": [
-    [
-     21.5,
-     58.7
-    ],
-    [
-     66.4,
-     58.7
-    ],
-    [
-     23,
-     70.9
-    ],
-    [
-     38.5,
-     70.6
-    ],
-    [
-     55.9,
-     70.6
     ]
    ]
   },
@@ -4110,6 +4068,117 @@ window.DATA = {
     [
      59.2,
      60.7
+    ]
+   ]
+  },
+  "x1a": {
+   "w": 1536,
+   "h": 639,
+   "f": "x1a",
+   "pts": [
+    [
+     76.1,
+     41.9
+    ],
+    [
+     31.9,
+     64.6
+    ],
+    [
+     53.5,
+     64.6
+    ]
+   ]
+  },
+  "x1b": {
+   "w": 1536,
+   "h": 639,
+   "f": "x1b",
+   "pts": [
+    [
+     11.5,
+     49.1
+    ],
+    [
+     31.1,
+     49.1
+    ],
+    [
+     76.1,
+     41.9
+    ]
+   ]
+  },
+  "x1c": {
+   "w": 1536,
+   "h": 639,
+   "f": "x1c",
+   "pts": [
+    [
+     21.5,
+     63.8
+    ],
+    [
+     44.7,
+     63.8
+    ],
+    [
+     66.4,
+     63.8
+    ],
+    [
+     23,
+     77.3
+    ],
+    [
+     38.5,
+     76.8
+    ],
+    [
+     55.9,
+     76.8
+    ]
+   ]
+  },
+  "x1d": {
+   "w": 1536,
+   "h": 639,
+   "f": "x1d",
+   "pts": [
+    [
+     21.2,
+     49.9
+    ],
+    [
+     22.5,
+     59.6
+    ],
+    [
+     22.1,
+     69
+    ],
+    [
+     69.1,
+     86.4
+    ]
+   ]
+  },
+  "x1e": {
+   "w": 1536,
+   "h": 639,
+   "f": "x1e",
+   "pts": [
+    [
+     23,
+     28.8
+    ],
+    [
+     52,
+     28.8
+    ],
+    [
+     74.8,
+     69.3
     ]
    ]
   }
