@@ -2344,7 +2344,7 @@ window.DATA = {
     "direccion",
     "secretaria"
    ],
-   "objetivo": "Registrar la devolución de un préstamo buscando por código o por usuario.",
+   "objetivo": "Registrar la devolución de un libro prestado, buscando el préstamo por usuario o por código.",
    "tags": [
     "devolución",
     "préstamo",
@@ -2354,26 +2354,63 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra Devoluciones",
-     "t": "En **Biblioteca**, elegí **Devoluciones**. La pantalla es **Gestión de devoluciones**, con dos pasos: **Selección por préstamo/usuario** (el primero) y **Finalización**. El botón **Siguiente** avanza de uno a otro.",
-     "img": "b3-devoluciones",
+     "h": "Abra Biblioteca › Devoluciones",
+     "img": "b3a",
      "m": [
-      "Código de préstamo",
-      "Validar",
-      "Tipo de usuario",
-      "Siguiente"
-     ]
+      "Código de préstamo, con el botón Validar",
+      "Tipo de usuario, para buscar por persona"
+     ],
+     "t": "La pantalla se titula **Devoluciones** y tiene dos pasos: **Selección por préstamo/usuario** y **Finalización**. Si el alumno trae el ejemplar con su código de préstamo, escríbalo y pulse **Validar**."
     },
     {
-     "h": "Busque el préstamo",
-     "t": "Si tenés el **código de préstamo**, escribilo en el campo de búsqueda y tocá **Validar**. Si no lo tenés, usá **Búsqueda por usuario**: elegí el **tipo de usuario**, el **filtro**, la **macro**, el **nivel educativo** y, si hace falta, el **nombre y apellido**."
+     "h": "Busque al usuario",
+     "img": "b3b",
+     "m": [
+      "Círculo: marca al usuario elegido",
+      "Préstamos: libros que tiene prestados",
+      "Retrasos: devoluciones vencidas"
+     ],
+     "t": "Si no tiene el código, elija **Alumno** en **Búsqueda por usuario**, escriba el nombre y pulse **Buscar**. En la demo, Camilo Bonda aparece con 1 préstamo y 0 retrasos. Marque su círculo."
     },
     {
      "h": "Pase a Finalización",
-     "t": "Cuando el préstamo está seleccionado, tocá **Siguiente** para pasar a **Finalización**, donde se completa la devolución."
+     "img": "b3c",
+     "m": [
+      "Fecha de devolución",
+      "Días de retraso",
+      "Seleccione el préstamo"
+     ],
+     "t": "Pulse **Siguiente** para ver sus préstamos en **Finalización**. Marque el préstamo que se devuelve. Revise la **Fecha devolución** y los **Días de retraso**: si hay retraso, se muestra en la columna correspondiente."
+    },
+    {
+     "h": "Realice la devolución",
+     "img": "b3d",
+     "m": [
+      "Préstamo marcado",
+      "Realizar devolución"
+     ],
+     "t": "Con el préstamo marcado, pulse **Realizar devolución**."
+    },
+    {
+     "h": "Confirme en el diálogo",
+     "img": "b3e",
+     "m": [
+      "Observaciones: texto libre sobre el estado del ejemplar",
+      "Aceptar confirma la devolución"
+     ],
+     "t": "Se abre el diálogo **Devolución**, con el **Nº control ejemplar** y el **Código ejemplar**. Anote en **Observaciones** si corresponde y pulse **Aceptar**. Cerrar no registra nada."
+    },
+    {
+     "h": "Lea el aviso del informe",
+     "img": "b3f",
+     "m": [
+      "Aviso: informe de devolución disponible en el buzón",
+      "Archivo PDF para descargar"
+     ],
+     "t": "Al terminar, el sistema muestra el **informe de devolución** en PDF, disponible en su buzón. Puede descargarlo desde el aviso."
     }
    ],
-   "atencao": "Validar un código o pasar a Finalización cambia el estado del préstamo. Confirmá con el ejemplar en la mano antes de finalizar.",
+   "atencao": "Aceptar la devolución cambia el estado del préstamo. Confirme con el ejemplar en la mano antes de aceptar.",
    "dica": "Buscar por código es más rápido cuando el alumno trae el ejemplar con la etiqueta. Por usuario sirve cuando no la tiene.",
    "quiz": [
     {
@@ -2388,18 +2425,18 @@ window.DATA = {
     {
      "q": "Si el alumno tiene el código del préstamo, ¿qué conviene usar?",
      "o": [
-      "Búsqueda por código y Validar",
+      "Validar con el código de préstamo",
       "Buscar por fecha de nacimiento",
       "Crear una nueva actividad"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué botón lleva al paso de finalización?",
+     "q": "¿Qué pasa al pulsar Aceptar en el diálogo Devolución?",
      "o": [
-      "Siguiente",
-      "Imprimir",
-      "Eliminar"
+      "Se registra la devolución y se genera el informe en el buzón",
+      "Se borra el usuario",
+      "No pasa nada hasta cerrar la pantalla"
      ],
      "c": 0
     }
@@ -3098,29 +3135,6 @@ window.DATA = {
     ]
    ],
    "f": "i16"
-  },
-  "b3-devoluciones": {
-   "w": 1536,
-   "h": 695,
-   "pts": [
-    [
-     20.1,
-     51.1
-    ],
-    [
-     37.8,
-     51.1
-    ],
-    [
-     20.1,
-     84.7
-    ],
-    [
-     76.2,
-     35.5
-    ]
-   ],
-   "f": "i18"
   },
   "b4-consulta": {
    "w": 1536,
@@ -3953,6 +3967,108 @@ window.DATA = {
     [
      15,
      23
+    ]
+   ]
+  },
+  "b3a": {
+   "w": 1536,
+   "h": 639,
+   "f": "i64",
+   "pts": [
+    [
+     20.1,
+     55.7
+    ],
+    [
+     37.8,
+     55.7
+    ],
+    [
+     20.5,
+     92.3
+    ]
+   ]
+  },
+  "b3b": {
+   "w": 1536,
+   "h": 639,
+   "f": "i65",
+   "pts": [
+    [
+     10.1,
+     49.5
+    ],
+    [
+     52.4,
+     49.6
+    ],
+    [
+     69,
+     49.6
+    ]
+   ]
+  },
+  "b3c": {
+   "w": 1536,
+   "h": 639,
+   "f": "i66",
+   "pts": [
+    [
+     9.4,
+     80.8
+    ],
+    [
+     63.8,
+     73.1
+    ],
+    [
+     68.9,
+     80.9
+    ]
+   ]
+  },
+  "b3d": {
+   "w": 1536,
+   "h": 639,
+   "f": "i67",
+   "pts": [
+    [
+     9.4,
+     33.8
+    ],
+    [
+     67,
+     62
+    ]
+   ]
+  },
+  "b3e": {
+   "w": 1536,
+   "h": 639,
+   "f": "i68",
+   "pts": [
+    [
+     48.8,
+     51.2
+    ],
+    [
+     57.1,
+     81.8
+    ]
+   ]
+  },
+  "b3f": {
+   "w": 1536,
+   "h": 639,
+   "f": "i69",
+   "pts": [
+    [
+     86.6,
+     30.5
+    ],
+    [
+     80,
+     37.6
     ]
    ]
   }
