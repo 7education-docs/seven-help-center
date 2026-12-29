@@ -221,30 +221,47 @@ window.DATA = {
    "passos": [
     {
      "h": "Busque en Datos › Usuarios",
-     "t": "En **Datos › Usuarios** hay cuatro pestañas: **Alumnos**, **Empleados**, **Familiares** y **Externos**. En Alumnos, la búsqueda combina el **ciclo lectivo**, el **nivel educativo** (con su árbol de año y división), el **filtro**, la **macro** y el **nombre** o **número de documento**."
+     "img": "alumnos-resultados",
+     "m": [
+      "Ciclo lectivo: el año que se consulta",
+      "Nivel educativo: sin nivel, la búsqueda no devuelve alumnos",
+      "Buscar: muestra los alumnos que cumplen los criterios"
+     ],
+     "t": "En **Datos › Usuarios** hay cuatro pestañas: **Alumnos**, **Empleados**, **Familiares** y **Externos**. En Alumnos, la búsqueda combina el **ciclo lectivo**, el **nivel educativo**, el **filtro**, la **macro** y el **nombre**. Sin nivel educativo la búsqueda no devuelve alumnos: elegí uno y pulsá **Buscar**. En la demo, con Secundaria BA aparecen tres alumnos de 1TM con su división y sus tutores."
     },
     {
-     "h": "Use filtros para armar listas de trabajo",
-     "t": "Hay filtros predefinidos: **alumnos nuevos**, **repetidores**, **hermanos mayores**, **hermanos menores**, **hijos de empleados**, **familias separadas** o **extranjeros**, entre otros. El colegio puede crear filtros propios, por ejemplo para un viaje o un campamento, en **Datos › Filtros**."
+     "h": "Use filtros para armar listas",
+     "img": "alumnos-filtros",
+     "m": [
+      "Seleccione filtro: abre las listas guardadas por el colegio",
+      "Alumnos celíacos: un filtro de ejemplo de la demo"
+     ],
+     "t": "El campo **Seleccione filtro** muestra las listas guardadas por el colegio. En la demo aparecen, entre otras, **Alumnos celíacos**, **Alumnos con AT**, **Campamento septiembre 2022**, **Coro de Alumnos** y **Viaje a Córdoba 2021**. Si necesitás una lista que no aparece, pedíle a la administración que la cree."
     },
     {
      "h": "Mostrar usuarios dados de baja",
      "t": "Marcá **Mostrar usuarios dados de baja** solo cuando necesites consultar a un alumno que ya no está activo. Sin esa opción, las listas muestran únicamente los activos."
     },
     {
-     "h": "Feriados y calendario de promoción",
-     "t": "En **Datos › Feriados** se cargan los días no hábiles con descripción, fecha de inicio y fecha de fin; también hay un botón **Importar**. En **Datos › Promoción** están los **calendarios escolares** por ciclo, con la columna **Activo**: el calendario activo define las fechas del año."
+     "h": "Feriados",
+     "img": "feriados",
+     "m": [
+      "Crear: agrega un día no hábil",
+      "Fecha de inicio y Fecha de fin: el rango del feriado",
+      "Importar: botón de importación"
+     ],
+     "t": "En **Datos › Feriados** se cargan los días no hábiles con su descripción, la fecha de inicio y la fecha de fin. Los botones son **Crear**, **Eliminar** e **Importar**. En la demo hay 11 registros, por ejemplo **Día de la Bandera** (20/6/2026) y **Vacaciones de Invierno** (del 15/7/2026 al 26/7/2026)."
     }
    ],
-   "atencao": "Antes de cargar feriados o activar un calendario, confirmá el ciclo lectivo. Un calendario activado por error cambia las fechas de todo el año.",
-   "dica": "Para revisar la historia de un alumno de un ciclo anterior, usá Datos › Histórico y elegí el ciclo en el selector, en lugar de cambiar el ciclo de todas las pantallas.",
+   "atencao": "Antes de cargar o eliminar un feriado, confirmá el ciclo lectivo y las fechas: son los días no hábiles de todo el año.",
+   "dica": "Para alumnos de ciclos anteriores, revisá Datos › Histórico en lugar de cambiar el ciclo de las pantallas actuales.",
    "quiz": [
     {
-     "q": "¿Qué filtro usar para ver a los alumnos que repitieron?",
+     "q": "¿De dónde salen los filtros de la lista de alumnos?",
      "o": [
-      "Repetidores",
-      "Extranjeros",
-      "Hijos de empleados"
+      "Los carga el colegio como listas guardadas",
+      "Se generan solos cada día",
+      "Son fijos y no se pueden cambiar"
      ],
      "c": 0
     },
@@ -363,16 +380,23 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra Evaluación › Carga de notas",
-     "t": "En **Evaluación › Carga de notas** (Puesta de notas) elegí la **división** en los criterios. La pantalla tiene cinco pestañas: **Individual**, **Tutor**, **Resumen del curso**, **Evaluación de metas** del profesor y **Evaluación de metas** del tutor."
+     "h": "Elija la división en Carga de notas",
+     "img": "puesta-notas",
+     "m": [
+      "Divisiones: elige el curso",
+      "Materias: aparece al elegir la división",
+      "Navegación: hacia dónde baja el cursor al cargar",
+      "Guardar: guarda los cambios de la planilla"
+     ],
+     "t": "En **Evaluación › Carga de notas** (la pantalla se titula «Evaluación por división**) elegí la **división**. Al elegirla aparecen los campos **Materias**, **Evaluaciones** y **Navegación**, y debajo la planilla con los alumnos. Las pestañas son **Individual**, **Tutor**, **Resumen del curso**, **Evaluación de metas profesor** y **Evaluación de metas tutor**."
     },
     {
      "h": "Defina hacia dónde se mueve el cursor",
-     "t": "En **Navegación** se elige si, después de cargar una nota, el cursor baja a la fila siguiente (**Hacia abajo**) o avanza a la celda siguiente. Elegí la opción que te permita cargar más rápido sin saltar celdas."
+     "t": "En **Navegación** elegís si, después de cargar una nota, el cursor baja a la fila siguiente (**Hacia abajo**) o avanza a la celda de la derecha (**Hacia la derecha**). Las columnas de la planilla son los períodos de la evaluación (en la demo, FIN, DIC y FEB). En **Opciones de visualización** podés mostrar la calificación numérica o literal, los comentarios del profesor, ordenar por sexo o ver solo los desaprobados."
     },
     {
-     "h": "Use la pantalla completa para grillas grandes",
-     "t": "El ícono de **pantalla completa** de la barra superior hace que la grilla ocupe toda la ventana. Es útil para cursos con muchos alumnos y muchas columnas."
+     "h": "Qué ver con el perfil de Directivos",
+     "t": "En la demo, con el perfil de Directivos, las celdas de la planilla aparecen en gris y no se pueden editar: la pantalla se consulta, no se carga. No pudimos comprobar desde aquí la carga con el perfil docente, así que confirmalo con tu colegio antes de explicarlo a los docentes."
     },
     {
      "h": "Guarde antes de cambiar de división",
@@ -441,23 +465,35 @@ window.DATA = {
    "passos": [
     {
      "h": "Elija el tipo de pase de lista",
-     "t": "Hay dos formas. **Pasar lista por materias** registra la asistencia clase por clase (vista por materias o por día). **Inasistencias diarias** registra la falta del día completo, con las pestañas **Carga diaria**, **Carga por alumno**, **Carga mensual** y **Justificaciones**."
+     "t": "En **Evaluación › Inasistencias diarias** la asistencia del día se carga en las pestañas **Carga diaria**, **Carga por alumno**, **Carga mensual** y **Justificaciones**. Este tutorial sigue la **Carga diaria**, que registra la falta del día completo para una división, y la pestaña **Justificaciones**."
     },
     {
      "h": "Defina fecha, división y turno",
-     "t": "En **Inasistencias diarias** definí la **Fecha**, la **División** y el **Turno** antes de cargar. Podés ordenar la lista por sexo para contar más rápido."
+     "img": "inasistencias-carga",
+     "m": [
+      "Fecha: por defecto aparece el día de hoy",
+      "División: elegí el curso",
+      "Turno: mañana o tarde"
+     ],
+     "t": "Antes de cargar definí la **Fecha** (por defecto aparece el día de hoy), la **División** y el **Turno**. Mientras no elijas una división, el listado aparece vacío con «No hay resultados para el listado**. Con **Ordenar por sexo** la lista se ordena por sexo, para contar más rápido."
     },
     {
      "h": "Use el código que corresponde",
-     "t": "| Código | Significado | Valor en la demo |\n|---|---|---|\n| **JC** | Jornada completa (presente) | — |\n| **AM** | Ausente mañana | 0,5 |\n| **AT** | Ausente tarde | 0,5 |\n| **AUS** | Ausente todo el día | 1 |\n| **TA** / **TT** | Tardanza mañana / tarde | 0,25 |\n\nLos valores son los de la configuración de la demo: verificá los de tu colegio en Evaluación › Incidencias."
+     "img": "inasistencias-codigos",
+     "m": [
+      "AM: ausente mañana, vale 0,5",
+      "AUS: ausente todo el día, vale 1",
+      "TA: tardanza mañana, vale 0,25"
+     ],
+     "t": "| Código | Significado | Valor en la demo |\n|---|---|---|\n| **JC** | Jornada completa (presente) | — |\n| **AM** | Ausente mañana | 0,5 |\n| **AT** | Ausente tarde | 0,5 |\n| **AUS** | Ausente todo el día | 1 |\n| **TA** / **TT** | Tardanza mañana / tarde | 0,25 |\n\nLos valores son los de la configuración de la demo, en Evaluación › Incidencias. Verificá los de tu colegio antes de cargar."
     },
     {
      "h": "Justifique con el certificado",
-     "t": "En la pestaña **Justificaciones** (o en **Evaluación › Justificar**) buscá al alumno, marcá las ocurrencias que cubre el certificado y registrá el motivo. La búsqueda muestra el **teléfono de emergencia** y los **tutores**, útiles para confirmar el motivo antes de justificar."
+     "t": "En la pestaña **Justificaciones** (o en **Evaluación › Justificar**) buscá al alumno, marcá las ocurrencias que cubre el certificado y registrá el motivo."
     }
    ],
    "atencao": "AM y AT valen 0,5 cada una: juntas suman una falta completa. Elegí el código según la franja real de la ausencia.",
-   "dica": "Usá Carga mensual para revisar el mes antes de cerrar el boletín, no para corregir día a día.",
+   "dica": "Corregí las faltas el mismo día en Carga diaria. Carga mensual sirve para revisar el mes completo antes de cerrar el boletín.",
    "quiz": [
     {
      "q": "¿Qué código usar si el alumno faltó toda la jornada?",
@@ -515,18 +551,30 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Evaluación › Calificaciones",
-     "t": "Esta pantalla muestra la configuración del **sistema de calificación de Secundaria BA**. Las pestañas son **Sist. calif.**, **Oficial**, **Alternativo**, **Materias**, **Objetivos**, **Calif. complementaria**, **Actitudinal**, **Decimales** y **Condiciones de aprobación**."
+     "img": "calificaciones-sistema",
+     "m": [
+      "Ciclo lectivo: el año del sistema",
+      "Sist. calif.: Oficial en la demo",
+      "Pestañas: materias, objetivos, condiciones y más",
+      "KIN, PRIM, SPR y SEC: cambian de nivel"
+     ],
+     "t": "Esta pantalla (**Calificaciones**) muestra la configuración del **sistema de calificación de Secundaria BA**. Arriba elegís el **ciclo lectivo** y el **sistema de calificación** (en la demo, **Oficial**). Con los botones **KIN**, **PRIM**, **SPR** y **SEC** cambiás de nivel. Las pestañas son **Materias / Submaterias / Cuaderno prof.**, **Objetivos**, **Calif. compl.**, **Actitudinal**, **Decimales** y **Condiciones aprobación**."
     },
     {
-     "h": "Escala numérica y literales",
-     "t": "| Valor | Tipo | Significado |\n|---|---|---|\n| 1 a 10 | Numérica | Rango de inicio y fin |\n| AP | Literal | Aprobado |\n| A (AUS) | Literal | Ausente |\n| EPA | Literal | En proceso de aprendizaje |\n| EC (EXC) | Literal | Exceptuado |\n| LI | Literal | Libre |"
+     "h": "Lea una fila de la escala",
+     "img": "calificaciones-tabla",
+     "m": [
+      "Inicio y Fin: el rango de notas que cubre la fila",
+      "Negativa: marca los valores que no aprueban"
+     ],
+     "t": "En la pestaña **Materias / Submaterias / Cuaderno prof.** cada fila es un valor de la escala, con **Literal**, **Abrev.**, **Color**, **Inicio** y **Fin** (el rango de notas que representa). La columna **Negativa** marca los valores que no aprueban. En la demo, la fila 1 va de 1,00 a 1,99, la 2 de 2,00 a 2,99, y las tres primeras tienen ✓ en Negativa."
     },
     {
      "h": "Antes de cambiar la escala",
-     "t": "Cambiar la escala o las condiciones de aprobación afecta las calificaciones ya cargadas. Coordiná con la dirección y usá **Validar** o **Recalcular** solo cuando corresponda."
+     "t": "Cambiar la escala o las condiciones de aprobación afecta las calificaciones ya cargadas. Los botones **Crear**, **Eliminar** y **Validar** cambian la configuración del sistema: consultá con la dirección antes de usarlos."
     }
    ],
-   "atencao": "Crear, Eliminar, Validar y Recalcular modifican la configuración de todo el año. No los uses para hacer pruebas.",
+   "atencao": "Crear, Eliminar y Validar cambian la configuración de todo el año. No los uses para hacer pruebas.",
    "dica": "Antes de usar un literal en un boletín, revisá en Condiciones de aprobación cómo se trata en el cálculo.",
    "quiz": [
     {
@@ -548,9 +596,9 @@ window.DATA = {
      "c": 1
     },
     {
-     "q": "¿Qué botón puede afectar a todo el año?",
+     "q": "¿Qué botón cambia la configuración que afecta a todo el año?",
      "o": [
-      "Recalcular",
+      "Eliminar",
       "Buscar",
       "Imprimir"
      ],
@@ -582,48 +630,60 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Evaluación › Incidencias",
-     "t": "En **Evaluación › Incidencias** se definen los tipos de incidencia de la sesión. En la demo, Secundaria BA tiene dos tipos: **Ausencia** (abreviado **A**) y **Retraso** (abreviado **R**)."
+     "img": "incidencias-pestanas",
+     "m": [
+      "Inasistencias: códigos de falta y su valor",
+      "Disciplina: amonestaciones y observaciones",
+      "Alertas: otra pestaña de la configuración"
+     ],
+     "t": "En **Evaluación › Incidencias** se definen los tipos de incidencia. Tiene tres pestañas: **Inasistencias**, **Disciplina** y **Alertas**. En **Inasistencias** aparecen los códigos de falta con su valor: Ausente mañana (AM, 0,5), Ausente (AUS, 1) y Tardanza mañana (TA, 0,25), entre otros."
     },
     {
-     "h": "Lea las columnas",
-     "t": "**Requiere justificación**, **Permite documento**, **Documento obligatorio**, **Banco de frases**, **Peso** y **Notificable** se combinan: definen si la incidencia se justifica, si pide certificado, qué frase se usa y si llega a la familia."
+     "h": "Pestaña Disciplina",
+     "img": "incidencias-disciplina",
+     "m": [
+      "Amonestaciones (AMO): tipo de incidencia de conducta",
+      "Correo electrónico: marcada, avisa a la familia por correo",
+      "Observaciones (OBS): otro tipo de incidencia"
+     ],
+     "t": "En **Disciplina** están las incidencias de conducta. En la demo hay dos tipos: **Amonestaciones** (AMO) y **Observaciones** (OBS). Las dos tienen marcada la columna **Correo electrónico**, que indica que avisan a la familia por ese medio."
     },
     {
-     "h": "Entienda el peso",
-     "t": "En la demo, la Ausencia pesa **1** y el Retraso pesa **0**. El retraso queda registrado, pero no suma al cómputo. Si tu colegio quiere que cuente, el peso se ajusta en esta pantalla."
+     "h": "Columnas que se ven",
+     "t": "En **Inasistencias** las columnas son **Nombre**, **Abreviado**, **Valor**, **Correo electrónico**, **Mensajería**, **Justificación**, **Registro** y **Color**. En **Disciplina** son **Nombre**, **Abreviado**, **Correo electrónico**, **Mensajería** y **Condición**. Si una incidencia debe avisar a la familia, revisá que la columna correspondiente esté marcada."
     },
     {
-     "h": "Compute después de cambiar",
-     "t": "El botón **Computar** recalcula los totales. Usalo después de cambiar un peso, no antes."
+     "h": "Valor de cada falta",
+     "t": "En la demo, Ausente mañana (AM) vale 0,5; Ausente (AUS) vale 1, y Tardanza mañana (TA) y tarde (TT) valen 0,25. Ese valor es el que se suma a los totales. Si tu colegio lo cambia, coordinalo con la dirección, porque afecta a todos los alumnos."
     }
    ],
-   "atencao": "Cambiar un peso recalcula los totales de todos los alumnos. Coordiná con la dirección antes de hacerlo.",
-   "dica": "Si una incidencia debe avisar a la familia, marcá Notificable y usá el banco de frases para que el mensaje sea igual para todos.",
+   "atencao": "Cambiar un valor afecta los totales de todos los alumnos. Coordiná con la dirección antes de hacerlo.",
+   "dica": "Si una incidencia debe avisar a la familia, revisá que la columna Correo electrónico esté marcada para ese tipo.",
    "quiz": [
     {
-     "q": "¿Cuánto pesa un Retraso en la demo?",
+     "q": "¿Cuánto vale una Tardanza mañana (TA) en la demo?",
      "o": [
-      "0",
+      "0,25",
       "0,5",
       "1"
      ],
      "c": 0
     },
     {
-     "q": "¿Qué columna indica que la familia recibe un aviso?",
+     "q": "¿Qué columna indica que la familia recibe un aviso por correo?",
      "o": [
-      "Peso",
-      "Notificable",
-      "Abreviado"
+      "Correo electrónico",
+      "Abreviado",
+      "Color"
      ],
-     "c": 1
+     "c": 0
     },
     {
-     "q": "¿Qué hace el botón Computar?",
+     "q": "¿Qué pestaña lista las amonestaciones y observaciones?",
      "o": [
-      "Recalcula los totales",
-      "Borra las incidencias",
-      "Envía correos"
+      "Disciplina",
+      "Inasistencias",
+      "Alertas"
      ],
      "c": 0
     }
@@ -652,11 +712,18 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Evaluación › Clima emocional",
-     "t": "La pantalla tiene cuatro pestañas: **Feedback**, **Configuración**, **Resultados** y **Destinatarios**. Es el cuestionario breve que responden los alumnos sobre cómo se sienten."
+     "img": "clima-configuracion",
+     "m": [
+      "Destinatarios: los cursos que reciben la pregunta",
+      "Mensaje: el texto de la pregunta, con @nombredeusuario",
+      "Periodicidad: diaria o semanal",
+      "Respuesta obligatoria: el alumno debe contestar"
+     ],
+     "t": "La pantalla se titula **Clima Emocional** (subtítulo Feedback) y tiene dos pestañas: **Configuración** y **Resultados**. En Configuración, a la izquierda, está el árbol de **Destinatarios**: marcá al menos un curso para continuar. Es el cuestionario breve que responden los alumnos sobre cómo se sienten."
     },
     {
      "h": "Mensaje, frecuencia y respuesta",
-     "t": "En **Configuración** podés elegir el mensaje (la demo usa «Hola @nombredeusuario, ¿qué tal estás?»), la **periodicidad** (diaria o semanal, con los días) y si la **respuesta es obligatoria**."
+     "t": "El mensaje de la demo es «Hola @nombredeusuario, ¿qué tal estás?». Con **Periodicidad** elegís **Diaria** o **Semanal**; si es diaria, marcá los días (en la demo, de lunes a viernes). **Respuesta obligatoria** define si el alumno debe contestar, y **Justificar respuesta** le permite explicar su respuesta."
     },
     {
      "h": "Qué respuestas mostrar",
@@ -722,11 +789,26 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Gestión económica › Est. cuenta",
-     "t": "En **Gestión económica › Est. cuenta** (Recibos) la pantalla se titula «Estado de cuenta – Búsquedas». Elegí el **responsable económico**: **Alumno**, **Empleado**, **Padre o Tutor**, **Externo** o **Prematriculados**."
+     "t": "En **Gestión económica › Est. cuenta** la pantalla se titula «Estado de cuenta - Búsquedas** y tiene dos pestañas: **Responsable económico** y **Alumno**. En Responsable económico elegís el tipo: **Alumno**, **Empleado**, **Padre o Tutor**, **Externo** o **Prematriculados**. En la demo, buscar con el tipo Padre o Tutor no devolvió ningún responsable: si la familia no aparece, probá buscando por el alumno."
     },
     {
-     "h": "Busque por el tipo de responsable correcto",
-     "t": "Cuando consulta una familia, buscá por **Padre o Tutor**. Si el pago lo hace un alumno mayor o un empleado, elegí esa categoría. Con un tipo equivocado puede no aparecer la cuenta que buscás."
+     "h": "Busque por alumno",
+     "img": "estado-cuenta-busqueda",
+     "m": [
+      "Nombre y apellido: escribí el apellido o el nombre",
+      "Buscar: consulta el estado de cuenta",
+      "Icono de dependientes: abre la lista de alumnos a cargo"
+     ],
+     "t": "En la pestaña **Alumno** escribí el apellido o el nombre (por ejemplo «Bonda**) y pulsá **Buscar**. Aparece el alumno con un ícono que abre sus dependientes económicos."
+    },
+    {
+     "h": "Dependientes económicos",
+     "img": "estado-cuenta-dependientes",
+     "m": [
+      "Dependientes económicos: alumnos que dependen de este responsable",
+      "Cerrar: cierra la ventana sin cambios"
+     ],
+     "t": "El diálogo **Dependientes económicos** muestra los alumnos que dependen de ese responsable, con su división entre paréntesis (en la demo, «Bonda, Camilo (1TM)**). Cerralo con **Cerrar** cuando termines."
     },
     {
      "h": "Lea el resultado",
@@ -794,15 +876,22 @@ window.DATA = {
    "passos": [
     {
      "h": "Asignaciones: quién debe qué",
-     "t": "En **Gestión económica › Asignaciones** elegís el **concepto** (cuotas por nivel, comedor, seguro escolar, uniforme, etc.), el **tipo de usuario** y el **año o grado**. Las pestañas **General**, **Individual**, **EXTRACURRICULARES** y **Becas** separan los casos. Los contadores muestran cuántos usuarios quedaron asignados y cuántos se visualizan."
+     "img": "asignaciones",
+     "m": [
+      "Agrupación: Aranceles en este ejemplo",
+      "Concepto: Cuota Secundaria",
+      "Tipo de usuario: Alumno",
+      "Usuarios disponibles: todavía sin el concepto asignado"
+     ],
+     "t": "En **Gestión económica › Asignaciones** elegís la **agrupación** (en la demo, Aranceles, Comedor, EXTRAS, Salidas o Talleres, entre otras), el **concepto** (por ejemplo, Cuota Secundaria) y el **tipo de usuario**. Las pestañas **General**, **Individual**, **EXTRACURRICULARES** y **Becas** separan los casos."
+    },
+    {
+     "h": "Asignar y quitar",
+     "t": "En la lista de la izquierda aparecen los **usuarios disponibles** y en la derecha los **asignados**. Las flechas pasan usuarios de un lado a otro, y los contadores muestran cuántos quedaron asignados. Asignar un concepto genera cargos: hacelo solo cuando estés seguro de la agrupación y el concepto."
     },
     {
      "h": "Imputación: cargar el cargo en la cuenta",
-     "t": "En **Gestión económica › Imputación** se carga el cargo en la cuenta de cada usuario. Las vistas son **Grupal**, **Consumos**, **Ver por concepto** y **Ver por período**; la pestaña **EXTRACURRICULARES** imputa las actividades. Las acciones son **Imputar**, **Eliminar** e **Importar**."
-    },
-    {
-     "h": "Lea los totales y la leyenda",
-     "t": "La pantalla distingue **Imputado**, **Facturado** y **Familiar imputado**. Un cargo imputado todavía no está necesariamente facturado: revisá ambos estados antes de avisar a la familia."
+     "t": "En **Gestión económica › Imputación** se carga el cargo en la cuenta de cada usuario. Las vistas son **Grupal**, **Consumos**, **Ver por concepto** y **Ver por período**; la pestaña **EXTRACURRICULARES** imputa las actividades. La pantalla distingue **Imputado**, **Facturado** y **Familiar imputado**: un cargo imputado todavía no está necesariamente facturado."
     },
     {
      "h": "Cuándo usar cada pantalla",
@@ -864,26 +953,33 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Gestión económica › Facturación",
-     "t": "La pantalla es «Generación de lotes de facturas». El primer dato es la **razón social**. En la demo aparecen CEDUC, Colegio Demo, Colegio Educamos, CUENTA PRINCIPAL y GE ARGENTINA; tu colegio verá las que tenga configuradas."
+     "img": "facturacion",
+     "m": [
+      "Período: el mes que se factura",
+      "Razón social: cada lote pertenece a una sola entidad",
+      "Buscar: muestra los lotes del criterio",
+      "Crear: genera un lote nuevo"
+     ],
+     "t": "La pantalla es «Facturación» (generación de lotes de facturas). Antes de buscar elegís el **período**, la **razón social** y el **tipo de facturación**. En la demo, la razón social muestra las entidades configuradas, como CEDUC o Colegio Demo; tu colegio verá las suyas."
     },
     {
-     "h": "Elija el tipo de lote",
-     "t": "El **tipo** Lotes agrupa las facturas que se emiten juntas. Revisá la razón social antes de crear el lote para no emitir comprobantes a nombre de otra entidad."
+     "h": "Lotes en la demo",
+     "t": "Con el período Periodo Demo 1 y la razón social CEDUC, la lista de lotes aparece vacía: «No hay resultados para el listado». No creamos un lote de prueba, porque emitir facturas es un acto real y no un dato de demostración."
     },
     {
-     "h": "Crear, imprimir o eliminar",
-     "t": "Los botones son **Crear**, **Eliminar** e **Imprimir**. Creá el lote, revisalo e imprimilo. Eliminar un lote ya emitido es una acción que conviene evitar."
+     "h": "Crear, eliminar o imprimir",
+     "t": "Los botones son **Crear** y **Eliminar**. Revisá la razón social antes de crear el lote, para no emitir comprobantes a nombre de otra entidad. Eliminar un lote ya emitido es una acción que conviene evitar."
     }
    ],
    "atencao": "No elimines lotes ya emitidos. Si hace falta corregirlos, consultá primero con quien lleva la facturación.",
    "dica": "Facturá después de imputar y revisar los montos: así el lote refleja lo que realmente está en la cuenta.",
    "quiz": [
     {
-     "q": "¿Qué dato se elige primero al facturar?",
+     "q": "¿Qué dos datos se eligen antes de buscar lotes?",
      "o": [
-      "La razón social",
-      "El color del lote",
-      "El nombre de la biblioteca"
+      "Período y razón social",
+      "Color y título",
+      "Tipo de usuario y macro"
      ],
      "c": 0
     },
@@ -931,11 +1027,18 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Gestión económica › Consumos",
-     "t": "La pantalla «Gestión de consumos» muestra una **grilla semanal** (de lunes a domingo) y el selector de **concepto de consumo**. En la demo aparecen Comedor, Cuota base mensual, Ingreso al colegio, Salida del colegio y Taller, según la configuración."
+     "img": "consumos",
+     "m": [
+      "Lunes (y el resto de los días): una pestaña por día",
+      "Lectura: otra pestaña de consumos",
+      "Concepto de consumo",
+      "Tipo de usuario"
+     ],
+     "t": "La pantalla se titula «Gestión de consumos». Tiene una pestaña por día de la semana (**Lunes** a **Domingo**) y una pestaña **Lectura**. Dentro de cada pestaña aparecen los criterios de búsqueda."
     },
     {
      "h": "Filtre por concepto y usuario",
-     "t": "Elegí el **concepto**, el **tipo de usuario** y el **año o grado**. Los filtros **Hombres** y **Mujeres**, el **tipo de solicitud**, el **estado** y la **situación final** acotan la lista."
+     "t": "Elegí el **concepto de consumo**, el **tipo de usuario** y el **año o grado**. Después aparecen los filtros **Seleccione filtro** y **Seleccione macro**, el **tipo de solicitud**, el **estado**, la **situación final** y el campo **Nombre y apellido**."
     },
     {
      "h": "Mostrar usuarios dados de baja",
@@ -964,9 +1067,9 @@ window.DATA = {
      "c": 0
     },
     {
-     "q": "¿Qué muestra la grilla semanal?",
+     "q": "¿Qué muestra cada pestaña de día?",
      "o": [
-      "Los consumos por día de la semana",
+      "Los consumos de ese día",
       "Las notas",
       "Los avisos"
      ],
@@ -1000,11 +1103,17 @@ window.DATA = {
    "passos": [
     {
      "h": "Procesos de cobranza",
-     "t": "En **Gestión económica › Procesos** están **Exportar cobranza**, **Importar cobranza**, la **Exportación AFIP** y el **Informe de importación**. La lista de **medios adheridos** de la demo incluye Rapipago, Pagomiscuentas, Visa, MasterCard y Banco Galicia, entre otros."
+     "t": "En **Gestión económica › Procesos** están **Exportar cobranza**, **Importar cobranza**, la **Exportación AFIP** y el **Informe de importación**. La lista de **medios adheridos** muestra por dónde puede pagar una familia."
     },
     {
      "h": "Informes de gestión económica",
-     "t": "En **Gestión económica › Informes** hay tres pestañas: **General**, **Aviso de Deuda** y **Pagos en línea**. Los tipos de informe son **Facturación**, **Deudores** y **Cobranza**."
+     "img": "informes-deudores",
+     "m": [
+      "Tipo: Deudores",
+      "Informe: Deudores por responsable económico",
+      "Descripción: qué contiene el informe"
+     ],
+     "t": "En **Gestión económica › Informes** hay tres pestañas: **General**, **Aviso de Deuda** y **Pagos en línea**. En General elegís el **tipo** (Facturación, Deudores o Cobranza) y el **informe**. Por ejemplo, con Deudores, el informe **Deudores por responsable económico** es un listado de deudores con saldo y datos de contacto."
     },
     {
      "h": "Qué informe usar en cada caso",
@@ -1146,7 +1255,13 @@ window.DATA = {
    "passos": [
     {
      "h": "Abra Comunicaciones › Autorizaciones",
-     "t": "La pantalla es «Autorizaciones para actividades escolares». Filtrá por **nivel educativo**, **fecha inicio** y **fecha fin**, y elegí **Activas**, **Todas** o **No activas**."
+     "img": "autorizaciones",
+     "m": [
+      "Nivel educativo: filtra las autorizaciones",
+      "Fecha inicio y Fecha fin: el período de búsqueda",
+      "Activas: Activas, Todas o No activas"
+     ],
+     "t": "La pantalla se titula «Autorizaciones», para actividades escolares. Filtrá por **Nivel educativo**, **Fecha inicio** y **Fecha fin**, y elegí **Activas**, **Todas** o **No activas**. Las fechas vienen cargadas por defecto. En la demo no hay autorizaciones para ese período: la lista aparece vacía."
     },
     {
      "h": "Lea las columnas y el informe",
@@ -1591,16 +1706,23 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra Configuración › Inscripciones",
-     "t": "Desde **Extracurriculares › Configuración › Inscripciones** elegí la **agrupación** (por ejemplo TORNEOS) y la **actividad** (por ejemplo Ajedrez o Robótica)."
+     "h": "Abra Extracurriculares › Inscripciones",
+     "img": "inscripciones",
+     "m": [
+      "Agrupación: el primer criterio",
+      "Actividad: donde se inscribe al alumno",
+      "Tipo de usuario: alumno, empleado, externo o padre o tutor",
+      "Usuarios disponibles: quienes cumplen el criterio"
+     ],
+     "t": "La pantalla se titula «Inscripciones» (gestión de las inscripciones a actividades extracurriculares). Los primeros criterios son **Agrupación**, **Actividad** y **Tipo de usuario**. Después aparecen **Nivel educativo**, **Seleccione filtro**, **Seleccione macro** y el campo **Usuario**."
     },
     {
-     "h": "Filtre por tipo de usuario y nivel",
-     "t": "Elegí el **tipo de usuario** (Alumno, Empleado, Externo o Padre o Tutor), el **nivel educativo** (curso o división) y, si hace falta, el filtro o la macro. Después tocá **Buscar**."
+     "h": "Elija agrupación y actividad",
+     "t": "Elegí primero la **agrupación** y la **actividad**. Después el **tipo de usuario**, el **nivel educativo** y, si hace falta, el filtro o la macro. Con el campo **Usuario** podés buscar a una persona concreta. Si la lista queda vacía, revisá primero la agrupación y la actividad."
     },
     {
      "h": "Revise la lista y guarde",
-     "t": "En **Usuarios disponibles** aparecen quienes cumplen el criterio. Marcá los días si la actividad los permite y usá **Guardar**."
+     "t": "En **Usuarios disponibles** aparecen quienes cumplen el criterio. A la derecha, **Actividad** muestra las columnas de días **L, M, X, J, V, S y D**: marcá los días si la actividad los permite. Revisá la lista dos veces y recién después usá **Guardar**: guardar inscribe a los usuarios seleccionados."
     }
    ],
    "atencao": "Guardar inscribe a los usuarios seleccionados en la actividad. Revisá la lista dos veces antes de guardar.",
@@ -3027,6 +3149,387 @@ window.DATA = {
     ]
    ],
    "f": "i24"
+  },
+  "alumnos-resultados": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     17.1,
+     56.4
+    ],
+    [
+     34.5,
+     56.4
+    ],
+    [
+     74.5,
+     73.8
+    ]
+   ],
+   "f": "i25"
+  },
+  "alumnos-filtros": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     49.5,
+     56.4
+    ],
+    [
+     49.2,
+     62.2
+    ]
+   ],
+   "f": "i26"
+  },
+  "feriados": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     76.2,
+     42.2
+    ],
+    [
+     51.4,
+     41.2
+    ],
+    [
+     76.2,
+     72.7
+    ]
+   ],
+   "f": "i27"
+  },
+  "puesta-notas": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     17.6,
+     31.8
+    ],
+    [
+     34.7,
+     31.8
+    ],
+    [
+     68.9,
+     31.8
+    ],
+    [
+     76.2,
+     47.2
+    ]
+   ],
+   "f": "i28"
+  },
+  "inasistencias-carga": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     13.7,
+     58.7
+    ],
+    [
+     31.6,
+     58.7
+    ],
+    [
+     51.9,
+     58.7
+    ]
+   ],
+   "f": "i29"
+  },
+  "inasistencias-codigos": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     40.8,
+     70.1
+    ],
+    [
+     40.8,
+     84.5
+    ],
+    [
+     40.8,
+     91.7
+    ]
+   ],
+   "f": "i30"
+  },
+  "calificaciones-sistema": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     17.1,
+     52.5
+    ],
+    [
+     34.3,
+     52.5
+    ],
+    [
+     16.1,
+     65.5
+    ],
+    [
+     73.2,
+     24.9
+    ]
+   ],
+   "f": "i31"
+  },
+  "calificaciones-tabla": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     51.4,
+     80.9
+    ],
+    [
+     67.4,
+     80.9
+    ]
+   ],
+   "f": "i42"
+  },
+  "incidencias-disciplina": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     33.9,
+     61.4
+    ],
+    [
+     51.8,
+     61.4
+    ],
+    [
+     45.6,
+     68.6
+    ]
+   ],
+   "f": "i32"
+  },
+  "incidencias-pestanas": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     10.3,
+     35
+    ],
+    [
+     16.5,
+     35
+    ],
+    [
+     21.4,
+     35
+    ]
+   ],
+   "f": "i43"
+  },
+  "clima-configuracion": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     10.4,
+     43.6
+    ],
+    [
+     35.7,
+     43.6
+    ],
+    [
+     28.9,
+     58.7
+    ],
+    [
+     28.9,
+     94
+    ]
+   ],
+   "f": "i33"
+  },
+  "estado-cuenta-busqueda": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     25.8,
+     66.5
+    ],
+    [
+     74.5,
+     66.5
+    ],
+    [
+     34.7,
+     92.5
+    ]
+   ],
+   "f": "i34"
+  },
+  "estado-cuenta-dependientes": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     43,
+     49.1
+    ],
+    [
+     56.9,
+     57.3
+    ]
+   ],
+   "f": "i35"
+  },
+  "asignaciones": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     17.1,
+     24.6
+    ],
+    [
+     34.3,
+     24.6
+    ],
+    [
+     17.1,
+     34.5
+    ],
+    [
+     13.8,
+     73.8
+    ]
+   ],
+   "f": "i36"
+  },
+  "facturacion": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     20,
+     48.8
+    ],
+    [
+     40.4,
+     48.8
+    ],
+    [
+     70.6,
+     48.8
+    ],
+    [
+     74.8,
+     76.3
+    ]
+   ],
+   "f": "i37"
+  },
+  "consumos": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     8.9,
+     36.7
+    ],
+    [
+     42.1,
+     36.7
+    ],
+    [
+     17.1,
+     56.4
+    ],
+    [
+     17.1,
+     66.5
+    ]
+   ],
+   "f": "i38"
+  },
+  "informes-deudores": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     25.8,
+     58.7
+    ],
+    [
+     25.8,
+     71.1
+    ],
+    [
+     60.7,
+     62.2
+    ]
+   ],
+   "f": "i39"
+  },
+  "autorizaciones": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     20.1,
+     51.1
+    ],
+    [
+     36.5,
+     51.1
+    ],
+    [
+     48.2,
+     51.1
+    ],
+    [
+     60.7,
+     51.1
+    ]
+   ],
+   "f": "i40"
+  },
+  "inscripciones": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     20.1,
+     48.8
+    ],
+    [
+     43.3,
+     48.8
+    ],
+    [
+     66.4,
+     48.8
+    ],
+    [
+     15,
+     87.3
+    ]
+   ],
+   "f": "i41"
   }
  },
  "faq": [

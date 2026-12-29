@@ -11,7 +11,7 @@ index.html      Página principal (cabecera, búsqueda, perfiles, temas, pregunt
 app.css         Estilos
 app.js          Comportamiento: navegación, búsqueda, lecciones, cuestionarios
 data.js         Contenido: perfiles, temas, lecciones, pasos, preguntas frecuentes y glosario
-img/            Logo y capturas de pantalla de las lecciones (i01 … i13)
+img/            Logo y capturas de pantalla de las lecciones (i01 … i43)
 ```
 
 ## Estado
