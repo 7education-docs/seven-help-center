@@ -37,8 +37,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero h1{font-size:clamp(30px,4.4vw,48px);line-height:1.1;margin:0 0 10px;letter-spacing:-.03em}
 .hero p{font-size:18px;opacity:.92;margin:0 0 26px;max-width:640px}
 .bigsearch{display:flex;max-width:680px;background:#fff;border-radius:16px;padding:6px;box-shadow:0 12px 40px rgba(0,0,0,.2)}
-.bigsearch input{flex:1;border:0;font:500 18px Manrope,sans-serif;padding:12px 14px;outline:none;color:#16233a;background:transparent}
-.bigsearch button{border:0;background:var(--laranja);color:#fff;font:700 16px Manrope,sans-serif;border-radius:12px;padding:0 22px;cursor:pointer}
+.bigsearch input{flex:1;min-width:0;width:100%;border:0;font:500 18px Manrope,sans-serif;padding:12px 14px;outline:none;color:#16233a;background:transparent}
+.bigsearch button{flex:none;border:0;background:var(--laranja);color:#fff;font:700 16px Manrope,sans-serif;border-radius:12px;padding:0 22px;cursor:pointer}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-size:14px;font-weight:600;border:1px solid rgba(255,255,255,.25)}
 .chip:hover{background:rgba(255,255,255,.28)}
@@ -127,5 +127,5 @@ kbd{border:1px solid var(--linha);border-bottom-width:2px;border-radius:5px;padd
 .lb{position:fixed;inset:0;background:rgba(5,12,25,.88);display:grid;place-items:center;z-index:50;padding:20px;cursor:zoom-out}
 .lb .shot{max-width:min(1400px,96vw);cursor:zoom-out}
 @media (max-width:900px){.lesson{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none;order:2;border-top:1px solid var(--linha);padding-top:12px}.mainnav a{display:none}.hsearch{max-width:none}}
-@media (max-width:560px){.top-in{gap:10px}.brand small{display:none}.bigsearch button{padding:0 14px}.mk{width:22px;height:22px;font-size:11px}}
+@media (max-width:560px){.top-in{gap:10px}.brand small{display:none}.bigsearch button{padding:0 14px}.mk{width:16px;height:16px;font-size:9px;box-shadow:0 0 0 2px #fff,0 2px 6px rgba(0,0,0,.3)}}
 @media print{.top,.foot,.side,.player,.pctl,.quiz,.done,.pn{display:none!important}.lesson{display:block}}

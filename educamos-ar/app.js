@@ -49,7 +49,7 @@
         let best = 0; for (const a of alts) { if (norm(it.t).includes(a)) best = Math.max(best, a === w ? 6 : 4); else if (it.txt.includes(a)) best = Math.max(best, a === w ? 2 : 1); }
         s += best;
       }
-      return { ...it, s: s + (it.tipo === 'Lección' ? .5 : 0) };
+      return { ...it, s: s > 0 && it.tipo === 'Lección' ? s + .5 : s };
     }).filter(x => x.s > 0).sort((a, b) => b.s - a.s);
   }
   const hl = (t, q) => { let h = esc(t); norm(q).split(/\s+/).filter(w => w.length > 2).forEach(w => { const i = norm(h).indexOf(w); if (i >= 0) h = h.slice(0, i) + '<mark>' + h.slice(i, i + w.length) + '</mark>' + h.slice(i + w.length); }); return h; };
