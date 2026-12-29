@@ -940,7 +940,7 @@ window.DATA = {
     "secretaria",
     "direccion"
    ],
-   "objetivo": "Generar un lote de facturas por razón social sin mezclar entidades ni borrar comprobantes ya emitidos.",
+   "objetivo": "Crear un lote de facturas por razón social y período, sin mezclar entidades y sin facturar conceptos que todavía no están imputados.",
    "tags": [
     "facturación",
     "lotes",
@@ -952,27 +952,39 @@ window.DATA = {
    ],
    "passos": [
     {
-     "h": "Abra Gestión económica › Facturación",
+     "h": "Buscar lotes existentes",
      "img": "facturacion",
      "m": [
-      "Período: el mes que se factura",
+      "Período: el mes o período que se factura",
       "Razón social: cada lote pertenece a una sola entidad",
-      "Buscar: muestra los lotes del criterio",
-      "Crear: genera un lote nuevo"
+      "Buscar: lista los lotes del criterio",
+      "Crear: abre el asistente para un lote nuevo"
      ],
-     "t": "La pantalla es «Facturación» (generación de lotes de facturas). Antes de buscar elegís el **período**, la **razón social** y el **tipo de facturación**. En la demo, la razón social muestra las entidades configuradas, como CEDUC o Colegio Demo; tu colegio verá las suyas."
+     "t": "Facturación consulta los lotes por **período** y **razón social**. El filtro **Tipo de facturación** aparece cuando el período y la razón social ya están elegidos. En la demo, para Periodo Demo 2 y Colegio Educamos aparece el tipo **Cuota mensual Educamos**; con ese criterio no hay lotes creados."
     },
     {
-     "h": "Lotes en la demo",
-     "t": "Con el período Periodo Demo 1 y la razón social CEDUC, la lista de lotes aparece vacía: «No hay resultados para el listado». No creamos un lote de prueba, porque emitir facturas es un acto real y no un dato de demostración."
+     "h": "Crear lote: paso 1, razón social y tipo",
+     "t": "Al pulsar **Crear** se abre el asistente **Crear lote** con cinco pasos. En el paso 1 se elige la **razón social** (en la demo, Colegio Educamos) y el **tipo de facturación**, que aparece en una tabla con su abreviatura (MEN para Cuota mensual Educamos). Solo se avanza con **Siguiente**."
     },
     {
-     "h": "Crear, eliminar o imprimir",
-     "t": "Los botones son **Crear** y **Eliminar**. Revisá la razón social antes de crear el lote, para no emitir comprobantes a nombre de otra entidad. Eliminar un lote ya emitido es una acción que conviene evitar."
+     "h": "Crear lote: paso 2, datos de facturación",
+     "img": "i44",
+     "m": [
+      "Abreviado: código corto del lote (máximo 4 caracteres en la demo)",
+      "Período: el mismo que se buscó",
+      "Comprobante: FACT o FPR según el tipo",
+      "Fecha de emisión y de vencimiento del comprobante",
+      "Fecha de cálculo de saldo: obligatoria; el saldo se calcula hasta esa fecha"
+     ],
+     "t": "Estos campos son obligatorios: **Descripción**, **Abreviado**, **Período**, **Comprobante**, **Fecha de emisión**, **Fecha de vencimiento** y **Fecha de cálculo de saldo**. Si falta alguno, el asistente lo marca en rojo y no avanza. La captura muestra el paso con los datos de prueba ya rellenados."
+    },
+    {
+     "h": "Antes del paso 3: conceptos imputados",
+     "t": "Al pulsar **Siguiente** en el paso 2, el asistente comprueba que el período tenga **conceptos imputados**. En la demo, para Periodo Demo 2 aparece el aviso «No hay conceptos imputados en el período seleccionado» y no se puede avanzar. Por eso primero se imputa (ver la lección de imputación) y después se factura. Los pasos 3 a 5 no se han completado: al finalizar se emiten los comprobantes, y eso no se hace en la demo."
     }
    ],
-   "atencao": "No elimines lotes ya emitidos. Si hace falta corregirlos, consultá primero con quien lleva la facturación.",
-   "dica": "Facturá después de imputar y revisar los montos: así el lote refleja lo que realmente está en la cuenta.",
+   "atencao": "Crear el lote emite comprobantes. No cree lotes de prueba en una entidad real, y no elimine lotes ya emitidos: si hace falta corregirlos, consulte primero con quien lleva la facturación.",
+   "dica": "Facture después de imputar. Si el aviso de conceptos no imputados aparece, vuelva a imputación antes de volver a intentarlo.",
    "quiz": [
     {
      "q": "¿Qué dos datos se eligen antes de buscar lotes?",
@@ -984,20 +996,20 @@ window.DATA = {
      "c": 0
     },
     {
-     "q": "¿Qué acción conviene evitar con un lote ya emitido?",
+     "q": "¿Qué aviso aparece si el período no tiene conceptos imputados?",
      "o": [
-      "Imprimir",
-      "Eliminar",
-      "Revisar"
+      "«No hay conceptos imputados en el período seleccionado»",
+      "«Lote creado correctamente»",
+      "«Razón social duplicada»"
      ],
-     "c": 1
+     "c": 0
     },
     {
-     "q": "¿Cuándo conviene facturar?",
+     "q": "¿Qué campo obligatorio del paso 2 define hasta qué fecha se calcula el saldo?",
      "o": [
-      "Después de imputar y revisar los montos",
-      "Antes de cargar conceptos",
-      "Nunca"
+      "Fecha de cálculo de saldo",
+      "Descripción",
+      "Abreviado"
      ],
      "c": 0
     }
@@ -3530,6 +3542,33 @@ window.DATA = {
     ]
    ],
    "f": "i41"
+  },
+  "i44": {
+   "w": 1536,
+   "h": 695,
+   "f": "i44",
+   "pts": [
+    [
+     62.6,
+     45.3
+    ],
+    [
+     38.1,
+     57.8
+    ],
+    [
+     49,
+     57.8
+    ],
+    [
+     59.9,
+     57.8
+    ],
+    [
+     59.9,
+     70.1
+    ]
+   ]
   }
  },
  "faq": [
