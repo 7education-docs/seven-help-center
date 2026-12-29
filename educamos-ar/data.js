@@ -1,429 +1,2982 @@
 window.DATA = {
-"perfis":[
-{"id":"direccion","nome":"Directivos","icone":"🏫","desc":"Panel del colegio, datos institucionales, evaluación, comunicaciones y gestión económica."},
-{"id":"secretaria","nome":"Secretaría","icone":"🗂️","desc":"Alumnos, justificaciones, facturación, cobranza y atención a familias."},
-{"id":"preceptores","nome":"Preceptores","icone":"🧭","desc":"Inasistencias, justificaciones, incidencias y seguimiento diario de los alumnos."},
-{"id":"docentes","nome":"Docentes","icone":"🧑‍🏫","desc":"Carga de notas, pase de lista y valoraciones de actividades extracurriculares."},
-{"id":"estudiantes","nome":"Estudiantes","icone":"🎒","desc":"Próximamente: esta versión todavía no incluye lecciones para alumnos."},
-{"id":"familias","nome":"Familias","icone":"👨‍👩‍👧","desc":"Próximamente: esta versión todavía no incluye lecciones para familias."}
-],
-"blocos":[
-{"id":"comience","nome":"Comience aquí","cor":"#1e6fd9","icone":"🚀","desc":"Primeros pasos: la pantalla principal y cómo moverse por el Educamos.","ativo":true},
-{"id":"datos","nome":"Datos del centro","cor":"#7b4fd6","icone":"🗂️","desc":"Alumnos, filtros, feriados y calendario escolar.","ativo":true},
-{"id":"evaluacion","nome":"Evaluación y notas","cor":"#1e6fd9","icone":"📝","desc":"Notas por división, pase de lista, justificaciones, escalas, incidencias y clima emocional.","ativo":true},
-{"id":"gestion","nome":"Gestión económica","cor":"#14a37f","icone":"💳","desc":"Estado de cuenta, asignaciones, imputación, facturación, consumos y cobranza.","ativo":true},
-{"id":"comunicacion","nome":"Comunicaciones","cor":"#f0532b","icone":"💬","desc":"Noticias, circulares, autorizaciones y felicitaciones.","ativo":true},
-{"id":"extracurriculares","nome":"Extracurriculares","cor":"#e8a317","icone":"⚽","desc":"Actividades, inscripciones, listados de asistencia y evaluación periódica.","ativo":true},
-{"id":"excelencia","nome":"Excelencia","cor":"#475569","icone":"⭐","desc":"Encuestas del centro: crear, buscar y leer respuestas.","ativo":true},
-{"id":"biblioteca","nome":"Biblioteca","cor":"#7b4fd6","icone":"📚","desc":"Catálogo, ejemplares y préstamos.","ativo":true},
-{"id":"en-preparacion","nome":"Mi espacio, mensajería y correo","cor":"#64748b","icone":"✉️","desc":"Todavía no documentado en esta versión.","ativo":false}
-],
-"licoes":[
-{"id":"c1","bloco":"comience","titulo":"Conozca la pantalla principal","min":3,"nivel":"Principiante","perfis":["direccion","secretaria","preceptores","docentes"],
-"objetivo":"Ubicar los módulos, la barra lateral y la agenda para encontrar cualquier función en pocos clics.",
-"tags":["pantalla","menú","módulos","barra lateral","agenda","ciclo lectivo","navegación","inicio"],
-"passos":[
-{"h":"Los módulos en el menú superior","img":"c1-pantalla","m":["Datos del centro","Comunicaciones","Extracurriculares","Mi agenda","Barra lateral: Mis datos","Barra lateral: Mis materias"],"t":"En la parte superior está el **menú de módulos**: Datos, Evaluación, Gestión económica, Comunicaciones, Extracurriculares, Excelencia y Biblioteca. Al hacer clic en cada uno se despliegan sus opciones."},
-{"h":"La barra lateral izquierda","t":"A la izquierda están **Mis datos** (tu ficha personal), **Correo electrónico**, **Mi espacio**, **Mis materias** y **Mensajería**. Si un ícono aparece atenuado, esa sección no tiene contenido para tu usuario."},
-{"h":"Mi agenda y el horario semanal","t":"A la derecha, **Mi agenda** muestra el día con las flechas **<** y **>** para cambiar de fecha, y debajo el **Horario semanal**. Es el lugar para ver lo que tenés hoy sin abrir ningún módulo."},
-{"h":"Verifique el ciclo lectivo","t":"Arriba, debajo del nombre del colegio, aparece el **ciclo lectivo** activo. Las pantallas filtran por ese año: antes de cargar datos, confirmá que sea el correcto."}
-],
-"atencao":"Si no ves un módulo en el menú, el perfil de tu usuario define qué módulos aparecen. Consultá con quien administra los perfiles de tu colegio.",
-"dica":"Los íconos de la barra lateral funcionan como atajos. Si siempre usás Mis materias, dejalo a mano.",
-"quiz":[
-{"q":"¿Dónde están los módulos como Evaluación o Gestión económica?","o":["En el menú superior","En la barra lateral","En Mi agenda"],"c":0},
-{"q":"¿Qué hacer si te falta un módulo que necesitás?","o":["Borrar la caché del navegador","Consultar con quien administra los perfiles","Cambiar de contraseña"],"c":1},
-{"q":"¿Para qué sirve Mi agenda?","o":["Ver los compromisos del día y el horario semanal","Cargar notas","Enviar circulares"],"c":0}
-]},
-
-{"id":"d1","bloco":"datos","titulo":"Buscar alumnos, filtrar listas y revisar feriados","min":4,"nivel":"Principiante","perfis":["secretaria","direccion"],
-"objetivo":"Encontrar a un alumno con los filtros correctos y revisar el calendario de feriados y de promoción.",
-"tags":["alumnos","usuarios","filtros","repetidores","hermanos","baja","histórico","feriados","calendario","promoción","ciclo"],
-"passos":[
-{"h":"Busque en Datos › Usuarios","t":"En **Datos › Usuarios** hay cuatro pestañas: **Alumnos**, **Empleados**, **Familiares** y **Externos**. En Alumnos, la búsqueda combina el **ciclo lectivo**, el **nivel educativo** (con su árbol de año y división), el **filtro**, la **macro** y el **nombre** o **número de documento**."},
-{"h":"Use filtros para armar listas de trabajo","t":"Hay filtros predefinidos: **alumnos nuevos**, **repetidores**, **hermanos mayores**, **hermanos menores**, **hijos de empleados**, **familias separadas** o **extranjeros**, entre otros. El colegio puede crear filtros propios, por ejemplo para un viaje o un campamento, en **Datos › Filtros**."},
-{"h":"Mostrar usuarios dados de baja","t":"Marcá **Mostrar usuarios dados de baja** solo cuando necesites consultar a un alumno que ya no está activo. Sin esa opción, las listas muestran únicamente los activos."},
-{"h":"Feriados y calendario de promoción","t":"En **Datos › Feriados** se cargan los días no hábiles con descripción, fecha de inicio y fecha de fin; también hay un botón **Importar**. En **Datos › Promoción** están los **calendarios escolares** por ciclo, con la columna **Activo**: el calendario activo define las fechas del año."}
-],
-"atencao":"Antes de cargar feriados o activar un calendario, confirmá el ciclo lectivo. Un calendario activado por error cambia las fechas de todo el año.",
-"dica":"Para revisar la historia de un alumno de un ciclo anterior, usá Datos › Histórico y elegí el ciclo en el selector, en lugar de cambiar el ciclo de todas las pantallas.",
-"quiz":[
-{"q":"¿Qué filtro usar para ver a los alumnos que repitieron?","o":["Repetidores","Extranjeros","Hijos de empleados"],"c":0},
-{"q":"¿Dónde se cargan los feriados?","o":["Datos › Feriados","Evaluación › Justificar","Gestión económica › Informes"],"c":0},
-{"q":"¿Cuándo conviene marcar «Mostrar usuarios dados de baja»?","o":["Siempre, para ver todo","Solo para consultar un alumno que ya no está activo","Para imprimir boletines"],"c":1}
-]},
-
-{"id":"e1","bloco":"evaluacion","titulo":"Cargar notas por división","min":4,"nivel":"Principiante","perfis":["docentes","direccion"],
-"objetivo":"Cargar las notas de una división, elegir hacia dónde se mueve el cursor y guardar los cambios a tiempo.",
-"tags":["notas","carga de notas","división","navegación","cursor","individual","tutor","resumen del curso","metas"],
-"passos":[
-{"h":"Abra Evaluación › Carga de notas","t":"En **Evaluación › Carga de notas** (Puesta de notas) elegí la **división** en los criterios. La pantalla tiene cinco pestañas: **Individual**, **Tutor**, **Resumen del curso**, **Evaluación de metas** del profesor y **Evaluación de metas** del tutor."},
-{"h":"Defina hacia dónde se mueve el cursor","t":"En **Navegación** se elige si, después de cargar una nota, el cursor baja a la fila siguiente (**Hacia abajo**) o avanza a la celda siguiente. Elegí la opción que te permita cargar más rápido sin saltar celdas."},
-{"h":"Use la pantalla completa para grillas grandes","t":"El ícono de **pantalla completa** de la barra superior hace que la grilla ocupe toda la ventana. Es útil para cursos con muchos alumnos y muchas columnas."},
-{"h":"Guarde antes de cambiar de división","t":"Guardá los cambios antes de elegir otra división o de salir de la pantalla. En la demo no vimos un aviso de cambios pendientes que lo recuerde, así que conviene no depender de él."}
-],
-"atencao":"No hay aviso de cambios pendientes al cambiar de división: guardá antes de moverte.",
-"dica":"Para revisar todo el curso de una vez, mirá la pestaña Resumen del curso antes de cerrar la carga.",
-"quiz":[
-{"q":"¿Qué pestaña muestra el resumen de todo el curso?","o":["Individual","Resumen del curso","Tutor"],"c":1},
-{"q":"¿Qué define la opción Navegación?","o":["El orden de las materias","La dirección en la que se mueve el cursor al cargar","El color de las notas"],"c":1},
-{"q":"¿Qué conviene hacer antes de cambiar de división?","o":["Guardar los cambios","Cerrar el navegador","Borrar la grilla"],"c":0}
-]},
-
-{"id":"e2","bloco":"evaluacion","titulo":"Pasar lista, inasistencias y justificaciones","min":5,"nivel":"Principiante","perfis":["preceptores","docentes","secretaria"],
-"objetivo":"Registrar las inasistencias del día, usar el código correcto de cada ausencia y justificarlas con el certificado.",
-"tags":["pasar lista","inasistencias","chamada","AUS","AM","AT","JC","TA","TT","justificar","certificado","carga diaria","carga mensual"],
-"passos":[
-{"h":"Elija el tipo de pase de lista","t":"Hay dos formas. **Pasar lista por materias** registra la asistencia clase por clase (vista por materias o por día). **Inasistencias diarias** registra la falta del día completo, con las pestañas **Carga diaria**, **Carga por alumno**, **Carga mensual** y **Justificaciones**."},
-{"h":"Defina fecha, división y turno","t":"En **Inasistencias diarias** definí la **Fecha**, la **División** y el **Turno** antes de cargar. Podés ordenar la lista por sexo para contar más rápido."},
-{"h":"Use el código que corresponde","t":"| Código | Significado | Valor en la demo |\n|---|---|---|\n| **JC** | Jornada completa (presente) | — |\n| **AM** | Ausente mañana | 0,5 |\n| **AT** | Ausente tarde | 0,5 |\n| **AUS** | Ausente todo el día | 1 |\n| **TA** / **TT** | Tardanza mañana / tarde | 0,25 |\n\nLos valores son los de la configuración de la demo: verificá los de tu colegio en Evaluación › Incidencias."},
-{"h":"Justifique con el certificado","t":"En la pestaña **Justificaciones** (o en **Evaluación › Justificar**) buscá al alumno, marcá las ocurrencias que cubre el certificado y registrá el motivo. La búsqueda muestra el **teléfono de emergencia** y los **tutores**, útiles para confirmar el motivo antes de justificar."}
-],
-"atencao":"AM y AT valen 0,5 cada una: juntas suman una falta completa. Elegí el código según la franja real de la ausencia.",
-"dica":"Usá Carga mensual para revisar el mes antes de cerrar el boletín, no para corregir día a día.",
-"quiz":[
-{"q":"¿Qué código usar si el alumno faltó toda la jornada?","o":["AUS","AM","TA"],"c":0},
-{"q":"¿Cuánto vale AM en la configuración de la demo?","o":["0,25","0,5","1"],"c":1},
-{"q":"¿En qué pestaña se justifican las ausencias del día?","o":["Carga diaria","Justificaciones","Carga mensual"],"c":1}
-]},
-
-{"id":"e3","bloco":"evaluacion","titulo":"Escala de calificación en Secundaria BA","min":3,"nivel":"Intermedio","perfis":["direccion","docentes"],
-"objetivo":"Entender la escala numérica y los literales del sistema, y saber dónde se configuran.",
-"tags":["calificaciones","escala","literal","AP","EPA","EC","LI","aprobado","condiciones de aprobación","decimales","recalcular"],
-"passos":[
-{"h":"Abra Evaluación › Calificaciones","t":"Esta pantalla muestra la configuración del **sistema de calificación de Secundaria BA**. Las pestañas son **Sist. calif.**, **Oficial**, **Alternativo**, **Materias**, **Objetivos**, **Calif. complementaria**, **Actitudinal**, **Decimales** y **Condiciones de aprobación**."},
-{"h":"Escala numérica y literales","t":"| Valor | Tipo | Significado |\n|---|---|---|\n| 1 a 10 | Numérica | Rango de inicio y fin |\n| AP | Literal | Aprobado |\n| A (AUS) | Literal | Ausente |\n| EPA | Literal | En proceso de aprendizaje |\n| EC (EXC) | Literal | Exceptuado |\n| LI | Literal | Libre |"},
-{"h":"Antes de cambiar la escala","t":"Cambiar la escala o las condiciones de aprobación afecta las calificaciones ya cargadas. Coordiná con la dirección y usá **Validar** o **Recalcular** solo cuando corresponda."}
-],
-"atencao":"Crear, Eliminar, Validar y Recalcular modifican la configuración de todo el año. No los uses para hacer pruebas.",
-"dica":"Antes de usar un literal en un boletín, revisá en Condiciones de aprobación cómo se trata en el cálculo.",
-"quiz":[
-{"q":"¿Cuál es el rango de la escala numérica de la demo?","o":["0 a 5","1 a 10","1 a 100"],"c":1},
-{"q":"¿Qué significa EPA?","o":["Exceptuado","En proceso de aprendizaje","Ausente"],"c":1},
-{"q":"¿Qué botón puede afectar a todo el año?","o":["Recalcular","Buscar","Imprimir"],"c":0}
-]},
-
-{"id":"e4","bloco":"evaluacion","titulo":"Incidencias de sesión y cómo pesan","min":3,"nivel":"Intermedio","perfis":["direccion","preceptores"],
-"objetivo":"Definir qué incidencias se justifican, cuáles piden documento, cuáles avisan a la familia y cuánto pesan en el cómputo.",
-"tags":["incidencias","ausencia","retraso","peso","notificable","banco de frases","computar","justificación"],
-"passos":[
-{"h":"Abra Evaluación › Incidencias","t":"En **Evaluación › Incidencias** se definen los tipos de incidencia de la sesión. En la demo, Secundaria BA tiene dos tipos: **Ausencia** (abreviado **A**) y **Retraso** (abreviado **R**)."},
-{"h":"Lea las columnas","t":"**Requiere justificación**, **Permite documento**, **Documento obligatorio**, **Banco de frases**, **Peso** y **Notificable** se combinan: definen si la incidencia se justifica, si pide certificado, qué frase se usa y si llega a la familia."},
-{"h":"Entienda el peso","t":"En la demo, la Ausencia pesa **1** y el Retraso pesa **0**. El retraso queda registrado, pero no suma al cómputo. Si tu colegio quiere que cuente, el peso se ajusta en esta pantalla."},
-{"h":"Compute después de cambiar","t":"El botón **Computar** recalcula los totales. Usalo después de cambiar un peso, no antes."}
-],
-"atencao":"Cambiar un peso recalcula los totales de todos los alumnos. Coordiná con la dirección antes de hacerlo.",
-"dica":"Si una incidencia debe avisar a la familia, marcá Notificable y usá el banco de frases para que el mensaje sea igual para todos.",
-"quiz":[
-{"q":"¿Cuánto pesa un Retraso en la demo?","o":["0","0,5","1"],"c":0},
-{"q":"¿Qué columna indica que la familia recibe un aviso?","o":["Peso","Notificable","Abreviado"],"c":1},
-{"q":"¿Qué hace el botón Computar?","o":["Recalcula los totales","Borra las incidencias","Envía correos"],"c":0}
-]},
-
-{"id":"e5","bloco":"evaluacion","titulo":"Clima emocional: revisar antes de activar","min":3,"nivel":"Intermedio","perfis":["direccion","preceptores"],
-"objetivo":"Configurar el cuestionario de clima emocional y no enviar mensajes a los alumnos por error.",
-"tags":["clima emocional","bienestar","feedback","destinatarios","periodicidad","estados negativos","activar"],
-"passos":[
-{"h":"Abra Evaluación › Clima emocional","t":"La pantalla tiene cuatro pestañas: **Feedback**, **Configuración**, **Resultados** y **Destinatarios**. Es el cuestionario breve que responden los alumnos sobre cómo se sienten."},
-{"h":"Mensaje, frecuencia y respuesta","t":"En **Configuración** podés elegir el mensaje (la demo usa «Hola @nombredeusuario, ¿qué tal estás?»), la **periodicidad** (diaria o semanal, con los días) y si la **respuesta es obligatoria**."},
-{"h":"Qué respuestas mostrar","t":"Con **Justificar respuesta** el alumno puede explicar su respuesta. **Todos los estados** muestra todas; **Solo estados negativos** filtra las que requieren atención."},
-{"h":"Antes de activar","t":"El botón **ACTIVAR** envía el mensaje a los alumnos. Revisá **Destinatarios**, el mensaje y la periodicidad antes de pulsarlo. En la cuenta de demostración no lo activamos."}
-],
-"atencao":"Activar el clima emocional envía mensajes reales a los alumnos. Revisá destinatarios, mensaje y frecuencia antes.",
-"dica":"Para seguimiento, mirá Resultados con el filtro de solo estados negativos y derivá según el protocolo del colegio, no solo por el informe.",
-"quiz":[
-{"q":"¿Qué botón envía el clima emocional a los alumnos?","o":["Guardar","ACTIVAR","Imprimir"],"c":1},
-{"q":"¿Qué muestra la opción Solo estados negativos?","o":["Las respuestas que requieren atención","Los alumnos dados de baja","Los mensajes sin leer"],"c":0},
-{"q":"¿Dónde se configura la periodicidad?","o":["En Configuración","En Resultados","En Destinatarios"],"c":0}
-]},
-
-{"id":"g1","bloco":"gestion","titulo":"Estado de cuenta de un responsable económico","min":3,"nivel":"Principiante","perfis":["secretaria","direccion"],
-"objetivo":"Consultar la deuda y los pagos de un responsable económico antes de atender a una familia.",
-"tags":["estado de cuenta","recibos","responsable económico","padre o tutor","deuda","pagos","cuenta"],
-"passos":[
-{"h":"Abra Gestión económica › Est. cuenta","t":"En **Gestión económica › Est. cuenta** (Recibos) la pantalla se titula «Estado de cuenta – Búsquedas». Elegí el **responsable económico**: **Alumno**, **Empleado**, **Padre o Tutor**, **Externo** o **Prematriculados**."},
-{"h":"Busque por el tipo de responsable correcto","t":"Cuando consulta una familia, buscá por **Padre o Tutor**. Si el pago lo hace un alumno mayor o un empleado, elegí esa categoría. Con un tipo equivocado puede no aparecer la cuenta que buscás."},
-{"h":"Lea el resultado","t":"Revisá el estado de cuenta para saber si la consulta es por un cargo imputado, por un pago pendiente o por un recibo ya cobrado."}
-],
-"atencao":"Antes de informar un monto, confirmá que el responsable es el correcto: un mismo alumno puede tener más de un responsable.",
-"dica":"Si la familia no reconoce un cargo, mirá primero la asignación o la imputación (lección Asignar y cargar conceptos) y recién después el estado de cuenta.",
-"quiz":[
-{"q":"¿Qué responsable elegir para una consulta de la familia?","o":["Padre o Tutor","Externo","Empleado"],"c":0},
-{"q":"¿Qué conviene verificar antes de informar un monto?","o":["Que el responsable sea el correcto","Que se haya enviado un correo","Que la factura esté impresa"],"c":0},
-{"q":"¿Qué pantalla ayuda a explicar un cargo que la familia no reconoce?","o":["Asignaciones o Imputación","Biblioteca","Encuestas"],"c":0}
-]},
-
-{"id":"g2","bloco":"gestion","titulo":"Asignar y cargar conceptos: asignación e imputación","min":4,"nivel":"Intermedio","perfis":["secretaria","direccion"],
-"objetivo":"Entender la diferencia entre asignar un concepto, imputarlo a la cuenta y facturarlo, y saber cuándo usar cada pantalla.",
-"tags":["asignaciones","imputación","imputar","conceptos","cuotas","comedor","seguro","uniforme","becas","individual","grupal","facturado","familiar imputado"],
-"passos":[
-{"h":"Asignaciones: quién debe qué","t":"En **Gestión económica › Asignaciones** elegís el **concepto** (cuotas por nivel, comedor, seguro escolar, uniforme, etc.), el **tipo de usuario** y el **año o grado**. Las pestañas **General**, **Individual**, **EXTRACURRICULARES** y **Becas** separan los casos. Los contadores muestran cuántos usuarios quedaron asignados y cuántos se visualizan."},
-{"h":"Imputación: cargar el cargo en la cuenta","t":"En **Gestión económica › Imputación** se carga el cargo en la cuenta de cada usuario. Las vistas son **Grupal**, **Consumos**, **Ver por concepto** y **Ver por período**; la pestaña **EXTRACURRICULARES** imputa las actividades. Las acciones son **Imputar**, **Eliminar** e **Importar**."},
-{"h":"Lea los totales y la leyenda","t":"La pantalla distingue **Imputado**, **Facturado** y **Familiar imputado**. Un cargo imputado todavía no está necesariamente facturado: revisá ambos estados antes de avisar a la familia."},
-{"h":"Cuándo usar cada pantalla","t":"| Pantalla | Para qué sirve |\n|---|---|\n| **Asignaciones** | Definir quién debe pagar cada concepto |\n| **Imputación** | Cargar el cargo en la cuenta |\n| **Facturación** | Emitir el lote de comprobantes |"}
-],
-"atencao":"Eliminar una imputación cambia la cuenta de la familia. Antes de borrar, revisá el estado de cuenta y pedí confirmación a la dirección.",
-"dica":"Para cargar un concepto a muchos usuarios, usá la vista Grupal de Imputación y después revisá un caso individual en el estado de cuenta.",
-"quiz":[
-{"q":"¿Qué pantalla define quién debe pagar un concepto?","o":["Asignaciones","Biblioteca","Circulares"],"c":0},
-{"q":"¿Qué significa Imputado en la leyenda?","o":["El cargo ya está cargado en la cuenta","La familia pagó","La factura fue impresa"],"c":0},
-{"q":"¿Qué vista sirve para cargar un concepto a muchos usuarios a la vez?","o":["Grupal","Ver por período","Listados"],"c":0}
-]},
-
-{"id":"g3","bloco":"gestion","titulo":"Facturar en lotes","min":3,"nivel":"Intermedio","perfis":["secretaria","direccion"],
-"objetivo":"Generar un lote de facturas por razón social sin mezclar entidades ni borrar comprobantes ya emitidos.",
-"tags":["facturación","lotes","razón social","CEDUC","CUENTA PRINCIPAL","imprimir","eliminar lote"],
-"passos":[
-{"h":"Abra Gestión económica › Facturación","t":"La pantalla es «Generación de lotes de facturas». El primer dato es la **razón social**. En la demo aparecen CEDUC, Colegio Demo, Colegio Educamos, CUENTA PRINCIPAL y GE ARGENTINA; tu colegio verá las que tenga configuradas."},
-{"h":"Elija el tipo de lote","t":"El **tipo** Lotes agrupa las facturas que se emiten juntas. Revisá la razón social antes de crear el lote para no emitir comprobantes a nombre de otra entidad."},
-{"h":"Crear, imprimir o eliminar","t":"Los botones son **Crear**, **Eliminar** e **Imprimir**. Creá el lote, revisalo e imprimilo. Eliminar un lote ya emitido es una acción que conviene evitar."}
-],
-"atencao":"No elimines lotes ya emitidos. Si hace falta corregirlos, consultá primero con quien lleva la facturación.",
-"dica":"Facturá después de imputar y revisar los montos: así el lote refleja lo que realmente está en la cuenta.",
-"quiz":[
-{"q":"¿Qué dato se elige primero al facturar?","o":["La razón social","El color del lote","El nombre de la biblioteca"],"c":0},
-{"q":"¿Qué acción conviene evitar con un lote ya emitido?","o":["Imprimir","Eliminar","Revisar"],"c":1},
-{"q":"¿Cuándo conviene facturar?","o":["Después de imputar y revisar los montos","Antes de cargar conceptos","Nunca"],"c":0}
-]},
-
-{"id":"g4","bloco":"gestion","titulo":"Consumos: comedor, talleres e ingreso y salida","min":3,"nivel":"Principiante","perfis":["secretaria","preceptores","direccion"],
-"objetivo":"Consultar los consumos por concepto y por día de la semana, y entender qué revisar cuando un concepto no aparece.",
-"tags":["consumos","comedor","taller","ingreso al colegio","salida del colegio","grilla semanal","asignación"],
-"passos":[
-{"h":"Abra Gestión económica › Consumos","t":"La pantalla «Gestión de consumos» muestra una **grilla semanal** (de lunes a domingo) y el selector de **concepto de consumo**. En la demo aparecen Comedor, Cuota base mensual, Ingreso al colegio, Salida del colegio y Taller, según la configuración."},
-{"h":"Filtre por concepto y usuario","t":"Elegí el **concepto**, el **tipo de usuario** y el **año o grado**. Los filtros **Hombres** y **Mujeres**, el **tipo de solicitud**, el **estado** y la **situación final** acotan la lista."},
-{"h":"Mostrar usuarios dados de baja","t":"Como en otras pantallas, marcá **Mostrar usuarios dados de baja** solo para consultas históricas."}
-],
-"atencao":"Los consumos de comedor o talleres se cobran desde Gestión económica. Para la asistencia de una clase, usá Evaluación › Pasar lista.",
-"dica":"Si un concepto no aparece en la lista, revisá primero que esté asignado al usuario en Asignaciones.",
-"quiz":[
-{"q":"¿Dónde se elige el concepto de consumo?","o":["En los criterios de búsqueda","En Biblioteca","En Mi agenda"],"c":0},
-{"q":"¿Qué conviene revisar si un concepto no aparece?","o":["La asignación del usuario","El color de la grilla","La pantalla completa"],"c":0},
-{"q":"¿Qué muestra la grilla semanal?","o":["Los consumos por día de la semana","Las notas","Los avisos"],"c":0}
-]},
-
-{"id":"g5","bloco":"gestion","titulo":"Cobranza, exportaciones e informes de deuda","min":4,"nivel":"Intermedio","perfis":["direccion","secretaria"],
-"objetivo":"Ubicar las herramientas de cobranza y elegir el informe de deuda adecuado para cada tarea.",
-"tags":["cobranza","importar cobranza","exportación AFIP","medios de pago","Rapipago","Pagomiscuentas","informes","aviso de deuda","deudores","pagos en línea"],
-"passos":[
-{"h":"Procesos de cobranza","t":"En **Gestión económica › Procesos** están **Exportar cobranza**, **Importar cobranza**, la **Exportación AFIP** y el **Informe de importación**. La lista de **medios adheridos** de la demo incluye Rapipago, Pagomiscuentas, Visa, MasterCard y Banco Galicia, entre otros."},
-{"h":"Informes de gestión económica","t":"En **Gestión económica › Informes** hay tres pestañas: **General**, **Aviso de Deuda** y **Pagos en línea**. Los tipos de informe son **Facturación**, **Deudores** y **Cobranza**."},
-{"h":"Qué informe usar en cada caso","t":"| Necesito… | Usá |\n|---|---|\n| Avisar la deuda a una familia | Aviso de Deuda |\n| Ver quiénes deben | Deudores |\n| Conciliar lo cobrado en el período | Cobranza |\n\nRevisá el período de cada informe antes de descargarlo."}
-],
-"atencao":"Importar una cobranza modifica las cuentas. Revisá el archivo y el informe de importación antes de confirmar.",
-"dica":"Los medios adheridos determinan por dónde puede pagar una familia. Si falta un medio, coordiná con la administración del colegio.",
-"quiz":[
-{"q":"¿Qué informe usar para avisar la deuda a una familia?","o":["Aviso de Deuda","Facturación","Cobranza"],"c":0},
-{"q":"¿Qué conviene revisar antes de confirmar una importación de cobranza?","o":["El informe de importación","El logo del colegio","La biblioteca"],"c":0},
-{"q":"¿Dónde se ven los medios de pago adheridos?","o":["En Procesos","En Encuestas","En Préstamos"],"c":0}
-]},
-
-{"id":"m1","bloco":"comunicacion","titulo":"Noticias y circulares: qué publicar y dónde","min":3,"nivel":"Principiante","perfis":["direccion","secretaria","preceptores"],
-"objetivo":"Elegir entre una noticia y una circular, y configurar destinatarios, fechas y visibilidad.",
-"tags":["noticias","circulares","comunicados","avisos","página principal","destinatarios","solo empleados","fecha de publicación"],
-"passos":[
-{"h":"Abra el menú Comunicaciones","img":"m1-menu","m":["Noticias: avisos de la página principal","Felicitaciones: reconocimientos","Circulares: comunicados con adjunto","Autorizaciones: permiso para actividades","Configuración › Permisos"],"t":"En **Comunicaciones** están **Noticias**, **Felicitaciones**, **Circulares**, **Autorizaciones**, **Auditoría Publicaciones**, **Correo externo**, **Sitios**, **Grupos de Teams y O365**, **Classroom**, **Políticas SMA** y **Grupos de Mensajería**. En **Configuración** está **Permisos**."},
-{"h":"Noticias: visibles en la página principal","t":"Una **noticia** se muestra en la página principal. En el listado, las columnas **Activa**, **F. inicio** y **F. fin** controlan cuánto tiempo se ve. Filtrá por **nivel educativo** para no mostrar avisos de otros cursos. La opción **Solo empl.** limita la noticia al personal."},
-{"h":"Circulares: comunicados formales","t":"Una **circular** tiene **Asunto**, **Adjunto**, **Destinatarios**, **Activa** y **Fecha publicación**. Es el canal para comunicados oficiales con documento. En la demo no hay circulares cargadas."},
-{"h":"Cuál usar en cada caso","t":"| Necesito… | Usá |\n|---|---|\n| Un aviso breve y visible en la página principal | Noticia |\n| Un comunicado formal con documento | Circular |\n| Pedir permiso para una salida | Autorización |\n| Reconocer a un alumno | Felicitación |"}
-],
-"atencao":"Revisá las fechas de inicio y fin antes de publicar, para que la noticia se muestre solo el tiempo previsto.",
-"dica":"Si un aviso es solo para el personal, marcá «Solo empl.» en la noticia en lugar de publicarlo para todos.",
-"quiz":[
-{"q":"¿Qué se publica en la página principal?","o":["Noticias","Autorizaciones","Felicitaciones"],"c":0},
-{"q":"¿Cuál usar para un comunicado formal con documento adjunto?","o":["Circular","Noticia","Felicitación"],"c":0},
-{"q":"¿Qué opción limita un aviso al personal?","o":["Solo empl.","Activa","Todas"],"c":0}
-]},
-
-{"id":"m2","bloco":"comunicacion","titulo":"Autorizaciones y felicitaciones","min":2,"nivel":"Principiante","perfis":["secretaria","preceptores","direccion"],
-"objetivo":"Crear una autorización para una actividad escolar, revisar su estado por clase y usar felicitaciones con vigencia.",
-"tags":["autorizaciones","salidas","actividad","informe agrupado por clase","felicitaciones","vigencia"],
-"passos":[
-{"h":"Abra Comunicaciones › Autorizaciones","t":"La pantalla es «Autorizaciones para actividades escolares». Filtrá por **nivel educativo**, **fecha inicio** y **fecha fin**, y elegí **Activas**, **Todas** o **No activas**."},
-{"h":"Lea las columnas y el informe","t":"Cada autorización tiene **Actividad**, **Adjunto**, **Destinatarios**, **Activa**, **F. inicio** y **F. fin**. Usá **Informes** y **Mostrar informe agrupado por clase** para revisar la autorización curso por curso."},
-{"h":"Felicitaciones","t":"En **Felicitaciones** se gestionan reconocimientos con **Tipo**, **Título**, **Destinatarios** e **inicio y fin de vigencia**. Sirven para destacar logros de alumnos o del personal durante un período determinado."}
-],
-"atencao":"Revisá destinatarios y fechas antes de publicar una autorización.",
-"dica":"Publicá la autorización con tiempo suficiente antes de la actividad, para que la familia tenga margen para responder.",
-"quiz":[
-{"q":"¿Qué filtro muestra solo las autorizaciones vigentes?","o":["Activas","Todas","Felicitaciones"],"c":0},
-{"q":"¿Dónde se ve la autorización agrupada por clase?","o":["Mostrar informe agrupado por clase","Permisos","Catálogo"],"c":0},
-{"q":"¿Qué datos tiene una felicitación?","o":["Tipo, título y vigencia","Monto y cuotas","Stock de libros"],"c":0}
-]},
-
-{"id":"x1","bloco":"extracurriculares","titulo":"Crear una actividad extracurricular","min":4,"nivel":"Principiante","perfis":["direccion","secretaria","docentes"],
-"objetivo":"Crear una actividad y configurar sus datos generales antes de abrir las inscripciones.",
-"tags":["actividad","extracurricular","agrupación","coordinador","reducido","evaluable","monitores","crear actividad","torneos"],
-"passos":[
-{"h":"Vaya a Extracurriculares › Configuración","img":"x1-menu","m":["Menú Extracurriculares","Configuración"],"t":"En el menú **Extracurriculares** están **Usuarios**, **Control de la sesión**, **Evaluación periódica**, **Comunicaciones** e **Informes**. En **Configuración** encontrás **Agrupaciones**, **Actividades** e **Inscripciones**. Empezá por **Agrupaciones** para ver cómo se organizan."},
-{"h":"Revise las agrupaciones","img":"x1-agrupaciones","m":["Crear agrupación","Nombre de la agrupación","Responsable"],"t":"Una **agrupación** reúne actividades parecidas, como TORNEOS, que tiene la sigla VOL y una responsable. Antes de crear una actividad, verificá que exista la agrupación correcta: es el criterio que después usan las búsquedas y la asignación de conceptos."},
-{"h":"Complete los datos generales","img":"x1-datos","m":["Nombre","Agrupación","Coordinador","Admite inscripción online","Evaluable"],"t":"En **Actividades** abrí la actividad o tocá **Crear**. En **Datos generales** completá el **Nombre** y el **Reducido** (la sigla que se ve en los listados). Elegí la **Agrupación** y el **Coordinador**. Marcá **Admite inscripción online** si las familias o los alumnos se anotan solos, y **Evaluable** si la actividad tiene evaluación periódica."},
-{"h":"Facturación y monitores","t":"Si la actividad tiene costo, asigná la **agrupación económica** y el **concepto de matrícula** o de **facturación** para vincularla con Gestión económica. Después agregá los **Monitores** con su horario de inicio y fin."}
-],
-"atencao":"Asigná los conceptos de facturación antes de abrir las inscripciones, para que la actividad quede vinculada desde el comienzo.",
-"dica":"Los datos generales y la inscripción online se editan en pantallas separadas. Guardá cada una antes de cambiar.",
-"quiz":[
-{"q":"¿Qué campo define la sigla que se ve en los listados?","o":["Reducido","Evaluable","Monitor"],"c":0},
-{"q":"¿Qué opción permite que se anoten solos?","o":["Admite inscripción online","Evaluable","Agrupación"],"c":0},
-{"q":"¿Qué conviene asignar antes de abrir inscripciones si la actividad tiene costo?","o":["Los conceptos de facturación","El color de la actividad","Un monitor"],"c":0}
-]},
-
-{"id":"x2","bloco":"extracurriculares","titulo":"Inscripción online: a quién, cuándo y con cuánto cupo","min":3,"nivel":"Intermedio","perfis":["direccion","secretaria"],
-"objetivo":"Habilitar la inscripción online para el público correcto, con fechas y cupo definidos.",
-"tags":["inscripción online","público","periodo de inscripción","cupo","nº máximo de registrados","registro activo","tipo de pago","notificar"],
-"passos":[
-{"h":"Elija el público","img":"x2-publico","m":["Público: Alumno, por nivel y año","Descripción","Lugar","Horario"],"t":"En la pestaña **Inscripción online** marcá a quién se ofrece la actividad: el árbol de **Alumno** (por nivel y año), **Empleado** o **Padre o Tutor**. Podés elegir un nivel completo o solo algunos cursos."},
-{"h":"Descripción, lugar y horario","t":"La **Descripción** es lo que lee la familia. El **Lugar** y el **Horario** se escriben en texto libre, por ejemplo «Lunes y jueves: 14:00 a 15:00». Sé concreto: es la información que más se consulta."},
-{"h":"Periodo, pago y cupo","t":"Definí el **Periodo de inscripción** (inicio y fin), el **Tipo de pago**, el **Nº máximo de registrados** y el estado **Registro activo**. Si alguien debe recibir un aviso de cada inscripción, cargalo en **Notificar registros a**."}
-],
-"atencao":"Si el cupo está completo o el registro no está activo, la familia no puede anotarse, aunque la actividad figure en la lista.",
-"dica":"Marcá «Permite selección de días» solo si las familias pueden elegir días sueltos. Si la actividad es semanal y fija, dejalo sin marcar.",
-"quiz":[
-{"q":"¿Qué campo limita cuántos pueden anotarse?","o":["Nº máximo de registrados","Lugar","Descripción"],"c":0},
-{"q":"¿Dónde se elige a quién se ofrece la actividad?","o":["En el árbol de Alumno, Empleado o Padre o Tutor","En Biblioteca","En Control de la sesión"],"c":0},
-{"q":"¿Qué pasa si el registro no está activo?","o":["La familia no puede anotarse","Se borra la actividad","Se factura igual"],"c":0}
-]},
-
-{"id":"x3","bloco":"extracurriculares","titulo":"Inscribir alumnos a mano desde Inscripciones","min":3,"nivel":"Intermedio","perfis":["secretaria","preceptores","direccion"],
-"objetivo":"Anotar a un alumno en una actividad cuando la familia no lo hizo online.",
-"tags":["inscripciones","inscribir","usuarios disponibles","guardar","agrupación","actividad","tipo de usuario"],
-"passos":[
-{"h":"Abra Configuración › Inscripciones","t":"Desde **Extracurriculares › Configuración › Inscripciones** elegí la **agrupación** (por ejemplo TORNEOS) y la **actividad** (por ejemplo Ajedrez o Robótica)."},
-{"h":"Filtre por tipo de usuario y nivel","t":"Elegí el **tipo de usuario** (Alumno, Empleado, Externo o Padre o Tutor), el **nivel educativo** (curso o división) y, si hace falta, el filtro o la macro. Después tocá **Buscar**."},
-{"h":"Revise la lista y guarde","t":"En **Usuarios disponibles** aparecen quienes cumplen el criterio. Marcá los días si la actividad los permite y usá **Guardar**."}
-],
-"atencao":"Guardar inscribe a los usuarios seleccionados en la actividad. Revisá la lista dos veces antes de guardar.",
-"dica":"Si la lista de disponibles aparece vacía, revisá primero la agrupación y la actividad: el criterio de búsqueda combina todos los campos.",
-"quiz":[
-{"q":"¿Qué elegís primero en Inscripciones?","o":["Agrupación y actividad","Una circular","El ciclo lectivo"],"c":0},
-{"q":"¿Qué botón confirma las inscripciones?","o":["Guardar","Imprimir","Eliminar"],"c":0},
-{"q":"¿Qué conviene revisar si la lista de disponibles está vacía?","o":["La agrupación y la actividad","El logo","El idioma"],"c":0}
-]},
-
-{"id":"x4","bloco":"extracurriculares","titulo":"Usuarios inscritos y listados por día","min":3,"nivel":"Principiante","perfis":["docentes","preceptores","direccion"],
-"objetivo":"Encontrar a los inscritos de una actividad y saber en qué días participan para armar la lista de cada sesión.",
-"tags":["usuarios","inscritos","listado","días","imprimir","asistencia","monitor","lunes","jueves"],
-"passos":[
-{"h":"Busque a los inscritos en Usuarios","img":"x4-buscar","m":["Tipo de búsqueda: Inscritos","Filtrar por agrupación","Filtrar por actividad","Buscar"],"t":"En **Extracurriculares › Usuarios** la búsqueda por defecto es **Inscritos**. Las otras opciones son **Empleados**, **Responsables**, **Coordinadores** y **Monitores**. Filtrá por **agrupación** y **actividad**, y tocá **Buscar**."},
-{"h":"Lea la ficha de inscritos","img":"x4-inscritos","m":["Alumno inscripto","Tipo de usuario y clase","Día lunes","Día jueves","Imprimir el listado"],"t":"Al abrir la actividad, la pestaña **Usuarios inscritos** muestra cada alumno con su **tipo de usuario y clase**. Las columnas **L M X J V S D** marcan con un punto los días en que participa, así que sirve para armar la lista de cada día sin revisar cada inscripción."},
-{"h":"Imprima el listado","t":"**Imprimir** genera el listado para llevar al lugar de la actividad."}
-],
-"atencao":"El listado muestra a los inscritos, no a quienes asistieron. Para la asistencia de una sesión, usá Control de la sesión.",
-"dica":"Imprimí el listado antes de cada sesión para que el monitor tenga a mano a quiénes espera.",
-"quiz":[
-{"q":"¿Qué indican los puntos de las columnas de días?","o":["Que el alumno participa ese día","Que pagó","Que faltó"],"c":0},
-{"q":"¿Para qué se usa Control de la sesión?","o":["Registrar la asistencia de cada sesión","Crear actividades","Cargar notas"],"c":0},
-{"q":"¿Qué botón genera el listado en papel?","o":["Imprimir","Cerrar","Eliminar"],"c":0}
-]},
-
-{"id":"x5","bloco":"extracurriculares","titulo":"Control de sesiones y evaluación periódica","min":4,"nivel":"Intermedio","perfis":["docentes","direccion"],
-"objetivo":"Registrar la asistencia de una sesión y cargar las valoraciones del monitor y del coordinador por período.",
-"tags":["control de sesiones","sesión","evaluación periódica","valoración","monitor","coordinador","período","guardar"],
-"passos":[
-{"h":"Control de la sesión","img":"x5-sesion","m":["Fecha de la sesión","Actividad de la sesión"],"t":"En **Extracurriculares › Control de la sesión** elegí la **fecha** (por defecto, el día de hoy) y la **actividad**. Con esos dos datos la pantalla muestra la sesión para registrar la asistencia."},
-{"h":"Evaluación periódica","img":"x5-periodica","m":["Elegí la actividad","Elegí el período","Valoración del monitor","Guardar"],"t":"En **Extracurriculares › Evaluación periódica** elegí la **actividad** y el **período**. La tabla muestra a cada inscrito con dos valoraciones: la del **monitor** y la del **coordinador**."},
-{"h":"Guarde las valoraciones","t":"Cuando termines de cargar, usá **Guardar**. El botón queda deshabilitado mientras no haya datos cargados en la tabla."}
-],
-"atencao":"Las valoraciones quedan asociadas al período elegido. Revisá el período antes de cargar.",
-"dica":"Pedile al monitor su valoración antes de que el coordinador cargue la suya: así las dos miradas quedan separadas en la tabla.",
-"quiz":[
-{"q":"¿Qué dos valoraciones aparecen en la tabla?","o":["Monitor y coordinador","Alumno y familia","Director y secretario"],"c":0},
-{"q":"¿Qué se elige primero en Evaluación periódica?","o":["La actividad y el período","El monto","El aula"],"c":0},
-{"q":"¿Por qué Guardar puede aparecer deshabilitado?","o":["Porque no hay datos cargados","Porque terminó el ciclo","Porque la demo está apagada"],"c":0}
-]},
-
-{"id":"ex1","bloco":"excelencia","titulo":"Encuestas: buscar, comparar y leer respuestas","min":3,"nivel":"Principiante","perfis":["direccion","secretaria"],
-"objetivo":"Encontrar una encuesta, leer sus respuestas y compararla con otra del mismo tema.",
-"tags":["encuestas","excelencia","respuestas","comparar encuestas","activa","ciclo lectivo","satisfacción"],
-"passos":[
-{"h":"Abra Excelencia › Encuestas","img":"ex1-encuestas","m":["Encuestas: lista y gestión","Comparar encuestas","Respuestas","Buscar","Crear una encuesta"],"t":"En **Excelencia › Encuestas** se gestionan las encuestas del centro. Las pestañas son **Encuestas**, **Comparar encuestas** y **Respuestas**."},
-{"h":"Busque por ciclo y nombre","t":"Elegí el **ciclo lectivo** (por defecto, 2026), escribí parte del nombre y tocá **Buscar**. La tabla muestra **Nombre**, **Abreviado**, **Fecha de inicio** y si la encuesta está **Activa**."},
-{"h":"Lea las respuestas y compare","t":"En **Respuestas** consultás lo que contestaron. Usá **Comparar encuestas** cuando quieras contrastar dos encuestas del mismo tema, por ejemplo la de dos años seguidos."}
-],
-"atencao":"Revisá la fecha de inicio y el estado Activa antes de avisar a las familias sobre una encuesta.",
-"dica":"Antes de eliminar una encuesta, revisá sus respuestas en la pestaña Respuestas, por si las necesitás más adelante.",
-"quiz":[
-{"q":"¿Qué pestaña sirve para ver lo que contestaron?","o":["Respuestas","Encuestas","Comparar encuestas"],"c":0},
-{"q":"¿Qué ciclo muestra la búsqueda por defecto?","o":["Ciclo lectivo 2026","2016","2027"],"c":0},
-{"q":"¿Qué conviene revisar antes de avisar a las familias?","o":["La fecha de inicio y si está Activa","El color de la tabla","La biblioteca"],"c":0}
-]},
-
-{"id":"b1","bloco":"biblioteca","titulo":"Préstamos de libros a usuarios","min":3,"nivel":"Principiante","perfis":["secretaria","docentes","direccion"],
-"objetivo":"Prestar un libro en dos pasos: elegir el usuario y después los ejemplares.",
-"tags":["préstamos","biblioteca","usuario","ejemplares","retrasos","siguiente","libro"],
-"passos":[
-{"h":"Busque al usuario","img":"b1-prestamos","m":["Tipo de usuario","Nombre y apellido","Mostrar usuarios dados de baja","Buscar","Siguiente"],"t":"En **Biblioteca › Préstamos** elegí el **tipo de usuario** y, si hace falta, el nivel educativo, el filtro o la macro. Escribí el **nombre y apellido** y tocá **Buscar**."},
-{"h":"Pase a los ejemplares","t":"Con el usuario elegido, tocá **Siguiente** para ir a **Selección de ejemplares** y elegir el libro o los libros que se llevan."},
-{"h":"Revise préstamos y retrasos","t":"La lista muestra la **División**, la cantidad de **Préstamos** y los **Retrasos**. Antes de prestar otro libro, mirá si el usuario tiene retrasos pendientes."}
-],
-"atencao":"Si el usuario tiene retrasos, resolvé primero la devolución pendiente. La regla concreta es del colegio: consultala con la dirección.",
-"dica":"Para revisar préstamos ya hechos, usá Biblioteca › Consulta de préstamos en lugar de buscar dentro de los préstamos nuevos.",
-"quiz":[
-{"q":"¿Qué columna muestra los retrasos del usuario?","o":["Retrasos","División","Préstamos"],"c":0},
-{"q":"¿Qué botón lleva al paso de ejemplares?","o":["Siguiente","Buscar","Eliminar"],"c":0},
-{"q":"¿Dónde se consultan préstamos anteriores?","o":["Consulta de préstamos","Catálogo","Encuestas"],"c":0}
-]},
-
-{"id":"b2","bloco":"biblioteca","titulo":"Catálogo, datos de la biblioteca y ejemplares","min":3,"nivel":"Intermedio","perfis":["secretaria","direccion"],
-"objetivo":"Revisar los datos de la biblioteca y entender la diferencia entre título y ejemplar antes de cargar el catálogo.",
-"tags":["catálogo","ejemplares","localización","datos básicos","biblioteca","título"],
-"passos":[
-{"h":"Abra Biblioteca › Catálogo","img":"b2-catalogo","m":["Nombre de la biblioteca","Localización","Pestaña Datos básicos","Pestaña Catálogo","Pestaña Ejemplares"],"t":"En **Biblioteca › Catálogo** la pestaña **Datos básicos** guarda el **nombre**, la **abreviatura**, la **localización**, el teléfono, el correo electrónico, la dirección y una imagen de la biblioteca."},
-{"h":"Título y ejemplar","t":"El **Catálogo** es la lista de títulos y **Ejemplares** son las copias físicas. Un préstamo siempre se hace sobre un ejemplar, por eso conviene cargar cada copia por separado."},
-{"h":"Escriba una localización clara","t":"En **Localización** escribí un lugar que cualquier persona nueva entienda. Es el dato que orienta a quien busca un libro."}
-],
-"atencao":"Antes de cargar el catálogo completo, probá con tres títulos y un préstamo: así confirmás que el flujo funciona.",
-"dica":"Si cambia la sala de la biblioteca, actualizá la localización el mismo día para que no se busque en el lugar anterior.",
-"quiz":[
-{"q":"¿Qué pestaña guarda el nombre y la localización?","o":["Datos básicos","Ejemplares","Catálogo"],"c":0},
-{"q":"¿Qué es un ejemplar?","o":["Una copia física del título","Un alumno","Una circular"],"c":0},
-{"q":"¿Sobre qué se hace un préstamo?","o":["Sobre un ejemplar","Sobre una noticia","Sobre una encuesta"],"c":0}
-]}
-],
-"shots":{
-"c1-pantalla":{"w":1536,"h":695,"f":"i01","pts":[[21.6,15.8],[49.2,15.8],[59.6,15.8],[85.3,23.0],[2.9,23.7],[2.9,57.6]]},
-"m1-menu":{"w":1536,"h":695,"f":"i02","pts":[[42.6,23.2],[54.5,27.8],[42.6,32.4],[54.5,37.0],[63.2,28.9]]},
-"x1-menu":{"w":1536,"h":695,"f":"i13","pts":[[59.4,15.7],[77.0,22.9]]},
-"x1-agrupaciones":{"w":1536,"h":695,"f":"i09","pts":[[76.2,38.6],[11.4,45.0],[53.8,45.0]]},
-"x1-datos":{"w":1536,"h":695,"f":"i03","pts":[[21.5,58.7],[66.4,58.7],[23.0,70.9],[38.5,70.6],[55.9,70.6]]},
-"x2-publico":{"w":1536,"h":695,"f":"i04","pts":[[11.2,51.5],[53.8,71.1],[53.8,83.5],[53.8,94.7]]},
-"x4-buscar":{"w":1536,"h":695,"f":"i06","pts":[[11.4,46.8],[17.2,56.0],[34.5,56.0],[74.5,66.0]]},
-"x4-inscritos":{"w":1536,"h":695,"f":"i05","pts":[[16.3,55.5],[52.1,55.5],[69.1,55.5],[73.8,55.5],[69.1,65.0]]},
-"x5-sesion":{"w":1536,"h":695,"f":"i07","pts":[[17.3,50.9],[37.5,50.9]]},
-"x5-periodica":{"w":1536,"h":695,"f":"i08","pts":[[20.1,48.6],[43.3,48.6],[43.4,67.1],[76.2,84.9]]},
-"ex1-encuestas":{"w":1536,"h":695,"f":"i10","pts":[[9.8,36.5],[17.9,36.5],[26.3,36.5],[74.5,56.4],[76.2,74.8]]},
-"b1-prestamos":{"w":1536,"h":695,"f":"i11","pts":[[20.1,52.5],[54.8,62.6],[9.5,72.4],[74.1,72.7],[76.2,35.5]]},
-"b2-catalogo":{"w":1536,"h":695,"f":"i12","pts":[[24.1,58.7],[37.8,71.1],[11.9,36.5],[18.8,36.5],[25.7,36.5]]}
-},
-"faq":[
-{"b":"comience","q":"¿Por qué no veo un módulo en el menú?","a":"El menú muestra los módulos que tu perfil tiene habilitados. Si falta uno que necesitás para tu tarea, pedile a quien administra los perfiles de tu colegio que revise tu permiso."},
-{"b":"evaluacion","q":"¿Cuánto suman dos medias faltas (AM y AT)?","a":"En la configuración de la demo, AM y AT valen 0,5 cada una, así que juntas suman 1, igual que una ausencia completa (AUS). Verificá los valores de tu colegio en Evaluación › Incidencias."},
-{"b":"evaluacion","q":"¿Por qué no se guardó lo que cargué en las notas?","a":"Guardá siempre antes de cambiar de división o de salir de la pantalla. No hay un aviso de cambios pendientes que lo recuerde."},
-{"b":"gestion","q":"¿Qué diferencia hay entre asignar e imputar un concepto?","a":"Asignar define quién debe pagar un concepto. Imputar carga el cargo en la cuenta. Facturar emite el lote de comprobantes. Consultá la lección Asignar y cargar conceptos."},
-{"b":"extracurriculares","q":"¿Por qué una familia no puede anotarse online?","a":"Revisá que la actividad admita inscripción online, que el registro esté activo, que el periodo de inscripción esté abierto y que no se haya llegado al nº máximo de registrados."},
-{"b":"comunicacion","q":"¿Cuál es la diferencia entre una noticia y una circular?","a":"La noticia aparece en la página principal y tiene fechas de inicio y fin. La circular es un comunicado formal con asunto y documento adjunto, dirigido a destinatarios."},
-{"b":"biblioteca","q":"¿Qué hacer si no puedo prestar un libro a un usuario?","a":"Revisá que el usuario esté activo, que el criterio de búsqueda sea correcto y si tiene retrasos pendientes. Después avanzá con Siguiente para elegir el ejemplar."}
-],
-"glosario":[
-["Ciclo lectivo","Año escolar que se muestra en las pantallas. Se elige arriba y filtra casi todas las búsquedas."],
-["División","Curso dentro de un año, por ejemplo 2.º año «A». Las notas y las inasistencias se cargan por división."],
-["Turno","Franja horaria de una división (mañana o tarde) cuando el colegio tiene turnos."],
-["JC, AM, AT, AUS, TA, TT","Códigos de asistencia: jornada completa, ausente mañana, ausente tarde, ausente todo el día, tardanza mañana y tardanza tarde."],
-["Literal","Calificación por letras o siglas, como AP (aprobado), EPA (en proceso de aprendizaje), EC (exceptuado) o LI (libre)."],
-["Incidencia","Hecho que se registra sobre un alumno durante la sesión, como una ausencia o un retraso. Tiene un peso que define cómo cuenta."],
-["Peso","Valor que se asigna a una incidencia para el cómputo. En la demo, la ausencia pesa 1 y el retraso 0."],
-["Responsable económico","Persona que recibe la cuenta: alumno, empleado, padre o tutor, externo o prematriculado."],
-["Asignación","Definición de qué concepto debe pagar cada usuario, según el tipo de usuario, el año o el grado."],
-["Imputar","Cargar un cargo en la cuenta de un usuario."],
-["Lote de facturas","Conjunto de comprobantes que se generan juntos para una razón social."],
-["Consumo","Registro de un servicio de uso diario, como el comedor o un taller."],
-["Agrupación","Conjunto de actividades parecidas, como TORNEOS. Sirve para filtrar y para vincular conceptos."],
-["Monitor","Persona que dicta o acompaña una actividad extracurricular y carga su valoración."],
-["Coordinador","Responsable de una actividad extracurricular."],
-["Inscripción online","Opción para que el público elegido se anote solo, dentro del periodo y del cupo definidos."],
-["Registro activo","Marca que indica si una actividad acepta inscripciones en este momento."]
-],
-"novidades":[
-["29/12/2026","Primera versión del centro de ayuda de Educamos Argentina, con lecciones de Datos, Evaluación, Gestión económica, Comunicaciones, Extracurriculares, Excelencia y Biblioteca."]
-]
+ "perfis": [
+  {
+   "id": "direccion",
+   "nome": "Directivos",
+   "icone": "🏫",
+   "desc": "Panel del colegio, datos institucionales, evaluación, comunicaciones y gestión económica."
+  },
+  {
+   "id": "secretaria",
+   "nome": "Secretaría",
+   "icone": "🗂️",
+   "desc": "Alumnos, justificaciones, facturación, cobranza y atención a familias."
+  },
+  {
+   "id": "preceptores",
+   "nome": "Preceptores",
+   "icone": "🧭",
+   "desc": "Inasistencias, justificaciones, incidencias y seguimiento diario de los alumnos."
+  },
+  {
+   "id": "docentes",
+   "nome": "Docentes",
+   "icone": "🧑‍🏫",
+   "desc": "Carga de notas, pase de lista y valoraciones de actividades extracurriculares."
+  },
+  {
+   "id": "estudiantes",
+   "nome": "Estudiantes",
+   "icone": "🎒",
+   "desc": "Próximamente: esta versión todavía no incluye lecciones para alumnos."
+  },
+  {
+   "id": "familias",
+   "nome": "Familias",
+   "icone": "👨‍👩‍👧",
+   "desc": "Próximamente: esta versión todavía no incluye lecciones para familias."
+  }
+ ],
+ "blocos": [
+  {
+   "id": "comience",
+   "nome": "Comience aquí",
+   "cor": "#1e6fd9",
+   "icone": "🚀",
+   "desc": "Primeros pasos: la pantalla principal y cómo moverse por el Educamos.",
+   "ativo": true
+  },
+  {
+   "id": "datos",
+   "nome": "Datos del centro",
+   "cor": "#7b4fd6",
+   "icone": "🗂️",
+   "desc": "Alumnos, filtros, feriados y calendario escolar.",
+   "ativo": true
+  },
+  {
+   "id": "evaluacion",
+   "nome": "Evaluación y notas",
+   "cor": "#1e6fd9",
+   "icone": "📝",
+   "desc": "Notas por división, pase de lista, justificaciones, escalas, incidencias y clima emocional.",
+   "ativo": true
+  },
+  {
+   "id": "gestion",
+   "nome": "Gestión económica",
+   "cor": "#14a37f",
+   "icone": "💳",
+   "desc": "Estado de cuenta, asignaciones, imputación, facturación, consumos y cobranza.",
+   "ativo": true
+  },
+  {
+   "id": "comunicacion",
+   "nome": "Comunicaciones",
+   "cor": "#f0532b",
+   "icone": "💬",
+   "desc": "Noticias, circulares, autorizaciones y felicitaciones.",
+   "ativo": true
+  },
+  {
+   "id": "extracurriculares",
+   "nome": "Extracurriculares",
+   "cor": "#e8a317",
+   "icone": "⚽",
+   "desc": "Actividades, inscripciones, listados de asistencia y evaluación periódica.",
+   "ativo": true
+  },
+  {
+   "id": "excelencia",
+   "nome": "Excelencia",
+   "cor": "#475569",
+   "icone": "⭐",
+   "desc": "Encuestas del centro: crear, buscar y leer respuestas.",
+   "ativo": true
+  },
+  {
+   "id": "biblioteca",
+   "nome": "Biblioteca",
+   "cor": "#7b4fd6",
+   "icone": "📚",
+   "desc": "Catálogo, ejemplares y préstamos.",
+   "ativo": true
+  },
+  {
+   "id": "mi-espacio",
+   "nome": "Mi espacio y mensajería",
+   "cor": "#64748b",
+   "icone": "✉️",
+   "desc": "Circulares, entrevistas, reuniones, estado de cuenta y grupos de mensajería.",
+   "ativo": true
+  }
+ ],
+ "licoes": [
+  {
+   "id": "c1",
+   "bloco": "comience",
+   "titulo": "Conozca la pantalla principal",
+   "min": 3,
+   "nivel": "Principiante",
+   "perfis": [
+    "direccion",
+    "secretaria",
+    "preceptores",
+    "docentes"
+   ],
+   "objetivo": "Ubicar los módulos, la barra lateral y la agenda para encontrar cualquier función en pocos clics.",
+   "tags": [
+    "pantalla",
+    "menú",
+    "módulos",
+    "barra lateral",
+    "agenda",
+    "ciclo lectivo",
+    "navegación",
+    "inicio"
+   ],
+   "passos": [
+    {
+     "h": "Los módulos en el menú superior",
+     "img": "c1-pantalla",
+     "m": [
+      "Datos del centro",
+      "Comunicaciones",
+      "Extracurriculares",
+      "Mi agenda",
+      "Barra lateral: Mis datos",
+      "Barra lateral: Mis materias"
+     ],
+     "t": "En la parte superior está el **menú de módulos**: Datos, Evaluación, Gestión económica, Comunicaciones, Extracurriculares, Excelencia y Biblioteca. Al hacer clic en cada uno se despliegan sus opciones."
+    },
+    {
+     "h": "La barra lateral izquierda",
+     "t": "A la izquierda están **Mis datos** (tu ficha personal), **Correo electrónico**, **Mi espacio**, **Mis materias** y **Mensajería**. Si un ícono aparece atenuado, esa sección no tiene contenido para tu usuario."
+    },
+    {
+     "h": "Mi agenda y el horario semanal",
+     "t": "A la derecha, **Mi agenda** muestra el día con las flechas **<** y **>** para cambiar de fecha, y debajo el **Horario semanal**. Es el lugar para ver lo que tenés hoy sin abrir ningún módulo."
+    },
+    {
+     "h": "Verifique el ciclo lectivo",
+     "t": "Arriba, debajo del nombre del colegio, aparece el **ciclo lectivo** activo. Las pantallas filtran por ese año: antes de cargar datos, confirmá que sea el correcto."
+    }
+   ],
+   "atencao": "Si no ves un módulo en el menú, el perfil de tu usuario define qué módulos aparecen. Consultá con quien administra los perfiles de tu colegio.",
+   "dica": "Los íconos de la barra lateral funcionan como atajos. Si siempre usás Mis materias, dejalo a mano.",
+   "quiz": [
+    {
+     "q": "¿Dónde están los módulos como Evaluación o Gestión económica?",
+     "o": [
+      "En el menú superior",
+      "En la barra lateral",
+      "En Mi agenda"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué hacer si te falta un módulo que necesitás?",
+     "o": [
+      "Borrar la caché del navegador",
+      "Consultar con quien administra los perfiles",
+      "Cambiar de contraseña"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿Para qué sirve Mi agenda?",
+     "o": [
+      "Ver los compromisos del día y el horario semanal",
+      "Cargar notas",
+      "Enviar circulares"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "bloco": "datos",
+   "titulo": "Buscar alumnos, filtrar listas y revisar feriados",
+   "min": 4,
+   "nivel": "Principiante",
+   "perfis": [
+    "secretaria",
+    "direccion"
+   ],
+   "objetivo": "Encontrar a un alumno con los filtros correctos y revisar el calendario de feriados y de promoción.",
+   "tags": [
+    "alumnos",
+    "usuarios",
+    "filtros",
+    "repetidores",
+    "hermanos",
+    "baja",
+    "histórico",
+    "feriados",
+    "calendario",
+    "promoción",
+    "ciclo"
+   ],
+   "passos": [
+    {
+     "h": "Busque en Datos › Usuarios",
+     "t": "En **Datos › Usuarios** hay cuatro pestañas: **Alumnos**, **Empleados**, **Familiares** y **Externos**. En Alumnos, la búsqueda combina el **ciclo lectivo**, el **nivel educativo** (con su árbol de año y división), el **filtro**, la **macro** y el **nombre** o **número de documento**."
+    },
+    {
+     "h": "Use filtros para armar listas de trabajo",
+     "t": "Hay filtros predefinidos: **alumnos nuevos**, **repetidores**, **hermanos mayores**, **hermanos menores**, **hijos de empleados**, **familias separadas** o **extranjeros**, entre otros. El colegio puede crear filtros propios, por ejemplo para un viaje o un campamento, en **Datos › Filtros**."
+    },
+    {
+     "h": "Mostrar usuarios dados de baja",
+     "t": "Marcá **Mostrar usuarios dados de baja** solo cuando necesites consultar a un alumno que ya no está activo. Sin esa opción, las listas muestran únicamente los activos."
+    },
+    {
+     "h": "Feriados y calendario de promoción",
+     "t": "En **Datos › Feriados** se cargan los días no hábiles con descripción, fecha de inicio y fecha de fin; también hay un botón **Importar**. En **Datos › Promoción** están los **calendarios escolares** por ciclo, con la columna **Activo**: el calendario activo define las fechas del año."
+    }
+   ],
+   "atencao": "Antes de cargar feriados o activar un calendario, confirmá el ciclo lectivo. Un calendario activado por error cambia las fechas de todo el año.",
+   "dica": "Para revisar la historia de un alumno de un ciclo anterior, usá Datos › Histórico y elegí el ciclo en el selector, en lugar de cambiar el ciclo de todas las pantallas.",
+   "quiz": [
+    {
+     "q": "¿Qué filtro usar para ver a los alumnos que repitieron?",
+     "o": [
+      "Repetidores",
+      "Extranjeros",
+      "Hijos de empleados"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Dónde se cargan los feriados?",
+     "o": [
+      "Datos › Feriados",
+      "Evaluación › Justificar",
+      "Gestión económica › Informes"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Cuándo conviene marcar «Mostrar usuarios dados de baja»?",
+     "o": [
+      "Siempre, para ver todo",
+      "Solo para consultar un alumno que ya no está activo",
+      "Para imprimir boletines"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "bloco": "evaluacion",
+   "titulo": "Cargar notas por división",
+   "min": 4,
+   "nivel": "Principiante",
+   "perfis": [
+    "docentes",
+    "direccion"
+   ],
+   "objetivo": "Cargar las notas de una división, elegir hacia dónde se mueve el cursor y guardar los cambios a tiempo.",
+   "tags": [
+    "notas",
+    "carga de notas",
+    "división",
+    "navegación",
+    "cursor",
+    "individual",
+    "tutor",
+    "resumen del curso",
+    "metas"
+   ],
+   "passos": [
+    {
+     "h": "Abra Evaluación › Carga de notas",
+     "t": "En **Evaluación › Carga de notas** (Puesta de notas) elegí la **división** en los criterios. La pantalla tiene cinco pestañas: **Individual**, **Tutor**, **Resumen del curso**, **Evaluación de metas** del profesor y **Evaluación de metas** del tutor."
+    },
+    {
+     "h": "Defina hacia dónde se mueve el cursor",
+     "t": "En **Navegación** se elige si, después de cargar una nota, el cursor baja a la fila siguiente (**Hacia abajo**) o avanza a la celda siguiente. Elegí la opción que te permita cargar más rápido sin saltar celdas."
+    },
+    {
+     "h": "Use la pantalla completa para grillas grandes",
+     "t": "El ícono de **pantalla completa** de la barra superior hace que la grilla ocupe toda la ventana. Es útil para cursos con muchos alumnos y muchas columnas."
+    },
+    {
+     "h": "Guarde antes de cambiar de división",
+     "t": "Guardá los cambios antes de elegir otra división o de salir de la pantalla. En la demo no vimos un aviso de cambios pendientes que lo recuerde, así que conviene no depender de él."
+    }
+   ],
+   "atencao": "No hay aviso de cambios pendientes al cambiar de división: guardá antes de moverte.",
+   "dica": "Para revisar todo el curso de una vez, mirá la pestaña Resumen del curso antes de cerrar la carga.",
+   "quiz": [
+    {
+     "q": "¿Qué pestaña muestra el resumen de todo el curso?",
+     "o": [
+      "Individual",
+      "Resumen del curso",
+      "Tutor"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿Qué define la opción Navegación?",
+     "o": [
+      "El orden de las materias",
+      "La dirección en la que se mueve el cursor al cargar",
+      "El color de las notas"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿Qué conviene hacer antes de cambiar de división?",
+     "o": [
+      "Guardar los cambios",
+      "Cerrar el navegador",
+      "Borrar la grilla"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "bloco": "evaluacion",
+   "titulo": "Pasar lista, inasistencias y justificaciones",
+   "min": 5,
+   "nivel": "Principiante",
+   "perfis": [
+    "preceptores",
+    "docentes",
+    "secretaria"
+   ],
+   "objetivo": "Registrar las inasistencias del día, usar el código correcto de cada ausencia y justificarlas con el certificado.",
+   "tags": [
+    "pasar lista",
+    "inasistencias",
+    "chamada",
+    "AUS",
+    "AM",
+    "AT",
+    "JC",
+    "TA",
+    "TT",
+    "justificar",
+    "certificado",
+    "carga diaria",
+    "carga mensual"
+   ],
+   "passos": [
+    {
+     "h": "Elija el tipo de pase de lista",
+     "t": "Hay dos formas. **Pasar lista por materias** registra la asistencia clase por clase (vista por materias o por día). **Inasistencias diarias** registra la falta del día completo, con las pestañas **Carga diaria**, **Carga por alumno**, **Carga mensual** y **Justificaciones**."
+    },
+    {
+     "h": "Defina fecha, división y turno",
+     "t": "En **Inasistencias diarias** definí la **Fecha**, la **División** y el **Turno** antes de cargar. Podés ordenar la lista por sexo para contar más rápido."
+    },
+    {
+     "h": "Use el código que corresponde",
+     "t": "| Código | Significado | Valor en la demo |\n|---|---|---|\n| **JC** | Jornada completa (presente) | — |\n| **AM** | Ausente mañana | 0,5 |\n| **AT** | Ausente tarde | 0,5 |\n| **AUS** | Ausente todo el día | 1 |\n| **TA** / **TT** | Tardanza mañana / tarde | 0,25 |\n\nLos valores son los de la configuración de la demo: verificá los de tu colegio en Evaluación › Incidencias."
+    },
+    {
+     "h": "Justifique con el certificado",
+     "t": "En la pestaña **Justificaciones** (o en **Evaluación › Justificar**) buscá al alumno, marcá las ocurrencias que cubre el certificado y registrá el motivo. La búsqueda muestra el **teléfono de emergencia** y los **tutores**, útiles para confirmar el motivo antes de justificar."
+    }
+   ],
+   "atencao": "AM y AT valen 0,5 cada una: juntas suman una falta completa. Elegí el código según la franja real de la ausencia.",
+   "dica": "Usá Carga mensual para revisar el mes antes de cerrar el boletín, no para corregir día a día.",
+   "quiz": [
+    {
+     "q": "¿Qué código usar si el alumno faltó toda la jornada?",
+     "o": [
+      "AUS",
+      "AM",
+      "TA"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Cuánto vale AM en la configuración de la demo?",
+     "o": [
+      "0,25",
+      "0,5",
+      "1"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿En qué pestaña se justifican las ausencias del día?",
+     "o": [
+      "Carga diaria",
+      "Justificaciones",
+      "Carga mensual"
+     ],
+     "c": 1
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "bloco": "evaluacion",
+   "titulo": "Escala de calificación en Secundaria BA",
+   "min": 3,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "docentes"
+   ],
+   "objetivo": "Entender la escala numérica y los literales del sistema, y saber dónde se configuran.",
+   "tags": [
+    "calificaciones",
+    "escala",
+    "literal",
+    "AP",
+    "EPA",
+    "EC",
+    "LI",
+    "aprobado",
+    "condiciones de aprobación",
+    "decimales",
+    "recalcular"
+   ],
+   "passos": [
+    {
+     "h": "Abra Evaluación › Calificaciones",
+     "t": "Esta pantalla muestra la configuración del **sistema de calificación de Secundaria BA**. Las pestañas son **Sist. calif.**, **Oficial**, **Alternativo**, **Materias**, **Objetivos**, **Calif. complementaria**, **Actitudinal**, **Decimales** y **Condiciones de aprobación**."
+    },
+    {
+     "h": "Escala numérica y literales",
+     "t": "| Valor | Tipo | Significado |\n|---|---|---|\n| 1 a 10 | Numérica | Rango de inicio y fin |\n| AP | Literal | Aprobado |\n| A (AUS) | Literal | Ausente |\n| EPA | Literal | En proceso de aprendizaje |\n| EC (EXC) | Literal | Exceptuado |\n| LI | Literal | Libre |"
+    },
+    {
+     "h": "Antes de cambiar la escala",
+     "t": "Cambiar la escala o las condiciones de aprobación afecta las calificaciones ya cargadas. Coordiná con la dirección y usá **Validar** o **Recalcular** solo cuando corresponda."
+    }
+   ],
+   "atencao": "Crear, Eliminar, Validar y Recalcular modifican la configuración de todo el año. No los uses para hacer pruebas.",
+   "dica": "Antes de usar un literal en un boletín, revisá en Condiciones de aprobación cómo se trata en el cálculo.",
+   "quiz": [
+    {
+     "q": "¿Cuál es el rango de la escala numérica de la demo?",
+     "o": [
+      "0 a 5",
+      "1 a 10",
+      "1 a 100"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿Qué significa EPA?",
+     "o": [
+      "Exceptuado",
+      "En proceso de aprendizaje",
+      "Ausente"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿Qué botón puede afectar a todo el año?",
+     "o": [
+      "Recalcular",
+      "Buscar",
+      "Imprimir"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "bloco": "evaluacion",
+   "titulo": "Incidencias de sesión y cómo pesan",
+   "min": 3,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "preceptores"
+   ],
+   "objetivo": "Definir qué incidencias se justifican, cuáles piden documento, cuáles avisan a la familia y cuánto pesan en el cómputo.",
+   "tags": [
+    "incidencias",
+    "ausencia",
+    "retraso",
+    "peso",
+    "notificable",
+    "banco de frases",
+    "computar",
+    "justificación"
+   ],
+   "passos": [
+    {
+     "h": "Abra Evaluación › Incidencias",
+     "t": "En **Evaluación › Incidencias** se definen los tipos de incidencia de la sesión. En la demo, Secundaria BA tiene dos tipos: **Ausencia** (abreviado **A**) y **Retraso** (abreviado **R**)."
+    },
+    {
+     "h": "Lea las columnas",
+     "t": "**Requiere justificación**, **Permite documento**, **Documento obligatorio**, **Banco de frases**, **Peso** y **Notificable** se combinan: definen si la incidencia se justifica, si pide certificado, qué frase se usa y si llega a la familia."
+    },
+    {
+     "h": "Entienda el peso",
+     "t": "En la demo, la Ausencia pesa **1** y el Retraso pesa **0**. El retraso queda registrado, pero no suma al cómputo. Si tu colegio quiere que cuente, el peso se ajusta en esta pantalla."
+    },
+    {
+     "h": "Compute después de cambiar",
+     "t": "El botón **Computar** recalcula los totales. Usalo después de cambiar un peso, no antes."
+    }
+   ],
+   "atencao": "Cambiar un peso recalcula los totales de todos los alumnos. Coordiná con la dirección antes de hacerlo.",
+   "dica": "Si una incidencia debe avisar a la familia, marcá Notificable y usá el banco de frases para que el mensaje sea igual para todos.",
+   "quiz": [
+    {
+     "q": "¿Cuánto pesa un Retraso en la demo?",
+     "o": [
+      "0",
+      "0,5",
+      "1"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué columna indica que la familia recibe un aviso?",
+     "o": [
+      "Peso",
+      "Notificable",
+      "Abreviado"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿Qué hace el botón Computar?",
+     "o": [
+      "Recalcula los totales",
+      "Borra las incidencias",
+      "Envía correos"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "bloco": "evaluacion",
+   "titulo": "Clima emocional: revisar antes de activar",
+   "min": 3,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "preceptores"
+   ],
+   "objetivo": "Configurar el cuestionario de clima emocional y no enviar mensajes a los alumnos por error.",
+   "tags": [
+    "clima emocional",
+    "bienestar",
+    "feedback",
+    "destinatarios",
+    "periodicidad",
+    "estados negativos",
+    "activar"
+   ],
+   "passos": [
+    {
+     "h": "Abra Evaluación › Clima emocional",
+     "t": "La pantalla tiene cuatro pestañas: **Feedback**, **Configuración**, **Resultados** y **Destinatarios**. Es el cuestionario breve que responden los alumnos sobre cómo se sienten."
+    },
+    {
+     "h": "Mensaje, frecuencia y respuesta",
+     "t": "En **Configuración** podés elegir el mensaje (la demo usa «Hola @nombredeusuario, ¿qué tal estás?»), la **periodicidad** (diaria o semanal, con los días) y si la **respuesta es obligatoria**."
+    },
+    {
+     "h": "Qué respuestas mostrar",
+     "t": "Con **Justificar respuesta** el alumno puede explicar su respuesta. **Todos los estados** muestra todas; **Solo estados negativos** filtra las que requieren atención."
+    },
+    {
+     "h": "Antes de activar",
+     "t": "El botón **ACTIVAR** envía el mensaje a los alumnos. Revisá **Destinatarios**, el mensaje y la periodicidad antes de pulsarlo. En la cuenta de demostración no lo activamos."
+    }
+   ],
+   "atencao": "Activar el clima emocional envía mensajes reales a los alumnos. Revisá destinatarios, mensaje y frecuencia antes.",
+   "dica": "Para seguimiento, mirá Resultados con el filtro de solo estados negativos y derivá según el protocolo del colegio, no solo por el informe.",
+   "quiz": [
+    {
+     "q": "¿Qué botón envía el clima emocional a los alumnos?",
+     "o": [
+      "Guardar",
+      "ACTIVAR",
+      "Imprimir"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿Qué muestra la opción Solo estados negativos?",
+     "o": [
+      "Las respuestas que requieren atención",
+      "Los alumnos dados de baja",
+      "Los mensajes sin leer"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Dónde se configura la periodicidad?",
+     "o": [
+      "En Configuración",
+      "En Resultados",
+      "En Destinatarios"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "bloco": "gestion",
+   "titulo": "Estado de cuenta de un responsable económico",
+   "min": 3,
+   "nivel": "Principiante",
+   "perfis": [
+    "secretaria",
+    "direccion"
+   ],
+   "objetivo": "Consultar la deuda y los pagos de un responsable económico antes de atender a una familia.",
+   "tags": [
+    "estado de cuenta",
+    "recibos",
+    "responsable económico",
+    "padre o tutor",
+    "deuda",
+    "pagos",
+    "cuenta"
+   ],
+   "passos": [
+    {
+     "h": "Abra Gestión económica › Est. cuenta",
+     "t": "En **Gestión económica › Est. cuenta** (Recibos) la pantalla se titula «Estado de cuenta – Búsquedas». Elegí el **responsable económico**: **Alumno**, **Empleado**, **Padre o Tutor**, **Externo** o **Prematriculados**."
+    },
+    {
+     "h": "Busque por el tipo de responsable correcto",
+     "t": "Cuando consulta una familia, buscá por **Padre o Tutor**. Si el pago lo hace un alumno mayor o un empleado, elegí esa categoría. Con un tipo equivocado puede no aparecer la cuenta que buscás."
+    },
+    {
+     "h": "Lea el resultado",
+     "t": "Revisá el estado de cuenta para saber si la consulta es por un cargo imputado, por un pago pendiente o por un recibo ya cobrado."
+    }
+   ],
+   "atencao": "Antes de informar un monto, confirmá que el responsable es el correcto: un mismo alumno puede tener más de un responsable.",
+   "dica": "Si la familia no reconoce un cargo, mirá primero la asignación o la imputación (lección Asignar y cargar conceptos) y recién después el estado de cuenta.",
+   "quiz": [
+    {
+     "q": "¿Qué responsable elegir para una consulta de la familia?",
+     "o": [
+      "Padre o Tutor",
+      "Externo",
+      "Empleado"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué conviene verificar antes de informar un monto?",
+     "o": [
+      "Que el responsable sea el correcto",
+      "Que se haya enviado un correo",
+      "Que la factura esté impresa"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué pantalla ayuda a explicar un cargo que la familia no reconoce?",
+     "o": [
+      "Asignaciones o Imputación",
+      "Biblioteca",
+      "Encuestas"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "bloco": "gestion",
+   "titulo": "Asignar y cargar conceptos: asignación e imputación",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "secretaria",
+    "direccion"
+   ],
+   "objetivo": "Entender la diferencia entre asignar un concepto, imputarlo a la cuenta y facturarlo, y saber cuándo usar cada pantalla.",
+   "tags": [
+    "asignaciones",
+    "imputación",
+    "imputar",
+    "conceptos",
+    "cuotas",
+    "comedor",
+    "seguro",
+    "uniforme",
+    "becas",
+    "individual",
+    "grupal",
+    "facturado",
+    "familiar imputado"
+   ],
+   "passos": [
+    {
+     "h": "Asignaciones: quién debe qué",
+     "t": "En **Gestión económica › Asignaciones** elegís el **concepto** (cuotas por nivel, comedor, seguro escolar, uniforme, etc.), el **tipo de usuario** y el **año o grado**. Las pestañas **General**, **Individual**, **EXTRACURRICULARES** y **Becas** separan los casos. Los contadores muestran cuántos usuarios quedaron asignados y cuántos se visualizan."
+    },
+    {
+     "h": "Imputación: cargar el cargo en la cuenta",
+     "t": "En **Gestión económica › Imputación** se carga el cargo en la cuenta de cada usuario. Las vistas son **Grupal**, **Consumos**, **Ver por concepto** y **Ver por período**; la pestaña **EXTRACURRICULARES** imputa las actividades. Las acciones son **Imputar**, **Eliminar** e **Importar**."
+    },
+    {
+     "h": "Lea los totales y la leyenda",
+     "t": "La pantalla distingue **Imputado**, **Facturado** y **Familiar imputado**. Un cargo imputado todavía no está necesariamente facturado: revisá ambos estados antes de avisar a la familia."
+    },
+    {
+     "h": "Cuándo usar cada pantalla",
+     "t": "| Pantalla | Para qué sirve |\n|---|---|\n| **Asignaciones** | Definir quién debe pagar cada concepto |\n| **Imputación** | Cargar el cargo en la cuenta |\n| **Facturación** | Emitir el lote de comprobantes |"
+    }
+   ],
+   "atencao": "Eliminar una imputación cambia la cuenta de la familia. Antes de borrar, revisá el estado de cuenta y pedí confirmación a la dirección.",
+   "dica": "Para cargar un concepto a muchos usuarios, usá la vista Grupal de Imputación y después revisá un caso individual en el estado de cuenta.",
+   "quiz": [
+    {
+     "q": "¿Qué pantalla define quién debe pagar un concepto?",
+     "o": [
+      "Asignaciones",
+      "Biblioteca",
+      "Circulares"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué significa Imputado en la leyenda?",
+     "o": [
+      "El cargo ya está cargado en la cuenta",
+      "La familia pagó",
+      "La factura fue impresa"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué vista sirve para cargar un concepto a muchos usuarios a la vez?",
+     "o": [
+      "Grupal",
+      "Ver por período",
+      "Listados"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "bloco": "gestion",
+   "titulo": "Facturar en lotes",
+   "min": 3,
+   "nivel": "Intermedio",
+   "perfis": [
+    "secretaria",
+    "direccion"
+   ],
+   "objetivo": "Generar un lote de facturas por razón social sin mezclar entidades ni borrar comprobantes ya emitidos.",
+   "tags": [
+    "facturación",
+    "lotes",
+    "razón social",
+    "CEDUC",
+    "CUENTA PRINCIPAL",
+    "imprimir",
+    "eliminar lote"
+   ],
+   "passos": [
+    {
+     "h": "Abra Gestión económica › Facturación",
+     "t": "La pantalla es «Generación de lotes de facturas». El primer dato es la **razón social**. En la demo aparecen CEDUC, Colegio Demo, Colegio Educamos, CUENTA PRINCIPAL y GE ARGENTINA; tu colegio verá las que tenga configuradas."
+    },
+    {
+     "h": "Elija el tipo de lote",
+     "t": "El **tipo** Lotes agrupa las facturas que se emiten juntas. Revisá la razón social antes de crear el lote para no emitir comprobantes a nombre de otra entidad."
+    },
+    {
+     "h": "Crear, imprimir o eliminar",
+     "t": "Los botones son **Crear**, **Eliminar** e **Imprimir**. Creá el lote, revisalo e imprimilo. Eliminar un lote ya emitido es una acción que conviene evitar."
+    }
+   ],
+   "atencao": "No elimines lotes ya emitidos. Si hace falta corregirlos, consultá primero con quien lleva la facturación.",
+   "dica": "Facturá después de imputar y revisar los montos: así el lote refleja lo que realmente está en la cuenta.",
+   "quiz": [
+    {
+     "q": "¿Qué dato se elige primero al facturar?",
+     "o": [
+      "La razón social",
+      "El color del lote",
+      "El nombre de la biblioteca"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué acción conviene evitar con un lote ya emitido?",
+     "o": [
+      "Imprimir",
+      "Eliminar",
+      "Revisar"
+     ],
+     "c": 1
+    },
+    {
+     "q": "¿Cuándo conviene facturar?",
+     "o": [
+      "Después de imputar y revisar los montos",
+      "Antes de cargar conceptos",
+      "Nunca"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "bloco": "gestion",
+   "titulo": "Consumos: comedor, talleres e ingreso y salida",
+   "min": 3,
+   "nivel": "Principiante",
+   "perfis": [
+    "secretaria",
+    "preceptores",
+    "direccion"
+   ],
+   "objetivo": "Consultar los consumos por concepto y por día de la semana, y entender qué revisar cuando un concepto no aparece.",
+   "tags": [
+    "consumos",
+    "comedor",
+    "taller",
+    "ingreso al colegio",
+    "salida del colegio",
+    "grilla semanal",
+    "asignación"
+   ],
+   "passos": [
+    {
+     "h": "Abra Gestión económica › Consumos",
+     "t": "La pantalla «Gestión de consumos» muestra una **grilla semanal** (de lunes a domingo) y el selector de **concepto de consumo**. En la demo aparecen Comedor, Cuota base mensual, Ingreso al colegio, Salida del colegio y Taller, según la configuración."
+    },
+    {
+     "h": "Filtre por concepto y usuario",
+     "t": "Elegí el **concepto**, el **tipo de usuario** y el **año o grado**. Los filtros **Hombres** y **Mujeres**, el **tipo de solicitud**, el **estado** y la **situación final** acotan la lista."
+    },
+    {
+     "h": "Mostrar usuarios dados de baja",
+     "t": "Como en otras pantallas, marcá **Mostrar usuarios dados de baja** solo para consultas históricas."
+    }
+   ],
+   "atencao": "Los consumos de comedor o talleres se cobran desde Gestión económica. Para la asistencia de una clase, usá Evaluación › Pasar lista.",
+   "dica": "Si un concepto no aparece en la lista, revisá primero que esté asignado al usuario en Asignaciones.",
+   "quiz": [
+    {
+     "q": "¿Dónde se elige el concepto de consumo?",
+     "o": [
+      "En los criterios de búsqueda",
+      "En Biblioteca",
+      "En Mi agenda"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué conviene revisar si un concepto no aparece?",
+     "o": [
+      "La asignación del usuario",
+      "El color de la grilla",
+      "La pantalla completa"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué muestra la grilla semanal?",
+     "o": [
+      "Los consumos por día de la semana",
+      "Las notas",
+      "Los avisos"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "bloco": "gestion",
+   "titulo": "Cobranza, exportaciones e informes de deuda",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "secretaria"
+   ],
+   "objetivo": "Ubicar las herramientas de cobranza y elegir el informe de deuda adecuado para cada tarea.",
+   "tags": [
+    "cobranza",
+    "importar cobranza",
+    "exportación AFIP",
+    "medios de pago",
+    "Rapipago",
+    "Pagomiscuentas",
+    "informes",
+    "aviso de deuda",
+    "deudores",
+    "pagos en línea"
+   ],
+   "passos": [
+    {
+     "h": "Procesos de cobranza",
+     "t": "En **Gestión económica › Procesos** están **Exportar cobranza**, **Importar cobranza**, la **Exportación AFIP** y el **Informe de importación**. La lista de **medios adheridos** de la demo incluye Rapipago, Pagomiscuentas, Visa, MasterCard y Banco Galicia, entre otros."
+    },
+    {
+     "h": "Informes de gestión económica",
+     "t": "En **Gestión económica › Informes** hay tres pestañas: **General**, **Aviso de Deuda** y **Pagos en línea**. Los tipos de informe son **Facturación**, **Deudores** y **Cobranza**."
+    },
+    {
+     "h": "Qué informe usar en cada caso",
+     "t": "| Necesito… | Usá |\n|---|---|\n| Avisar la deuda a una familia | Aviso de Deuda |\n| Ver quiénes deben | Deudores |\n| Conciliar lo cobrado en el período | Cobranza |\n\nRevisá el período de cada informe antes de descargarlo."
+    }
+   ],
+   "atencao": "Importar una cobranza modifica las cuentas. Revisá el archivo y el informe de importación antes de confirmar.",
+   "dica": "Los medios adheridos determinan por dónde puede pagar una familia. Si falta un medio, coordiná con la administración del colegio.",
+   "quiz": [
+    {
+     "q": "¿Qué informe usar para avisar la deuda a una familia?",
+     "o": [
+      "Aviso de Deuda",
+      "Facturación",
+      "Cobranza"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué conviene revisar antes de confirmar una importación de cobranza?",
+     "o": [
+      "El informe de importación",
+      "El logo del colegio",
+      "La biblioteca"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Dónde se ven los medios de pago adheridos?",
+     "o": [
+      "En Procesos",
+      "En Encuestas",
+      "En Préstamos"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "bloco": "comunicacion",
+   "titulo": "Noticias y circulares: qué publicar y dónde",
+   "min": 3,
+   "nivel": "Principiante",
+   "perfis": [
+    "direccion",
+    "secretaria",
+    "preceptores"
+   ],
+   "objetivo": "Elegir entre una noticia y una circular, y configurar destinatarios, fechas y visibilidad.",
+   "tags": [
+    "noticias",
+    "circulares",
+    "comunicados",
+    "avisos",
+    "página principal",
+    "destinatarios",
+    "solo empleados",
+    "fecha de publicación"
+   ],
+   "passos": [
+    {
+     "h": "Abra el menú Comunicaciones",
+     "img": "m1-menu",
+     "m": [
+      "Noticias: avisos de la página principal",
+      "Felicitaciones: reconocimientos",
+      "Circulares: comunicados con adjunto",
+      "Autorizaciones: permiso para actividades",
+      "Configuración › Permisos"
+     ],
+     "t": "En **Comunicaciones** están **Noticias**, **Felicitaciones**, **Circulares**, **Autorizaciones**, **Auditoría Publicaciones**, **Correo externo**, **Sitios**, **Grupos de Teams y O365**, **Classroom**, **Políticas SMA** y **Grupos de Mensajería**. En **Configuración** está **Permisos**."
+    },
+    {
+     "h": "Noticias: visibles en la página principal",
+     "t": "Una **noticia** se muestra en la página principal. En el listado, las columnas **Activa**, **F. inicio** y **F. fin** controlan cuánto tiempo se ve. Filtrá por **nivel educativo** para no mostrar avisos de otros cursos. La opción **Solo empl.** limita la noticia al personal."
+    },
+    {
+     "h": "Circulares: comunicados formales",
+     "t": "Una **circular** tiene **Asunto**, **Adjunto**, **Destinatarios**, **Activa** y **Fecha publicación**. Es el canal para comunicados oficiales con documento. En la demo no hay circulares cargadas."
+    },
+    {
+     "h": "Cuál usar en cada caso",
+     "t": "| Necesito… | Usá |\n|---|---|\n| Un aviso breve y visible en la página principal | Noticia |\n| Un comunicado formal con documento | Circular |\n| Pedir permiso para una salida | Autorización |\n| Reconocer a un alumno | Felicitación |"
+    }
+   ],
+   "atencao": "Revisá las fechas de inicio y fin antes de publicar, para que la noticia se muestre solo el tiempo previsto.",
+   "dica": "Si un aviso es solo para el personal, marcá «Solo empl.» en la noticia en lugar de publicarlo para todos.",
+   "quiz": [
+    {
+     "q": "¿Qué se publica en la página principal?",
+     "o": [
+      "Noticias",
+      "Autorizaciones",
+      "Felicitaciones"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Cuál usar para un comunicado formal con documento adjunto?",
+     "o": [
+      "Circular",
+      "Noticia",
+      "Felicitación"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué opción limita un aviso al personal?",
+     "o": [
+      "Solo empl.",
+      "Activa",
+      "Todas"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "bloco": "comunicacion",
+   "titulo": "Autorizaciones y felicitaciones",
+   "min": 2,
+   "nivel": "Principiante",
+   "perfis": [
+    "secretaria",
+    "preceptores",
+    "direccion"
+   ],
+   "objetivo": "Crear una autorización para una actividad escolar, revisar su estado por clase y usar felicitaciones con vigencia.",
+   "tags": [
+    "autorizaciones",
+    "salidas",
+    "actividad",
+    "informe agrupado por clase",
+    "felicitaciones",
+    "vigencia"
+   ],
+   "passos": [
+    {
+     "h": "Abra Comunicaciones › Autorizaciones",
+     "t": "La pantalla es «Autorizaciones para actividades escolares». Filtrá por **nivel educativo**, **fecha inicio** y **fecha fin**, y elegí **Activas**, **Todas** o **No activas**."
+    },
+    {
+     "h": "Lea las columnas y el informe",
+     "t": "Cada autorización tiene **Actividad**, **Adjunto**, **Destinatarios**, **Activa**, **F. inicio** y **F. fin**. Usá **Informes** y **Mostrar informe agrupado por clase** para revisar la autorización curso por curso."
+    },
+    {
+     "h": "Felicitaciones",
+     "t": "En **Felicitaciones** se gestionan reconocimientos con **Tipo**, **Título**, **Destinatarios** e **inicio y fin de vigencia**. Sirven para destacar logros de alumnos o del personal durante un período determinado."
+    }
+   ],
+   "atencao": "Revisá destinatarios y fechas antes de publicar una autorización.",
+   "dica": "Publicá la autorización con tiempo suficiente antes de la actividad, para que la familia tenga margen para responder.",
+   "quiz": [
+    {
+     "q": "¿Qué filtro muestra solo las autorizaciones vigentes?",
+     "o": [
+      "Activas",
+      "Todas",
+      "Felicitaciones"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Dónde se ve la autorización agrupada por clase?",
+     "o": [
+      "Mostrar informe agrupado por clase",
+      "Permisos",
+      "Catálogo"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué datos tiene una felicitación?",
+     "o": [
+      "Tipo, título y vigencia",
+      "Monto y cuotas",
+      "Stock de libros"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "cm1",
+   "bloco": "comunicacion",
+   "titulo": "Classroom, Teams y O365: qué se sincroniza y cuánto tarda",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "secretaria"
+   ],
+   "objetivo": "Entender cómo se gestionan las aulas de Google Classroom y los grupos de Teams y Office 365, y por qué los cambios no son inmediatos.",
+   "tags": [
+    "classroom",
+    "teams",
+    "o365",
+    "sincronización",
+    "google"
+   ],
+   "passos": [
+    {
+     "h": "Abra Classroom",
+     "t": "En **Comunicaciones**, elegí **Classroom**. La pantalla se llama **Gestión de Classroom** y tiene la pestaña **Mis Classroom**. Antes de buscar, podés filtrar por **Seleccione estado** (Activo, En progreso, Fallido, Activo con errores, Eliminado, Archivado) y por **nivel educativo**.",
+     "img": "cm1-classroom",
+     "m": [
+      "Filtro por estado",
+      "Filtro por nivel",
+      "Crear",
+      "Sincronización"
+     ]
+    },
+    {
+     "h": "Revise el listado",
+     "t": "La tabla muestra **Materia**, **Abreviado**, **Profesor**, **División**, **Estado**, **Sincronización** y **Tareas**. Si no hay aulas que coincidan con el filtro, aparece el mensaje \"No hay resultados para el listado\"."
+    },
+    {
+     "h": "Teams y O365 y los sitios de trabajo",
+     "t": "Las pantallas **Grupos de Teams y O365** y **Sitios de trabajo** funcionan igual. En **Grupos de Teams y O365** hay dos pestañas, **Teams por asignatura** y **Grupos O365**, y un contador de registros con paginación. En la demo hay 157 registros, entre materias como Filosofía o Historia y actividades como AJEDREZ. Las acciones son Crear, Sincronización, Usuarios, Eliminar, Vincular, Recuperar y Archivar/Desarchivar."
+    }
+   ],
+   "atencion": "La propia pantalla avisa que los cambios de configuración requieren sincronización entre Educamos y O365, que no son inmediatos y pueden demorarse unos minutos. Esperá antes de reclamar que no se ven los cambios.",
+   "dica": "El aviso \"Alguno de los usuarios no tiene su cuenta de Workspace vinculada\" indica que falta vincular la cuenta de una persona. Revisá su perfil antes de volver a sincronizar.",
+   "quiz": [
+    {
+     "q": "¿Por qué un cambio en Teams o Classroom puede tardar en verse?",
+     "o": [
+      "Porque requiere sincronización entre Educamos y los servicios de Google o Microsoft",
+      "Porque la demo está apagada",
+      "Porque el filtro está vacío"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué significa el aviso de cuenta no vinculada?",
+     "o": [
+      "Que falta vincular la cuenta de un usuario",
+      "Que el aula fue eliminada",
+      "Que se cerró la sesión"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué pestañas tiene Grupos de Teams y O365?",
+     "o": [
+      "Teams por asignatura y Grupos O365",
+      "Noticias y Circulares",
+      "Préstamos y Catálogo"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "cm2",
+   "bloco": "comunicacion",
+   "titulo": "Configuración de comunicaciones: avisos a familias",
+   "min": 4,
+   "nivel": "Avanzado",
+   "perfis": [
+    "direccion"
+   ],
+   "objetivo": "Revisar la configuración de avisos a familias antes de activar cualquier envío automático por correo.",
+   "tags": [
+    "configuración",
+    "avisos",
+    "familias",
+    "correo",
+    "frecuencia"
+   ],
+   "passos": [
+    {
+     "h": "Abra la configuración",
+     "t": "En el menú **Comunicaciones**, en la columna **Configuración**, elegí **Permisos**. Se abre la pantalla **Configuración**, que tiene ocho pestañas: **Avisos a familias**, **Comunicaciones internas**, **Cambios de datos**, **Gestionar credenciales**, **Listas de distribución**, **Configuración Workspace**, **Mensajería** y **Ajustes Entrevistas**.",
+     "img": "cm2-configuracion",
+     "m": [
+      "Pestaña Avisos a familias",
+      "Activar notificaciones",
+      "Frecuencia diaria",
+      "Hora de envío"
+     ]
+    },
+    {
+     "h": "Lea la sección de notificaciones",
+     "t": "En **Avisos a familias** aparece **Notificaciones por correo electrónico**. Tiene el enlace a la **Configuración de firma y textos legales**, una casilla para **activar el servicio de novedades diarias por correo electrónico** y el botón **Activar notificaciones**."
+    },
+    {
+     "h": "Defina la frecuencia",
+     "t": "Elegí **Diaria** o **Semanal** y, si corresponde, la **Hora de envío de notificaciones** (hh y mm). Estos valores definen cuándo salen los avisos, así que revisalos antes de habilitar el servicio."
+    }
+   ],
+   "atencion": "Activar el servicio de novedades y el botón Activar notificaciones envía correos a las familias. No los actives en pruebas ni sin validar la firma, los textos legales, la frecuencia y la hora.",
+   "dica": "Antes de activar, completá la configuración de firma y textos legales y cargá una frecuencia y una hora de envío que el equipo haya acordado.",
+   "quiz": [
+    {
+     "q": "Antes de activar notificaciones, ¿qué conviene revisar?",
+     "o": [
+      "Firma, textos legales, frecuencia y hora",
+      "El color de la pantalla",
+      "La lista de alumnos del aula"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué frecuencias de envío ofrece la configuración?",
+     "o": [
+      "Diaria o Semanal",
+      "Cada hora o cada minuto",
+      "Solo mensual"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué hace la casilla de novedades diarias por correo?",
+     "o": [
+      "Activa el servicio de novedades por correo electrónico",
+      "Borra los correos anteriores",
+      "Cambia el idioma de la pantalla"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "cm3",
+   "bloco": "comunicacion",
+   "titulo": "Aceptación de políticas SMA y auditoría de boletines",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "secretaria",
+    "preceptores"
+   ],
+   "objetivo": "Consultar qué alumnos aceptaron las políticas SMA y controlar qué boletines fueron generados o descargados.",
+   "tags": [
+    "políticas",
+    "SMA",
+    "aceptación",
+    "boletín",
+    "auditoría"
+   ],
+   "passos": [
+    {
+     "h": "Consulte la aceptación de políticas SMA",
+     "t": "En **Comunicaciones**, elegí **Políticas SMA**. La pantalla es **Aceptación de políticas SMA**. Elegí el **nivel educativo** (Secundaria BA o Secundaria, con sus cursos y turnos o divisiones) y, si hace falta, escribí el **nombre y apellido**. Después tocá **Buscar**.",
+     "img": "cm3-politicas",
+     "m": [
+      "Nivel educativo",
+      "Mostrar alumnos sin aceptación",
+      "Mostrar dados de baja",
+      "Buscar"
+     ]
+    },
+    {
+     "h": "Revise a quién le falta aceptar",
+     "t": "Marcá **Mostrar alumnos sin aceptación** para ver solo a quienes todavía no aceptaron. Si necesitás incluir a quienes ya no están en el colegio, marcá **Mostrar usuarios dados de baja**."
+    },
+    {
+     "h": "Controle los boletines en Auditoría Publicaciones",
+     "t": "En **Comunicaciones**, **Auditoría Publicaciones** abre **Auditoria**, con la pestaña **Boletines**. Tiene dos grupos de botones (SPR y SEC) y criterios de **Nivel Educativo** y **Evaluación**. La opción **Sólo alumnos sin boletín descargado** muestra a quienes todavía no bajaron su boletín. La tabla indica Alumno, Clase, Generado, Ver boletín, Descargado y Descargado por."
+    }
+   ],
+   "atencion": "La aceptación de políticas la hace cada alumno o familia desde su acceso. Desde esta pantalla solo se consulta; no se acepta nada por otra persona.",
+   "dica": "Para una lista de pendientes para preceptoría, combiná el nivel educativo con **Mostrar alumnos sin aceptación**.",
+   "quiz": [
+    {
+     "q": "¿Qué casilla muestra solo a los alumnos que todavía no aceptaron las políticas SMA?",
+     "o": [
+      "Mostrar alumnos sin aceptación",
+      "Mostrar usuarios dados de baja",
+      "Sólo alumnos sin boletín descargado"
+     ],
+     "c": 0
+    },
+    {
+     "q": "En Auditoría Publicaciones, ¿qué pestaña es la que se muestra por defecto?",
+     "o": [
+      "Boletines",
+      "Circulares",
+      "Permisos"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué columna indica quién descargó el boletín?",
+     "o": [
+      "Descargado por",
+      "Asunto",
+      "Fecha de inicio"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "bloco": "extracurriculares",
+   "titulo": "Crear una actividad extracurricular",
+   "min": 4,
+   "nivel": "Principiante",
+   "perfis": [
+    "direccion",
+    "secretaria",
+    "docentes"
+   ],
+   "objetivo": "Crear una actividad y configurar sus datos generales antes de abrir las inscripciones.",
+   "tags": [
+    "actividad",
+    "extracurricular",
+    "agrupación",
+    "coordinador",
+    "reducido",
+    "evaluable",
+    "monitores",
+    "crear actividad",
+    "torneos"
+   ],
+   "passos": [
+    {
+     "h": "Vaya a Extracurriculares › Configuración",
+     "img": "x1-menu",
+     "m": [
+      "Menú Extracurriculares",
+      "Configuración"
+     ],
+     "t": "En el menú **Extracurriculares** están **Usuarios**, **Control de la sesión**, **Evaluación periódica**, **Comunicaciones** e **Informes**. En **Configuración** encontrás **Agrupaciones**, **Actividades** e **Inscripciones**. Empezá por **Agrupaciones** para ver cómo se organizan."
+    },
+    {
+     "h": "Revise las agrupaciones",
+     "img": "x1-agrupaciones",
+     "m": [
+      "Crear agrupación",
+      "Nombre de la agrupación",
+      "Responsable"
+     ],
+     "t": "Una **agrupación** reúne actividades parecidas, como TORNEOS, que tiene la sigla VOL y una responsable. Antes de crear una actividad, verificá que exista la agrupación correcta: es el criterio que después usan las búsquedas y la asignación de conceptos."
+    },
+    {
+     "h": "Complete los datos generales",
+     "img": "x1-datos",
+     "m": [
+      "Nombre",
+      "Agrupación",
+      "Coordinador",
+      "Admite inscripción online",
+      "Evaluable"
+     ],
+     "t": "En **Actividades** abrí la actividad o tocá **Crear**. En **Datos generales** completá el **Nombre** y el **Reducido** (la sigla que se ve en los listados). Elegí la **Agrupación** y el **Coordinador**. Marcá **Admite inscripción online** si las familias o los alumnos se anotan solos, y **Evaluable** si la actividad tiene evaluación periódica."
+    },
+    {
+     "h": "Facturación y monitores",
+     "t": "Si la actividad tiene costo, asigná la **agrupación económica** y el **concepto de matrícula** o de **facturación** para vincularla con Gestión económica. Después agregá los **Monitores** con su horario de inicio y fin."
+    }
+   ],
+   "atencao": "Asigná los conceptos de facturación antes de abrir las inscripciones, para que la actividad quede vinculada desde el comienzo.",
+   "dica": "Los datos generales y la inscripción online se editan en pantallas separadas. Guardá cada una antes de cambiar.",
+   "quiz": [
+    {
+     "q": "¿Qué campo define la sigla que se ve en los listados?",
+     "o": [
+      "Reducido",
+      "Evaluable",
+      "Monitor"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué opción permite que se anoten solos?",
+     "o": [
+      "Admite inscripción online",
+      "Evaluable",
+      "Agrupación"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué conviene asignar antes de abrir inscripciones si la actividad tiene costo?",
+     "o": [
+      "Los conceptos de facturación",
+      "El color de la actividad",
+      "Un monitor"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "bloco": "extracurriculares",
+   "titulo": "Inscripción online: a quién, cuándo y con cuánto cupo",
+   "min": 3,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "secretaria"
+   ],
+   "objetivo": "Habilitar la inscripción online para el público correcto, con fechas y cupo definidos.",
+   "tags": [
+    "inscripción online",
+    "público",
+    "periodo de inscripción",
+    "cupo",
+    "nº máximo de registrados",
+    "registro activo",
+    "tipo de pago",
+    "notificar"
+   ],
+   "passos": [
+    {
+     "h": "Elija el público",
+     "img": "x2-publico",
+     "m": [
+      "Público: Alumno, por nivel y año",
+      "Descripción",
+      "Lugar",
+      "Horario"
+     ],
+     "t": "En la pestaña **Inscripción online** marcá a quién se ofrece la actividad: el árbol de **Alumno** (por nivel y año), **Empleado** o **Padre o Tutor**. Podés elegir un nivel completo o solo algunos cursos."
+    },
+    {
+     "h": "Descripción, lugar y horario",
+     "t": "La **Descripción** es lo que lee la familia. El **Lugar** y el **Horario** se escriben en texto libre, por ejemplo «Lunes y jueves: 14:00 a 15:00». Sé concreto: es la información que más se consulta."
+    },
+    {
+     "h": "Periodo, pago y cupo",
+     "t": "Definí el **Periodo de inscripción** (inicio y fin), el **Tipo de pago**, el **Nº máximo de registrados** y el estado **Registro activo**. Si alguien debe recibir un aviso de cada inscripción, cargalo en **Notificar registros a**."
+    }
+   ],
+   "atencao": "Si el cupo está completo o el registro no está activo, la familia no puede anotarse, aunque la actividad figure en la lista.",
+   "dica": "Marcá «Permite selección de días» solo si las familias pueden elegir días sueltos. Si la actividad es semanal y fija, dejalo sin marcar.",
+   "quiz": [
+    {
+     "q": "¿Qué campo limita cuántos pueden anotarse?",
+     "o": [
+      "Nº máximo de registrados",
+      "Lugar",
+      "Descripción"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Dónde se elige a quién se ofrece la actividad?",
+     "o": [
+      "En el árbol de Alumno, Empleado o Padre o Tutor",
+      "En Biblioteca",
+      "En Control de la sesión"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué pasa si el registro no está activo?",
+     "o": [
+      "La familia no puede anotarse",
+      "Se borra la actividad",
+      "Se factura igual"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "bloco": "extracurriculares",
+   "titulo": "Inscribir alumnos a mano desde Inscripciones",
+   "min": 3,
+   "nivel": "Intermedio",
+   "perfis": [
+    "secretaria",
+    "preceptores",
+    "direccion"
+   ],
+   "objetivo": "Anotar a un alumno en una actividad cuando la familia no lo hizo online.",
+   "tags": [
+    "inscripciones",
+    "inscribir",
+    "usuarios disponibles",
+    "guardar",
+    "agrupación",
+    "actividad",
+    "tipo de usuario"
+   ],
+   "passos": [
+    {
+     "h": "Abra Configuración › Inscripciones",
+     "t": "Desde **Extracurriculares › Configuración › Inscripciones** elegí la **agrupación** (por ejemplo TORNEOS) y la **actividad** (por ejemplo Ajedrez o Robótica)."
+    },
+    {
+     "h": "Filtre por tipo de usuario y nivel",
+     "t": "Elegí el **tipo de usuario** (Alumno, Empleado, Externo o Padre o Tutor), el **nivel educativo** (curso o división) y, si hace falta, el filtro o la macro. Después tocá **Buscar**."
+    },
+    {
+     "h": "Revise la lista y guarde",
+     "t": "En **Usuarios disponibles** aparecen quienes cumplen el criterio. Marcá los días si la actividad los permite y usá **Guardar**."
+    }
+   ],
+   "atencao": "Guardar inscribe a los usuarios seleccionados en la actividad. Revisá la lista dos veces antes de guardar.",
+   "dica": "Si la lista de disponibles aparece vacía, revisá primero la agrupación y la actividad: el criterio de búsqueda combina todos los campos.",
+   "quiz": [
+    {
+     "q": "¿Qué elegís primero en Inscripciones?",
+     "o": [
+      "Agrupación y actividad",
+      "Una circular",
+      "El ciclo lectivo"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué botón confirma las inscripciones?",
+     "o": [
+      "Guardar",
+      "Imprimir",
+      "Eliminar"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué conviene revisar si la lista de disponibles está vacía?",
+     "o": [
+      "La agrupación y la actividad",
+      "El logo",
+      "El idioma"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "x4",
+   "bloco": "extracurriculares",
+   "titulo": "Usuarios inscritos y listados por día",
+   "min": 3,
+   "nivel": "Principiante",
+   "perfis": [
+    "docentes",
+    "preceptores",
+    "direccion"
+   ],
+   "objetivo": "Encontrar a los inscritos de una actividad y saber en qué días participan para armar la lista de cada sesión.",
+   "tags": [
+    "usuarios",
+    "inscritos",
+    "listado",
+    "días",
+    "imprimir",
+    "asistencia",
+    "monitor",
+    "lunes",
+    "jueves"
+   ],
+   "passos": [
+    {
+     "h": "Busque a los inscritos en Usuarios",
+     "img": "x4-buscar",
+     "m": [
+      "Tipo de búsqueda: Inscritos",
+      "Filtrar por agrupación",
+      "Filtrar por actividad",
+      "Buscar"
+     ],
+     "t": "En **Extracurriculares › Usuarios** la búsqueda por defecto es **Inscritos**. Las otras opciones son **Empleados**, **Responsables**, **Coordinadores** y **Monitores**. Filtrá por **agrupación** y **actividad**, y tocá **Buscar**."
+    },
+    {
+     "h": "Lea la ficha de inscritos",
+     "img": "x4-inscritos",
+     "m": [
+      "Alumno inscripto",
+      "Tipo de usuario y clase",
+      "Día lunes",
+      "Día jueves",
+      "Imprimir el listado"
+     ],
+     "t": "Al abrir la actividad, la pestaña **Usuarios inscritos** muestra cada alumno con su **tipo de usuario y clase**. Las columnas **L M X J V S D** marcan con un punto los días en que participa, así que sirve para armar la lista de cada día sin revisar cada inscripción."
+    },
+    {
+     "h": "Imprima el listado",
+     "t": "**Imprimir** genera el listado para llevar al lugar de la actividad."
+    }
+   ],
+   "atencao": "El listado muestra a los inscritos, no a quienes asistieron. Para la asistencia de una sesión, usá Control de la sesión.",
+   "dica": "Imprimí el listado antes de cada sesión para que el monitor tenga a mano a quiénes espera.",
+   "quiz": [
+    {
+     "q": "¿Qué indican los puntos de las columnas de días?",
+     "o": [
+      "Que el alumno participa ese día",
+      "Que pagó",
+      "Que faltó"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Para qué se usa Control de la sesión?",
+     "o": [
+      "Registrar la asistencia de cada sesión",
+      "Crear actividades",
+      "Cargar notas"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué botón genera el listado en papel?",
+     "o": [
+      "Imprimir",
+      "Cerrar",
+      "Eliminar"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "x5",
+   "bloco": "extracurriculares",
+   "titulo": "Control de sesiones y evaluación periódica",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "docentes",
+    "direccion"
+   ],
+   "objetivo": "Registrar la asistencia de una sesión y cargar las valoraciones del monitor y del coordinador por período.",
+   "tags": [
+    "control de sesiones",
+    "sesión",
+    "evaluación periódica",
+    "valoración",
+    "monitor",
+    "coordinador",
+    "período",
+    "guardar"
+   ],
+   "passos": [
+    {
+     "h": "Control de la sesión",
+     "img": "x5-sesion",
+     "m": [
+      "Fecha de la sesión",
+      "Actividad de la sesión"
+     ],
+     "t": "En **Extracurriculares › Control de la sesión** elegí la **fecha** (por defecto, el día de hoy) y la **actividad**. Con esos dos datos la pantalla muestra la sesión para registrar la asistencia."
+    },
+    {
+     "h": "Evaluación periódica",
+     "img": "x5-periodica",
+     "m": [
+      "Elegí la actividad",
+      "Elegí el período",
+      "Valoración del monitor",
+      "Guardar"
+     ],
+     "t": "En **Extracurriculares › Evaluación periódica** elegí la **actividad** y el **período**. La tabla muestra a cada inscrito con dos valoraciones: la del **monitor** y la del **coordinador**."
+    },
+    {
+     "h": "Guarde las valoraciones",
+     "t": "Cuando termines de cargar, usá **Guardar**. El botón queda deshabilitado mientras no haya datos cargados en la tabla."
+    }
+   ],
+   "atencao": "Las valoraciones quedan asociadas al período elegido. Revisá el período antes de cargar.",
+   "dica": "Pedile al monitor su valoración antes de que el coordinador cargue la suya: así las dos miradas quedan separadas en la tabla.",
+   "quiz": [
+    {
+     "q": "¿Qué dos valoraciones aparecen en la tabla?",
+     "o": [
+      "Monitor y coordinador",
+      "Alumno y familia",
+      "Director y secretario"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué se elige primero en Evaluación periódica?",
+     "o": [
+      "La actividad y el período",
+      "El monto",
+      "El aula"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Por qué Guardar puede aparecer deshabilitado?",
+     "o": [
+      "Porque no hay datos cargados",
+      "Porque terminó el ciclo",
+      "Porque la demo está apagada"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "ex1",
+   "bloco": "excelencia",
+   "titulo": "Encuestas: buscar, comparar y leer respuestas",
+   "min": 3,
+   "nivel": "Principiante",
+   "perfis": [
+    "direccion",
+    "secretaria"
+   ],
+   "objetivo": "Encontrar una encuesta, leer sus respuestas y compararla con otra del mismo tema.",
+   "tags": [
+    "encuestas",
+    "excelencia",
+    "respuestas",
+    "comparar encuestas",
+    "activa",
+    "ciclo lectivo",
+    "satisfacción"
+   ],
+   "passos": [
+    {
+     "h": "Abra Excelencia › Encuestas",
+     "img": "ex1-encuestas",
+     "m": [
+      "Encuestas: lista y gestión",
+      "Comparar encuestas",
+      "Respuestas",
+      "Buscar",
+      "Crear una encuesta"
+     ],
+     "t": "En **Excelencia › Encuestas** se gestionan las encuestas del centro. Las pestañas son **Encuestas**, **Comparar encuestas** y **Respuestas**."
+    },
+    {
+     "h": "Busque por ciclo y nombre",
+     "t": "Elegí el **ciclo lectivo** (por defecto, 2026), escribí parte del nombre y tocá **Buscar**. La tabla muestra **Nombre**, **Abreviado**, **Fecha de inicio** y si la encuesta está **Activa**."
+    },
+    {
+     "h": "Lea las respuestas y compare",
+     "t": "En **Respuestas** consultás lo que contestaron. Usá **Comparar encuestas** cuando quieras contrastar dos encuestas del mismo tema, por ejemplo la de dos años seguidos."
+    }
+   ],
+   "atencao": "Revisá la fecha de inicio y el estado Activa antes de avisar a las familias sobre una encuesta.",
+   "dica": "Antes de eliminar una encuesta, revisá sus respuestas en la pestaña Respuestas, por si las necesitás más adelante.",
+   "quiz": [
+    {
+     "q": "¿Qué pestaña sirve para ver lo que contestaron?",
+     "o": [
+      "Respuestas",
+      "Encuestas",
+      "Comparar encuestas"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué ciclo muestra la búsqueda por defecto?",
+     "o": [
+      "Ciclo lectivo 2026",
+      "2016",
+      "2027"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué conviene revisar antes de avisar a las familias?",
+     "o": [
+      "La fecha de inicio y si está Activa",
+      "El color de la tabla",
+      "La biblioteca"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "ex2",
+   "bloco": "excelencia",
+   "titulo": "Comparar encuestas y revisar respuestas",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "secretaria"
+   ],
+   "objetivo": "Comparar dos encuestas del mismo ciclo y administrar los conjuntos de respuestas.",
+   "tags": [
+    "encuestas",
+    "comparar",
+    "respuestas",
+    "excelencia",
+    "imprimir"
+   ],
+   "passos": [
+    {
+     "h": "Abra Comparar encuestas",
+     "t": "En **Excelencia › Encuestas**, elegí la pestaña **Comparar encuestas**. Primero elegí el **ciclo lectivo** y se listan las encuestas de ese ciclo en la columna izquierda.",
+     "img": "ex2-comparar",
+     "m": [
+      "Ciclo lectivo",
+      "Encuesta en la lista",
+      "Pasar a comparar",
+      "Imprimir"
+     ]
+    },
+    {
+     "h": "Pase las encuestas a la comparación",
+     "t": "Marcá la casilla de cada encuesta que quieras comparar y tocá la **flecha** para pasarla a la columna derecha. La flecha inversa la devuelve. Cuando ya estén las dos, tocá **Imprimir**."
+    },
+    {
+     "h": "Administre las respuestas",
+     "t": "En la pestaña **Respuestas** se listan los conjuntos de respuestas, con **Nombre** y **Abreviado** (en la demo, Booleano / Bool). Los botones son **Crear**, **Eliminar** y **Copiar**.",
+     "img": "ex2-respuestas",
+     "m": [
+      "Conjunto de respuestas",
+      "Crear",
+      "Eliminar",
+      "Copiar"
+     ]
+    }
+   ],
+   "atencion": "Eliminar un conjunto de respuestas puede dejar sin respaldo las preguntas que lo usan. Copiarlo es más seguro cuando querés una variante.",
+   "dica": "Para comparar dos ciclos de la misma encuesta, cambiá el ciclo lectivo en cada pasada y conservá el nombre abreviado para reconocerlas.",
+   "quiz": [
+    {
+     "q": "¿Qué hace la flecha de la pestaña Comparar encuestas?",
+     "o": [
+      "Pasa una encuesta a la columna de comparación",
+      "Elimina la encuesta",
+      "Cambia el ciclo lectivo"
+     ],
+     "c": 0
+    },
+    {
+     "q": "En la pestaña Respuestas, ¿qué botón conviene usar para crear una variante sin tocar el original?",
+     "o": [
+      "Copiar",
+      "Eliminar",
+      "Imprimir"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué se elige primero en Comparar encuestas?",
+     "o": [
+      "El ciclo lectivo",
+      "El botón Imprimir",
+      "La casilla de respuestas"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "bloco": "biblioteca",
+   "titulo": "Préstamos de libros a usuarios",
+   "min": 3,
+   "nivel": "Principiante",
+   "perfis": [
+    "secretaria",
+    "docentes",
+    "direccion"
+   ],
+   "objetivo": "Prestar un libro en dos pasos: elegir el usuario y después los ejemplares.",
+   "tags": [
+    "préstamos",
+    "biblioteca",
+    "usuario",
+    "ejemplares",
+    "retrasos",
+    "siguiente",
+    "libro"
+   ],
+   "passos": [
+    {
+     "h": "Busque al usuario",
+     "img": "b1-prestamos",
+     "m": [
+      "Tipo de usuario",
+      "Nombre y apellido",
+      "Mostrar usuarios dados de baja",
+      "Buscar",
+      "Siguiente"
+     ],
+     "t": "En **Biblioteca › Préstamos** elegí el **tipo de usuario** y, si hace falta, el nivel educativo, el filtro o la macro. Escribí el **nombre y apellido** y tocá **Buscar**."
+    },
+    {
+     "h": "Pase a los ejemplares",
+     "t": "Con el usuario elegido, tocá **Siguiente** para ir a **Selección de ejemplares** y elegir el libro o los libros que se llevan."
+    },
+    {
+     "h": "Revise préstamos y retrasos",
+     "t": "La lista muestra la **División**, la cantidad de **Préstamos** y los **Retrasos**. Antes de prestar otro libro, mirá si el usuario tiene retrasos pendientes."
+    }
+   ],
+   "atencao": "Si el usuario tiene retrasos, resolvé primero la devolución pendiente. La regla concreta es del colegio: consultala con la dirección.",
+   "dica": "Para revisar préstamos ya hechos, usá Biblioteca › Consulta de préstamos en lugar de buscar dentro de los préstamos nuevos.",
+   "quiz": [
+    {
+     "q": "¿Qué columna muestra los retrasos del usuario?",
+     "o": [
+      "Retrasos",
+      "División",
+      "Préstamos"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué botón lleva al paso de ejemplares?",
+     "o": [
+      "Siguiente",
+      "Buscar",
+      "Eliminar"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Dónde se consultan préstamos anteriores?",
+     "o": [
+      "Consulta de préstamos",
+      "Catálogo",
+      "Encuestas"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "bloco": "biblioteca",
+   "titulo": "Catálogo, datos de la biblioteca y ejemplares",
+   "min": 3,
+   "nivel": "Intermedio",
+   "perfis": [
+    "secretaria",
+    "direccion"
+   ],
+   "objetivo": "Revisar los datos de la biblioteca y entender la diferencia entre título y ejemplar antes de cargar el catálogo.",
+   "tags": [
+    "catálogo",
+    "ejemplares",
+    "localización",
+    "datos básicos",
+    "biblioteca",
+    "título"
+   ],
+   "passos": [
+    {
+     "h": "Abra Biblioteca › Catálogo",
+     "img": "b2-catalogo",
+     "m": [
+      "Nombre de la biblioteca",
+      "Localización",
+      "Pestaña Datos básicos",
+      "Pestaña Catálogo",
+      "Pestaña Ejemplares"
+     ],
+     "t": "En **Biblioteca › Catálogo** la pestaña **Datos básicos** guarda el **nombre**, la **abreviatura**, la **localización**, el teléfono, el correo electrónico, la dirección y una imagen de la biblioteca."
+    },
+    {
+     "h": "Título y ejemplar",
+     "t": "El **Catálogo** es la lista de títulos y **Ejemplares** son las copias físicas. Un préstamo siempre se hace sobre un ejemplar, por eso conviene cargar cada copia por separado."
+    },
+    {
+     "h": "Escriba una localización clara",
+     "t": "En **Localización** escribí un lugar que cualquier persona nueva entienda. Es el dato que orienta a quien busca un libro."
+    }
+   ],
+   "atencao": "Antes de cargar el catálogo completo, probá con tres títulos y un préstamo: así confirmás que el flujo funciona.",
+   "dica": "Si cambia la sala de la biblioteca, actualizá la localización el mismo día para que no se busque en el lugar anterior.",
+   "quiz": [
+    {
+     "q": "¿Qué pestaña guarda el nombre y la localización?",
+     "o": [
+      "Datos básicos",
+      "Ejemplares",
+      "Catálogo"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué es un ejemplar?",
+     "o": [
+      "Una copia física del título",
+      "Un alumno",
+      "Una circular"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Sobre qué se hace un préstamo?",
+     "o": [
+      "Sobre un ejemplar",
+      "Sobre una noticia",
+      "Sobre una encuesta"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "bloco": "biblioteca",
+   "titulo": "Devoluciones de préstamos",
+   "min": 4,
+   "nivel": "Principiante",
+   "perfis": [
+    "direccion",
+    "secretaria"
+   ],
+   "objetivo": "Registrar la devolución de un préstamo buscando por código o por usuario.",
+   "tags": [
+    "devolución",
+    "préstamo",
+    "biblioteca",
+    "código",
+    "usuario"
+   ],
+   "passos": [
+    {
+     "h": "Abra Devoluciones",
+     "t": "En **Biblioteca**, elegí **Devoluciones**. La pantalla es **Gestión de devoluciones**, con dos pasos: **Selección por préstamo/usuario** (el primero) y **Finalización**. El botón **Siguiente** avanza de uno a otro.",
+     "img": "b3-devoluciones",
+     "m": [
+      "Código de préstamo",
+      "Validar",
+      "Tipo de usuario",
+      "Siguiente"
+     ]
+    },
+    {
+     "h": "Busque el préstamo",
+     "t": "Si tenés el **código de préstamo**, escribilo en el campo de búsqueda y tocá **Validar**. Si no lo tenés, usá **Búsqueda por usuario**: elegí el **tipo de usuario**, el **filtro**, la **macro**, el **nivel educativo** y, si hace falta, el **nombre y apellido**."
+    },
+    {
+     "h": "Pase a Finalización",
+     "t": "Cuando el préstamo está seleccionado, tocá **Siguiente** para pasar a **Finalización**, donde se completa la devolución."
+    }
+   ],
+   "atencion": "Validar un código o pasar a Finalización cambia el estado del préstamo. Confirmá con el ejemplar en la mano antes de finalizar.",
+   "dica": "Buscar por código es más rápido cuando el alumno trae el ejemplar con la etiqueta. Por usuario sirve cuando no la tiene.",
+   "quiz": [
+    {
+     "q": "¿Qué pasos tiene la pantalla de devoluciones?",
+     "o": [
+      "Selección por préstamo/usuario y Finalización",
+      "Catálogo y Ejemplares",
+      "Alta y baja de usuarios"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Si el alumno tiene el código del préstamo, ¿qué conviene usar?",
+     "o": [
+      "Búsqueda por código y Validar",
+      "Buscar por fecha de nacimiento",
+      "Crear una nueva actividad"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué botón lleva al paso de finalización?",
+     "o": [
+      "Siguiente",
+      "Imprimir",
+      "Eliminar"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "bloco": "biblioteca",
+   "titulo": "Consulta de préstamos por usuario",
+   "min": 3,
+   "nivel": "Principiante",
+   "perfis": [
+    "direccion",
+    "secretaria"
+   ],
+   "objetivo": "Consultar los préstamos de un usuario por período, incluidos los retrasos y las bajas.",
+   "tags": [
+    "consulta",
+    "préstamos",
+    "retrasos",
+    "biblioteca",
+    "fecha"
+   ],
+   "passos": [
+    {
+     "h": "Abra Consulta de préstamos",
+     "t": "En **Biblioteca**, elegí **Consulta de préstamos**. La pantalla tiene la pestaña **Consulta por usuario** y el bloque **Criterios de búsqueda**.",
+     "img": "b4-consulta",
+     "m": [
+      "Tipo de usuario",
+      "Fecha de préstamo",
+      "Mostrar usuarios dados de baja",
+      "Buscar"
+     ]
+    },
+    {
+     "h": "Defina el período",
+     "t": "La **Fecha préstamo desde** y **hasta** vienen cargadas con un rango reciente. Cambialas si necesitás otro período. También podés filtrar por **Fecha devolución desde** y **hasta**."
+    },
+    {
+     "h": "Busque y revise los retrasos",
+     "t": "Marcá **Mostrar solo los retrasos** si querés ver únicamente los préstamos vencidos y tocá **Buscar**. Para incluir usuarios que ya no están activos, marcá **Mostrar usuarios dados de baja**."
+    }
+   ],
+   "atencion": "Si no aparece un préstamo, revisá primero el rango de fechas de préstamo y devolución antes de suponer que no existe.",
+   "dica": "Para una lista de retrasos del mes, dejá el rango de préstamo amplio, marcá **Mostrar solo los retrasos** y revisá la fecha de devolución de cada uno.",
+   "quiz": [
+    {
+     "q": "¿Qué casilla muestra solo los préstamos vencidos?",
+     "o": [
+      "Mostrar solo los retrasos",
+      "Mostrar usuarios dados de baja",
+      "Pestaña Consulta por usuario"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué campos permiten acotar el período?",
+     "o": [
+      "Fecha préstamo y Fecha devolución",
+      "Nombre y CUIT",
+      "Color y tamaño"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Si un usuario ya no está activo, ¿qué conviene marcar?",
+     "o": [
+      "Mostrar usuarios dados de baja",
+      "Mostrar solo los retrasos",
+      "Consulta por usuario"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "me1",
+   "bloco": "mi-espacio",
+   "titulo": "Mi espacio: circulares, entrevistas, reuniones y estado de cuenta",
+   "min": 5,
+   "nivel": "Principiante",
+   "perfis": [
+    "direccion",
+    "secretaria",
+    "preceptores",
+    "docentes"
+   ],
+   "objetivo": "Encontrar desde la pantalla principal las circulares, entrevistas, reuniones y el estado de cuenta propios.",
+   "tags": [
+    "mi espacio",
+    "circulares",
+    "entrevistas",
+    "reuniones",
+    "estado de cuenta",
+    "mosaico"
+   ],
+   "passos": [
+    {
+     "h": "Encuentre el mosaico Mi espacio",
+     "img": "me1-espacio",
+     "m": [
+      "Circulares (con contador)",
+      "Entrevistas",
+      "Reuniones",
+      "Est. cuenta"
+     ],
+     "t": "En la pantalla principal, debajo de las noticias, está el mosaico **Mi espacio**. Cada tarjeta lleva a una sección personal: **Circulares**, **Entrevistas**, **Reuniones** y **Est. cuenta**. También aparecen **Actividades y servicios**, **Encuestas** y **Secretaría virtual**. Sobre **Circulares** puede verse un contador naranja: indica cuántas circulares hay pendientes de revisar."
+    },
+    {
+     "h": "Revise sus circulares",
+     "t": "Tocá **Circulares**. Se abre **Mis circulares** con dos bloques: los **filtros** (Fecha inicio, Fecha fin y Fecha publicación) y la **lista** con fecha y asunto de cada comunicado. En la demo, la lista mostró comunicados de la familia, actos escolares y notificaciones. Usá los filtros para buscar un comunicado por fechas y el botón **Volver** para regresar al inicio."
+    },
+    {
+     "h": "Revise entrevistas y reuniones",
+     "t": "En **Entrevistas** se abre **Mis entrevistas**, un listado vacío en la demo. En **Reuniones** se abre **Mis reuniones**, con el filtro **Próximos eventos** y las columnas Fecha, Hora inicio, Hora fin, Asunto, Lugar, Enlace, Convoca, Asistentes y Estado. Si alguien te convoca, la reunión aparece ahí. Es el lugar para confirmar que no te perdiste una citación."
+    },
+    {
+     "h": "Consulte su estado de cuenta",
+     "t": "En **Est. cuenta** se abre **Estado de cuenta**. Primero elegís el **Responsable económico** y, si hace falta, la **razón social** (por ejemplo, CUENTA PRINCIPAL), el rango de **fechas**, el **tipo de comprobante** (Factura, Nota de crédito, Nota de débito o Recibo) y el **estado** (Impago o Pago). El listado de **Comprobantes** y el **Saldo a la fecha** se actualizan con la búsqueda. Desde ahí también se puede **Imprimir**."
+    }
+   ],
+   "atencion": "El botón **Pagar en línea** de Estado de cuenta inicia un pago real. Usalo solo cuando la familia o el responsable lo pidan expresamente, y verificá el comprobante antes de confirmar.",
+   "dica": "Si una circular no aparece en la lista, probá ampliar el rango de fechas en los filtros antes de pensar que no fue publicada.",
+   "quiz": [
+    {
+     "q": "¿Dónde se encuentra el acceso a las circulares desde la pantalla principal?",
+     "o": [
+      "En el mosaico Mi espacio",
+      "En el menú Datos",
+      "En Mis materias"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Si una circular no aparece en la lista, ¿qué conviene revisar primero?",
+     "o": [
+      "Los filtros de fecha",
+      "La clave del usuario",
+      "La agenda del día"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Qué muestra el listado de Estado de cuenta?",
+     "o": [
+      "Comprobantes y saldo a la fecha",
+      "Las notas de los alumnos",
+      "Los horarios de clase"
+     ],
+     "c": 0
+    }
+   ]
+  },
+  {
+   "id": "me2",
+   "bloco": "mi-espacio",
+   "titulo": "Mensajería: grupos por asignatura y personalizados",
+   "min": 4,
+   "nivel": "Intermedio",
+   "perfis": [
+    "direccion",
+    "secretaria",
+    "docentes"
+   ],
+   "objetivo": "Buscar grupos de mensajería, filtrarlos por situación y entender su estado antes de crear o sincronizar.",
+   "tags": [
+    "mensajería",
+    "grupos",
+    "asignatura",
+    "personalizados",
+    "sincronizar"
+   ],
+   "passos": [
+    {
+     "h": "Abra Mensajería",
+     "t": "Desde el menú lateral, abrí **Mensajería**. Se abre **Gestión de grupos** con tres pestañas: **Grupos por asignatura**, **Grupos personalizados** y **Promoción de grupos**.",
+     "img": "me2-grupos",
+     "m": [
+      "Grupos por asignatura",
+      "Búsqueda por profesor",
+      "Buscar",
+      "Crear"
+     ]
+    },
+    {
+     "h": "Filtre los grupos",
+     "t": "Los filtros son **Seleccione estado** (Creado, En progreso, Fallido), **Búsqueda por profesor**, **Situación del grupo** (Activos o No activos), **nivel educativo** y la casilla **Sólo grupos pendientes de crear**. Después tocá **Buscar**. La tabla muestra Nombre, Profesor, Clase, Tipo, Estado, Situación y Participantes."
+    },
+    {
+     "h": "Conozca las acciones",
+     "t": "En el margen derecho están **Crear**, **Configurar**, **Usuarios** y **Sincronizar usuarios**. Además, **Reintentar** vuelve a intentar un grupo que falló. Para entender qué hace cada una, mirá primero el estado del grupo en la tabla."
+    }
+   ],
+   "atencion": "Crear, sincronizar o reintentar un grupo genera cambios en el sistema y puede tardar. Antes de usar esas acciones, confirmá con el responsable de la asignatura qué grupo corresponde.",
+   "dica": "Un grupo en estado Fallido suele necesitar **Reintentar** después de revisar a qué usuarios no se pudo vincular.",
+   "quiz": [
+    {
+     "q": "¿Qué estados se pueden filtrar en Mensajería?",
+     "o": [
+      "Creado, En progreso y Fallido",
+      "Activo y Eliminado",
+      "Pendiente y Aprobado"
+     ],
+     "c": 0
+    },
+    {
+     "q": "Si un grupo figura como Fallido, ¿qué acción se usa para volver a intentarlo?",
+     "o": [
+      "Reintentar",
+      "Eliminar",
+      "Archivar"
+     ],
+     "c": 0
+    },
+    {
+     "q": "¿Cuál es la primera pestaña de Gestión de grupos?",
+     "o": [
+      "Grupos por asignatura",
+      "Grupos personalizados",
+      "Promoción de grupos"
+     ],
+     "c": 0
+    }
+   ]
+  }
+ ],
+ "shots": {
+  "c1-pantalla": {
+   "w": 1536,
+   "h": 695,
+   "f": "i01",
+   "pts": [
+    [
+     21.6,
+     15.8
+    ],
+    [
+     49.2,
+     15.8
+    ],
+    [
+     59.6,
+     15.8
+    ],
+    [
+     85.3,
+     23
+    ],
+    [
+     2.9,
+     23.7
+    ],
+    [
+     2.9,
+     57.6
+    ]
+   ]
+  },
+  "m1-menu": {
+   "w": 1536,
+   "h": 695,
+   "f": "i02",
+   "pts": [
+    [
+     42.6,
+     23.2
+    ],
+    [
+     54.5,
+     27.8
+    ],
+    [
+     42.6,
+     32.4
+    ],
+    [
+     54.5,
+     37
+    ],
+    [
+     63.2,
+     28.9
+    ]
+   ]
+  },
+  "x1-menu": {
+   "w": 1536,
+   "h": 695,
+   "f": "i13",
+   "pts": [
+    [
+     59.4,
+     15.7
+    ],
+    [
+     77,
+     22.9
+    ]
+   ]
+  },
+  "x1-agrupaciones": {
+   "w": 1536,
+   "h": 695,
+   "f": "i09",
+   "pts": [
+    [
+     76.2,
+     38.6
+    ],
+    [
+     11.4,
+     45
+    ],
+    [
+     53.8,
+     45
+    ]
+   ]
+  },
+  "x1-datos": {
+   "w": 1536,
+   "h": 695,
+   "f": "i03",
+   "pts": [
+    [
+     21.5,
+     58.7
+    ],
+    [
+     66.4,
+     58.7
+    ],
+    [
+     23,
+     70.9
+    ],
+    [
+     38.5,
+     70.6
+    ],
+    [
+     55.9,
+     70.6
+    ]
+   ]
+  },
+  "x2-publico": {
+   "w": 1536,
+   "h": 695,
+   "f": "i04",
+   "pts": [
+    [
+     11.2,
+     51.5
+    ],
+    [
+     53.8,
+     71.1
+    ],
+    [
+     53.8,
+     83.5
+    ],
+    [
+     53.8,
+     94.7
+    ]
+   ]
+  },
+  "x4-buscar": {
+   "w": 1536,
+   "h": 695,
+   "f": "i06",
+   "pts": [
+    [
+     11.4,
+     46.8
+    ],
+    [
+     17.2,
+     56
+    ],
+    [
+     34.5,
+     56
+    ],
+    [
+     74.5,
+     66
+    ]
+   ]
+  },
+  "x4-inscritos": {
+   "w": 1536,
+   "h": 695,
+   "f": "i05",
+   "pts": [
+    [
+     16.3,
+     55.5
+    ],
+    [
+     52.1,
+     55.5
+    ],
+    [
+     69.1,
+     55.5
+    ],
+    [
+     73.8,
+     55.5
+    ],
+    [
+     69.1,
+     65
+    ]
+   ]
+  },
+  "x5-sesion": {
+   "w": 1536,
+   "h": 695,
+   "f": "i07",
+   "pts": [
+    [
+     17.3,
+     50.9
+    ],
+    [
+     37.5,
+     50.9
+    ]
+   ]
+  },
+  "x5-periodica": {
+   "w": 1536,
+   "h": 695,
+   "f": "i08",
+   "pts": [
+    [
+     20.1,
+     48.6
+    ],
+    [
+     43.3,
+     48.6
+    ],
+    [
+     43.4,
+     67.1
+    ],
+    [
+     76.2,
+     84.9
+    ]
+   ]
+  },
+  "ex1-encuestas": {
+   "w": 1536,
+   "h": 695,
+   "f": "i10",
+   "pts": [
+    [
+     9.8,
+     36.5
+    ],
+    [
+     17.9,
+     36.5
+    ],
+    [
+     26.3,
+     36.5
+    ],
+    [
+     74.5,
+     56.4
+    ],
+    [
+     76.2,
+     74.8
+    ]
+   ]
+  },
+  "b1-prestamos": {
+   "w": 1536,
+   "h": 695,
+   "f": "i11",
+   "pts": [
+    [
+     20.1,
+     52.5
+    ],
+    [
+     54.8,
+     62.6
+    ],
+    [
+     9.5,
+     72.4
+    ],
+    [
+     74.1,
+     72.7
+    ],
+    [
+     76.2,
+     35.5
+    ]
+   ]
+  },
+  "b2-catalogo": {
+   "w": 1536,
+   "h": 695,
+   "f": "i12",
+   "pts": [
+    [
+     24.1,
+     58.7
+    ],
+    [
+     37.8,
+     71.1
+    ],
+    [
+     11.9,
+     36.5
+    ],
+    [
+     18.8,
+     36.5
+    ],
+    [
+     25.7,
+     36.5
+    ]
+   ]
+  },
+  "me1-espacio": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     14.3,
+     78.1
+    ],
+    [
+     29.4,
+     78.1
+    ],
+    [
+     44.5,
+     78.1
+    ],
+    [
+     59.6,
+     78.1
+    ]
+   ],
+   "f": "i14"
+  },
+  "me2-grupos": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     12.3,
+     36.5
+    ],
+    [
+     43.3,
+     56.4
+    ],
+    [
+     74.5,
+     66.5
+    ],
+    [
+     76.2,
+     85.6
+    ]
+   ],
+   "f": "i15"
+  },
+  "cm1-classroom": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     21.9,
+     46.2
+    ],
+    [
+     52.3,
+     46.2
+    ],
+    [
+     76.2,
+     61.4
+    ],
+    [
+     76.2,
+     90.6
+    ]
+   ],
+   "f": "i17"
+  },
+  "cm2-configuracion": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     11.1,
+     36.5
+    ],
+    [
+     40.7,
+     67.9
+    ],
+    [
+     9.8,
+     84.9
+    ],
+    [
+     34.5,
+     85.2
+    ]
+   ],
+   "f": "i22"
+  },
+  "cm3-politicas": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     25.8,
+     48.8
+    ],
+    [
+     44.3,
+     48.5
+    ],
+    [
+     44.3,
+     58.6
+    ],
+    [
+     74.5,
+     58.7
+    ]
+   ],
+   "f": "i16"
+  },
+  "b3-devoluciones": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     20.1,
+     51.1
+    ],
+    [
+     37.8,
+     51.1
+    ],
+    [
+     20.1,
+     84.7
+    ],
+    [
+     76.2,
+     35.5
+    ]
+   ],
+   "f": "i18"
+  },
+  "b4-consulta": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     20.1,
+     56.4
+    ],
+    [
+     17.2,
+     78.8
+    ],
+    [
+     55.9,
+     66.2
+    ],
+    [
+     74.2,
+     88.9
+    ]
+   ],
+   "f": "i19"
+  },
+  "ex2-comparar": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     17.1,
+     56.4
+    ],
+    [
+     8.5,
+     75.8
+    ],
+    [
+     43.3,
+     74.4
+    ],
+    [
+     76.2,
+     97.8
+    ]
+   ],
+   "f": "i21"
+  },
+  "ex2-respuestas": {
+   "w": 1536,
+   "h": 695,
+   "pts": [
+    [
+     12.4,
+     55.8
+    ],
+    [
+     76.2,
+     49.9
+    ],
+    [
+     76.2,
+     64.7
+    ],
+    [
+     76.2,
+     79.3
+    ]
+   ],
+   "f": "i20"
+  }
+ },
+ "faq": [
+  {
+   "b": "comience",
+   "q": "¿Por qué no veo un módulo en el menú?",
+   "a": "El menú muestra los módulos que tu perfil tiene habilitados. Si falta uno que necesitás para tu tarea, pedile a quien administra los perfiles de tu colegio que revise tu permiso."
+  },
+  {
+   "b": "evaluacion",
+   "q": "¿Cuánto suman dos medias faltas (AM y AT)?",
+   "a": "En la configuración de la demo, AM y AT valen 0,5 cada una, así que juntas suman 1, igual que una ausencia completa (AUS). Verificá los valores de tu colegio en Evaluación › Incidencias."
+  },
+  {
+   "b": "evaluacion",
+   "q": "¿Por qué no se guardó lo que cargué en las notas?",
+   "a": "Guardá siempre antes de cambiar de división o de salir de la pantalla. No hay un aviso de cambios pendientes que lo recuerde."
+  },
+  {
+   "b": "gestion",
+   "q": "¿Qué diferencia hay entre asignar e imputar un concepto?",
+   "a": "Asignar define quién debe pagar un concepto. Imputar carga el cargo en la cuenta. Facturar emite el lote de comprobantes. Consultá la lección Asignar y cargar conceptos."
+  },
+  {
+   "b": "extracurriculares",
+   "q": "¿Por qué una familia no puede anotarse online?",
+   "a": "Revisá que la actividad admita inscripción online, que el registro esté activo, que el periodo de inscripción esté abierto y que no se haya llegado al nº máximo de registrados."
+  },
+  {
+   "b": "comunicacion",
+   "q": "¿Cuál es la diferencia entre una noticia y una circular?",
+   "a": "La noticia aparece en la página principal y tiene fechas de inicio y fin. La circular es un comunicado formal con asunto y documento adjunto, dirigido a destinatarios."
+  },
+  {
+   "b": "biblioteca",
+   "q": "¿Qué hacer si no puedo prestar un libro a un usuario?",
+   "a": "Revisá que el usuario esté activo, que el criterio de búsqueda sea correcto y si tiene retrasos pendientes. Después avanzá con Siguiente para elegir el ejemplar."
+  },
+  {
+   "b": "mi-espacio",
+   "q": "¿Dónde veo las circulares que envió el colegio?",
+   "a": "En el mosaico Mi espacio de la pantalla principal, tocá Circulares. La lista muestra fecha de publicación y asunto, y los filtros permiten acotar por fechas."
+  },
+  {
+   "b": "comunicacion",
+   "q": "¿Por qué un cambio en Teams o Classroom no se ve enseguida?",
+   "a": "Porque los cambios se sincronizan entre Educamos y Office 365 o Google. La pantalla avisa que pueden demorar unos minutos. Si aparece el aviso de cuenta no vinculada, revisá el perfil de esa persona."
+  }
+ ],
+ "glosario": [
+  [
+   "Ciclo lectivo",
+   "Año escolar que se muestra en las pantallas. Se elige arriba y filtra casi todas las búsquedas."
+  ],
+  [
+   "División",
+   "Curso dentro de un año, por ejemplo 2.º año «A». Las notas y las inasistencias se cargan por división."
+  ],
+  [
+   "Turno",
+   "Franja horaria de una división (mañana o tarde) cuando el colegio tiene turnos."
+  ],
+  [
+   "JC, AM, AT, AUS, TA, TT",
+   "Códigos de asistencia: jornada completa, ausente mañana, ausente tarde, ausente todo el día, tardanza mañana y tardanza tarde."
+  ],
+  [
+   "Literal",
+   "Calificación por letras o siglas, como AP (aprobado), EPA (en proceso de aprendizaje), EC (exceptuado) o LI (libre)."
+  ],
+  [
+   "Incidencia",
+   "Hecho que se registra sobre un alumno durante la sesión, como una ausencia o un retraso. Tiene un peso que define cómo cuenta."
+  ],
+  [
+   "Peso",
+   "Valor que se asigna a una incidencia para el cómputo. En la demo, la ausencia pesa 1 y el retraso 0."
+  ],
+  [
+   "Responsable económico",
+   "Persona que recibe la cuenta: alumno, empleado, padre o tutor, externo o prematriculado."
+  ],
+  [
+   "Asignación",
+   "Definición de qué concepto debe pagar cada usuario, según el tipo de usuario, el año o el grado."
+  ],
+  [
+   "Imputar",
+   "Cargar un cargo en la cuenta de un usuario."
+  ],
+  [
+   "Lote de facturas",
+   "Conjunto de comprobantes que se generan juntos para una razón social."
+  ],
+  [
+   "Consumo",
+   "Registro de un servicio de uso diario, como el comedor o un taller."
+  ],
+  [
+   "Agrupación",
+   "Conjunto de actividades parecidas, como TORNEOS. Sirve para filtrar y para vincular conceptos."
+  ],
+  [
+   "Monitor",
+   "Persona que dicta o acompaña una actividad extracurricular y carga su valoración."
+  ],
+  [
+   "Coordinador",
+   "Responsable de una actividad extracurricular."
+  ],
+  [
+   "Inscripción online",
+   "Opción para que el público elegido se anote solo, dentro del periodo y del cupo definidos."
+  ],
+  [
+   "Registro activo",
+   "Marca que indica si una actividad acepta inscripciones en este momento."
+  ],
+  [
+   "Mi espacio",
+   "Mosaico de la pantalla principal con las secciones personales: circulares, entrevistas, reuniones, estado de cuenta, encuestas y otras."
+  ],
+  [
+   "Grupo de mensajería",
+   "Grupo que agrupa a docentes y alumnos para enviar mensajes. Puede ser por asignatura o personalizado."
+  ],
+  [
+   "Sincronización",
+   "Actualización entre Educamos y servicios como Google Classroom u Office 365. No es inmediata y puede demorar minutos."
+  ],
+  [
+   "Auditoría de boletines",
+   "Control de qué boletines fueron generados y descargados por cada alumno, y quién los descargó."
+  ]
+ ],
+ "novidades": [
+  [
+   "29/12/2026",
+   "Primera versión del centro de ayuda de Educamos Argentina, con lecciones de Datos, Evaluación, Gestión económica, Comunicaciones, Extracurriculares, Excelencia y Biblioteca."
+  ]
+ ]
 };
