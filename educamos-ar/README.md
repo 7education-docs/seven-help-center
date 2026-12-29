@@ -16,10 +16,11 @@ img/            Logo y capturas de pantalla de las lecciones (i01 … i13)
 
 ## Estado
 
-- 22 lecciones en 8 temas activos: Comience, Datos, Evaluación, Gestión económica, Comunicaciones, Extracurriculares, Excelencia y Biblioteca.
-- Perfiles documentados: Directivos, Secretaría, Preceptores y Docentes.
-- Pendiente: los perfiles Estudiantes y Familias (aparecen como "Próximamente") y el tema "Mi espacio, mensajería y correo".
+- 30 lecciones en 9 temas activos: Comience, Datos, Evaluación, Gestión económica, Comunicaciones, Extracurriculares, Excelencia, Biblioteca y Mi espacio y mensajería.
+- Perfiles documentados: Directivos, Secretaría, Preceptores y Docentes (Directivos tiene lecciones de todos los temas; el resto, solo los temas que corresponden a su función).
+- Pendiente: los perfiles Estudiantes y Familias (aparecen como "Próximamente"). Su vista no se pudo observar con la cuenta de la demo, que es de personal.
 - Sin vídeos por ahora. Las lecciones se basan en la demo de Argentina y los manuales se usaron como referencia secundaria.
+- Algunas acciones de la demo (Pagar en línea, Activar notificaciones, Validar, Crear, Eliminar) se describen pero no se ejecutan; el centro lo advierte en cada caso.
 
 ## Origen
 
